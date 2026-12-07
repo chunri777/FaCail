@@ -8,11 +8,11 @@
     "data_source": {
       "id": "astock",
       "label": "A股公开数据",
-      "stage": "intraday",
-      "generated_at": "2026-12-07T14:55:11+08:00",
+      "stage": "postmarket",
+      "generated_at": "2026-12-07T15:10:25+08:00",
       "source": "tencent",
-      "source_timestamp": "2026-12-07T14:55:00",
-      "retrieved_at": "2026-12-07T14:55:04+08:00",
+      "source_timestamp": "2026-12-07T15:10:00",
+      "retrieved_at": "2026-12-07T15:10:06+08:00",
       "freshness": "current",
       "last_trading_day": "2026-12-07",
       "fallback": true,
@@ -59,11 +59,11 @@
         "turnover_change"
       ],
       "request_stats": {
-        "total_requests": 13,
+        "total_requests": 23,
         "tencent_requests": 12,
-        "eastmoney_requests": 1,
+        "eastmoney_requests": 11,
         "sina_requests": 0,
-        "cache_hits": 39,
+        "cache_hits": 29,
         "negative_cache_hits": 5,
         "request_failures": 0,
         "mootdx_requests": 0,
@@ -117,44 +117,44 @@
   "attention": [
     "7 只持仓位于 MA20 下方",
     "2 只持仓弱于所属板块",
-    "0 只候选进入回踩观察区",
-    "今日放量异常持仓 0 只"
+    "1 只候选进入回踩观察区",
+    "今日放量异常持仓 1 只"
   ],
   "top_candidates": [
     {
       "code": "000333",
       "name": "美的集团",
       "date": "2026-12-07",
-      "close": 94.51,
+      "close": 94.21,
       "previous_close": 93.56,
-      "change_pct": 0.0102,
+      "change_pct": 0.0069,
       "open": 93.09,
       "high": 94.9,
       "low": 92.59,
       "amplitude": 0.0247,
-      "volume": 35517100,
+      "volume": 36320900,
       "volume_ma5": 34089724,
-      "volume_ratio_5d": 1.0419,
-      "volume_complete": false,
-      "ma5": 92.536,
-      "ma10": 93.113,
-      "ma20": 92.475,
-      "ma20_distance": 0.022,
-      "recent_gain_20d": 0.0526,
+      "volume_ratio_5d": 1.0655,
+      "volume_complete": true,
+      "ma5": 92.476,
+      "ma10": 93.083,
+      "ma20": 92.46,
+      "ma20_distance": 0.0189,
+      "recent_gain_20d": 0.0492,
       "previous_high": 95.99,
       "recent_support": 90.08,
       "recent_high_20d": 95.99,
       "recent_low_20d": 86.86,
       "industry": "白色家电",
-      "industry_return": 0.0232,
+      "industry_return": 0.0234,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": -0.013,
-      "turnover_rate": 0.0052,
-      "pe": 15.2,
-      "pb": 3.3,
-      "market_cap": 650901000000.0,
+      "relative_sector_strength": -0.0165,
+      "turnover_rate": 0.0053,
+      "pe": 15.15,
+      "pb": 3.29,
+      "market_cap": 648835000000.0,
       "concepts": [
         {
           "code": "BK0989",
@@ -224,8 +224,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-07T14:55:03",
-      "retrieved_at": "2026-12-07T14:55:06+08:00",
+      "source_timestamp": "2026-12-07T15:10:00",
+      "retrieved_at": "2026-12-07T15:10:07+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -234,10 +234,10 @@
       "sector": {
         "code": "BK1239",
         "name": "白色家电",
-        "return_pct": 0.0232,
+        "return_pct": 0.0234,
         "source": "eastmoney",
         "source_timestamp": null,
-        "retrieved_at": "2026-12-07T14:50:14+08:00",
+        "retrieved_at": "2026-12-07T15:10:09+08:00",
         "return_5d": 0.031171,
         "return_20d": 0.057464,
         "previous_return_pct": 0.014841,
@@ -263,6 +263,7 @@
       },
       "labels": [
         "MA20上方",
+        "正常量能",
         "弱于板块"
       ],
       "conditions": [
@@ -272,15 +273,15 @@
           "checks": [
             {
               "label": "价格位于 MA20 观察区",
-              "met": false
+              "met": true
             },
             {
               "label": "日涨跌位于回踩区间",
-              "met": false
+              "met": true
             },
             {
               "label": "量能缩至 5 日均量阈值内",
-              "met": null
+              "met": false
             },
             {
               "label": "所属板块处于强势区",
@@ -291,10 +292,10 @@
               "met": true
             }
           ],
-          "status": "未满足",
-          "met_count": 2,
+          "status": "接近满足",
+          "met_count": 4,
           "total_count": 5,
-          "missing_count": 1
+          "missing_count": 0
         },
         {
           "id": "volume_breakout",
@@ -306,7 +307,7 @@
             },
             {
               "label": "成交量达到 5 日均量阈值",
-              "met": null
+              "met": false
             },
             {
               "label": "所属板块处于强势区",
@@ -324,7 +325,7 @@
           "status": "未满足",
           "met_count": 2,
           "total_count": 5,
-          "missing_count": 1
+          "missing_count": 0
         },
         {
           "id": "strong_sector_pullback",
@@ -344,31 +345,30 @@
             },
             {
               "label": "量能处于收缩状态",
-              "met": null
+              "met": false
             },
             {
               "label": "未出现趋势破坏",
               "met": true
             }
           ],
-          "status": "未满足",
+          "status": "接近满足",
           "met_count": 4,
           "total_count": 5,
-          "missing_count": 1
+          "missing_count": 0
         }
       ],
       "strength_relation": "板块强 + 个股弱",
       "priority": 2,
-      "selection_status": "等待确认",
+      "selection_status": "接近触发",
       "selection_reasons": [
-        "所属白色家电板块今日涨跌 +2.32%。",
+        "所属白色家电板块今日涨跌 +2.34%。",
         "板块 5 日涨跌 +3.12%，状态为强势。",
-        "个股今日涨跌 +1.02%，位于 MA20 上方 +2.20%。",
-        "当日累计成交量为前 5 个交易日均量的 104%（盘中未完成）。"
+        "个股今日涨跌 +0.69%，位于 MA20 上方 +1.89%。",
+        "当日累计成交量为前 5 个交易日均量的 107%。"
       ],
       "waiting_for": [
-        "等待价格回到 MA20 附近，当前距离 +2.20%",
-        "等待量能确认，当前为 5 日均量的 104%",
+        "等待量能确认，当前为 5 日均量的 107%",
         "等待价格突破 95.99"
       ],
       "satisfied_condition_count": 0
@@ -377,36 +377,36 @@
       "code": "000066",
       "name": "中国长城",
       "date": "2026-12-07",
-      "close": 14.47,
+      "close": 14.55,
       "previous_close": 14.17,
-      "change_pct": 0.0212,
+      "change_pct": 0.0268,
       "open": 14.4,
       "high": 15.59,
       "low": 14.17,
       "amplitude": 0.1002,
-      "volume": 560203800,
+      "volume": 572884900,
       "volume_ma5": 158638464.4,
-      "volume_ratio_5d": 3.5313,
-      "volume_complete": false,
-      "ma5": 13.272,
-      "ma10": 12.239,
-      "ma20": 11.9,
-      "ma20_distance": 0.216,
-      "recent_gain_20d": 0.2605,
+      "volume_ratio_5d": 3.6113,
+      "volume_complete": true,
+      "ma5": 13.288,
+      "ma10": 12.247,
+      "ma20": 11.904,
+      "ma20_distance": 0.2223,
+      "recent_gain_20d": 0.2674,
       "previous_high": 14.17,
       "recent_support": 10.32,
       "recent_high_20d": 15.59,
       "recent_low_20d": 10.26,
       "industry": "计算机设备",
-      "industry_return": -0.0209,
+      "industry_return": -0.0203,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0421,
-      "turnover_rate": 0.17370000000000002,
-      "pe": 273.16,
-      "pb": 4.15,
-      "market_cap": 46674000000.0,
+      "relative_sector_strength": 0.0471,
+      "turnover_rate": 0.1776,
+      "pe": 274.67,
+      "pb": 4.17,
+      "market_cap": 46932000000.0,
       "concepts": [
         {
           "code": "BK0988",
@@ -532,8 +532,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-07T14:55:06",
-      "retrieved_at": "2026-12-07T14:55:09+08:00",
+      "source_timestamp": "2026-12-07T15:10:12",
+      "retrieved_at": "2026-12-07T15:10:16+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -542,10 +542,10 @@
       "sector": {
         "code": "BK0735",
         "name": "计算机设备",
-        "return_pct": -0.0209,
+        "return_pct": -0.0203,
         "source": "eastmoney",
         "source_timestamp": null,
-        "retrieved_at": "2026-12-07T14:50:53+08:00",
+        "retrieved_at": "2026-12-07T15:10:18+08:00",
         "return_5d": -0.012611,
         "return_20d": -0.026869,
         "previous_return_pct": -0.029157,
@@ -572,6 +572,7 @@
       "labels": [
         "MA20上方",
         "高位偏离",
+        "放量异常",
         "强于板块",
         "过热"
       ],
@@ -590,7 +591,7 @@
             },
             {
               "label": "量能缩至 5 日均量阈值内",
-              "met": null
+              "met": false
             },
             {
               "label": "所属板块处于强势区",
@@ -604,7 +605,7 @@
           "status": "未满足",
           "met_count": 1,
           "total_count": 5,
-          "missing_count": 1
+          "missing_count": 0
         },
         {
           "id": "volume_breakout",
@@ -616,7 +617,7 @@
             },
             {
               "label": "成交量达到 5 日均量阈值",
-              "met": null
+              "met": true
             },
             {
               "label": "所属板块处于强势区",
@@ -632,9 +633,9 @@
             }
           ],
           "status": "未满足",
-          "met_count": 2,
+          "met_count": 3,
           "total_count": 5,
-          "missing_count": 1
+          "missing_count": 0
         },
         {
           "id": "strong_sector_pullback",
@@ -654,7 +655,7 @@
             },
             {
               "label": "量能处于收缩状态",
-              "met": null
+              "met": false
             },
             {
               "label": "未出现趋势破坏",
@@ -664,21 +665,21 @@
           "status": "未满足",
           "met_count": 1,
           "total_count": 5,
-          "missing_count": 1
+          "missing_count": 0
         }
       ],
       "strength_relation": "板块弱 + 个股强",
       "priority": 3,
       "selection_status": "等待确认",
       "selection_reasons": [
-        "所属计算机设备板块今日涨跌 -2.09%。",
+        "所属计算机设备板块今日涨跌 -2.03%。",
         "板块 5 日涨跌 -1.26%，状态为转弱。",
-        "个股今日涨跌 +2.12%，位于 MA20 上方 +21.60%。",
-        "当日累计成交量为前 5 个交易日均量的 353%（盘中未完成）。"
+        "个股今日涨跌 +2.68%，位于 MA20 上方 +22.23%。",
+        "当日累计成交量为前 5 个交易日均量的 361%。"
       ],
       "waiting_for": [
-        "等待价格回到 MA20 附近，当前距离 +21.60%",
-        "等待量能确认，当前为 5 日均量的 353%",
+        "等待价格回到 MA20 附近，当前距离 +22.23%",
+        "等待量能确认，当前为 5 日均量的 361%",
         "等待计算机设备板块进入强势区"
       ],
       "satisfied_condition_count": 0
@@ -687,17 +688,17 @@
   "holding_summary": {
     "trade_date": "2026-12-07",
     "holding_count": 8,
-    "portfolio_change_pct": -0.0037,
-    "total_market_value": 17588.0,
+    "portfolio_change_pct": -0.0027,
+    "total_market_value": 17606.0,
     "total_cost_basis": 30877.4,
-    "total_unrealized_pnl": -13289.4,
-    "total_unrealized_pnl_pct": -0.4304,
-    "stronger_than_sector_count": 4,
+    "total_unrealized_pnl": -13271.4,
+    "total_unrealized_pnl_pct": -0.4298,
+    "stronger_than_sector_count": 5,
     "weaker_than_sector_count": 2,
     "above_ma20_count": 1,
     "below_ma20_count": 7,
-    "shrink_pullback_count": 0,
-    "abnormal_volume_count": 0,
+    "shrink_pullback_count": 2,
+    "abnormal_volume_count": 1,
     "trend_break_count": 4,
     "anomaly_count": 8
   },
@@ -771,6 +772,7 @@
       "industry": "计算机设备",
       "labels": [
         "高位偏离",
+        "放量异常",
         "过热"
       ]
     }
