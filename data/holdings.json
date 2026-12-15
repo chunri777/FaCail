@@ -2,12 +2,12 @@
   "summary": {
     "trade_date": "2026-12-15",
     "holding_count": 8,
-    "portfolio_change_pct": -0.0038,
-    "total_market_value": 18256.0,
+    "portfolio_change_pct": -0.0004,
+    "total_market_value": 18317.0,
     "total_cost_basis": 30877.4,
-    "total_unrealized_pnl": -12621.4,
-    "total_unrealized_pnl_pct": -0.4088,
-    "stronger_than_sector_count": 3,
+    "total_unrealized_pnl": -12560.4,
+    "total_unrealized_pnl_pct": -0.4068,
+    "stronger_than_sector_count": 4,
     "weaker_than_sector_count": 2,
     "above_ma20_count": 8,
     "below_ma20_count": 0,
@@ -60,11 +60,11 @@
       "recent_high_20d": 9.54,
       "recent_low_20d": 7.37,
       "industry": "包装印刷",
-      "industry_return": -0.0093,
+      "industry_return": -0.0054,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": -0.0171,
+      "relative_sector_strength": -0.021,
       "turnover_rate": null,
       "pe": null,
       "pb": null,
@@ -135,6 +135,118 @@
       "attention_level": "需要关注"
     },
     {
+      "code": "000831",
+      "name": "中国稀土",
+      "date": "2026-12-14",
+      "close": 42.94,
+      "previous_close": 43.16,
+      "change_pct": -0.0051,
+      "open": 43.16,
+      "high": 43.4,
+      "low": 42.42,
+      "amplitude": 0.0227,
+      "volume": 18915574,
+      "volume_ma5": 29603943.2,
+      "volume_ratio_5d": 0.639,
+      "volume_complete": true,
+      "ma5": 43.288,
+      "ma10": 43.225,
+      "ma20": 41.0925,
+      "ma20_distance": 0.045,
+      "recent_gain_20d": -0.1378,
+      "previous_high": 52.35,
+      "recent_support": 38.9,
+      "recent_high_20d": 47.0,
+      "recent_low_20d": 35.6,
+      "industry": "小金属",
+      "industry_return": 0.0062,
+      "industry_rank": null,
+      "limit_up_count": null,
+      "advance_ratio": null,
+      "relative_sector_strength": -0.0113,
+      "turnover_rate": null,
+      "pe": null,
+      "pb": null,
+      "market_cap": null,
+      "concepts": [
+        {
+          "code": "BK0695",
+          "name": "小金属概念"
+        },
+        {
+          "code": "BK0683",
+          "name": "央国企改革"
+        },
+        {
+          "code": "BK0578",
+          "name": "稀土永磁"
+        }
+      ],
+      "source": "sina_fallback",
+      "sources": {
+        "daily_bars": "sina_fallback",
+        "quote": "tencent",
+        "industry": "eastmoney",
+        "concepts": "eastmoney"
+      },
+      "source_timestamp": "2026-12-14",
+      "retrieved_at": "2026-12-15T08:35:11+08:00",
+      "freshness": "current",
+      "missing_data": [
+        "mootdx: mootdx is not installed",
+        "concept_quotes: not requested under rate budget"
+      ],
+      "labels": [
+        "MA20上方",
+        "缩量",
+        "弱于板块"
+      ],
+      "shares": 100,
+      "cost": 51.208,
+      "current_price": 42.94,
+      "market_value": 4294.0,
+      "cost_basis": 5120.8,
+      "unrealized_pnl": -826.8,
+      "position_return": -0.1615,
+      "volume_state": "缩量",
+      "yesterday_volume_state": "缩量",
+      "observation_levels": [
+        {
+          "label": "第一支撑",
+          "value": 38.9
+        },
+        {
+          "label": "MA20",
+          "value": 41.0925
+        },
+        {
+          "label": "昨日低点",
+          "value": 42.42
+        },
+        {
+          "label": "昨日高点",
+          "value": 43.4
+        },
+        {
+          "label": "近期前高",
+          "value": 52.35
+        },
+        {
+          "label": "20日高点",
+          "value": 47.0
+        },
+        {
+          "label": "20日低点",
+          "value": 35.6
+        }
+      ],
+      "conditional_plan": [
+        "若放量越过近期前高 52.35 且强于所属行业，观察趋势状态是否增强。"
+      ],
+      "attention_score": 70,
+      "attention_level": "需要关注"
+    },
+    {
       "code": "603002",
       "name": "宏昌电子",
       "date": "2026-12-14",
@@ -159,11 +271,11 @@
       "recent_high_20d": 14.16,
       "recent_low_20d": 10.78,
       "industry": "电子化学品Ⅱ",
-      "industry_return": 0.0071,
+      "industry_return": 0.0135,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": -0.0326,
+      "relative_sector_strength": -0.039,
       "turnover_rate": null,
       "pe": null,
       "pb": null,
@@ -260,6 +372,144 @@
       "attention_level": "需要关注"
     },
     {
+      "code": "603938",
+      "name": "三孚股份",
+      "date": "2026-12-14",
+      "close": 28.21,
+      "previous_close": 28.7,
+      "change_pct": -0.0171,
+      "open": 28.42,
+      "high": 28.88,
+      "low": 27.78,
+      "amplitude": 0.0383,
+      "volume": 6335837,
+      "volume_ma5": 6416614,
+      "volume_ratio_5d": 0.9874,
+      "volume_complete": true,
+      "ma5": 28.35,
+      "ma10": 28.746,
+      "ma20": 27.9425,
+      "ma20_distance": 0.0096,
+      "recent_gain_20d": 0.0147,
+      "previous_high": 31.59,
+      "recent_support": 26.96,
+      "recent_high_20d": 31.59,
+      "recent_low_20d": 24.57,
+      "industry": "化学原料",
+      "industry_return": -0.0052,
+      "industry_rank": null,
+      "limit_up_count": null,
+      "advance_ratio": null,
+      "relative_sector_strength": -0.0119,
+      "turnover_rate": null,
+      "pe": null,
+      "pb": null,
+      "market_cap": null,
+      "concepts": [
+        {
+          "code": "BK0981",
+          "name": "工业气体"
+        },
+        {
+          "code": "BK0977",
+          "name": "碳化硅"
+        },
+        {
+          "code": "BK0961",
+          "name": "有机硅概念"
+        },
+        {
+          "code": "BK0917",
+          "name": "半导体概念"
+        },
+        {
+          "code": "BK0864",
+          "name": "氢能源"
+        },
+        {
+          "code": "BK0512",
+          "name": "化工原料"
+        },
+        {
+          "code": "BK1778",
+          "name": "硅能源"
+        },
+        {
+          "code": "BK1660",
+          "name": "光纤概念"
+        },
+        {
+          "code": "BK1137",
+          "name": "存储芯片"
+        }
+      ],
+      "source": "sina_fallback",
+      "sources": {
+        "daily_bars": "sina_fallback",
+        "quote": "tencent",
+        "industry": "eastmoney",
+        "concepts": "eastmoney"
+      },
+      "source_timestamp": "2026-12-14",
+      "retrieved_at": "2026-12-15T08:35:39+08:00",
+      "freshness": "current",
+      "missing_data": [
+        "mootdx: mootdx is not installed",
+        "concept_quotes: not requested under rate budget",
+        "sector_history:BK1019: eastmoney recently failed: Remote end closed connection without response"
+      ],
+      "labels": [
+        "MA20上方",
+        "正常量能",
+        "弱于板块"
+      ],
+      "shares": 100,
+      "cost": 52.751,
+      "current_price": 28.21,
+      "market_value": 2821.0,
+      "cost_basis": 5275.1,
+      "unrealized_pnl": -2454.1,
+      "position_return": -0.4652,
+      "volume_state": "正常量能",
+      "yesterday_volume_state": "正常量能",
+      "observation_levels": [
+        {
+          "label": "第一支撑",
+          "value": 26.96
+        },
+        {
+          "label": "MA20",
+          "value": 27.9425
+        },
+        {
+          "label": "昨日低点",
+          "value": 27.78
+        },
+        {
+          "label": "昨日高点",
+          "value": 28.88
+        },
+        {
+          "label": "近期前高",
+          "value": 31.59
+        },
+        {
+          "label": "20日高点",
+          "value": 31.59
+        },
+        {
+          "label": "20日低点",
+          "value": 24.57
+        }
+      ],
+      "conditional_plan": [
+        "若回踩 MA20 附近且量能继续收缩，维持承接观察。",
+        "若放量越过近期前高 31.59 且强于所属行业，观察趋势状态是否增强。"
+      ],
+      "attention_score": 70,
+      "attention_level": "需要关注"
+    },
+    {
       "code": "000066",
       "name": "中国长城",
       "date": "2026-12-14",
@@ -284,11 +534,11 @@
       "recent_high_20d": 15.59,
       "recent_low_20d": 10.26,
       "industry": "计算机设备",
-      "industry_return": -0.0159,
+      "industry_return": -0.0119,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0053,
+      "relative_sector_strength": 0.0013,
       "turnover_rate": null,
       "pe": null,
       "pb": null,
@@ -502,11 +752,11 @@
       "recent_high_20d": 7.14,
       "recent_low_20d": 6.32,
       "industry": "养殖业",
-      "industry_return": -0.0241,
+      "industry_return": -0.024,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0442,
+      "relative_sector_strength": 0.0441,
       "turnover_rate": null,
       "pe": null,
       "pb": null,
@@ -615,11 +865,11 @@
       "recent_high_20d": 5.34,
       "recent_low_20d": 4.42,
       "industry": "化学制药",
-      "industry_return": -0.0101,
+      "industry_return": -0.0084,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0418,
+      "relative_sector_strength": 0.0401,
       "turnover_rate": null,
       "pe": null,
       "pb": null,
@@ -736,117 +986,6 @@
       "attention_level": "正常"
     },
     {
-      "code": "000831",
-      "name": "中国稀土",
-      "date": "2026-12-14",
-      "close": 42.94,
-      "previous_close": 43.16,
-      "change_pct": -0.0051,
-      "open": 43.16,
-      "high": 43.4,
-      "low": 42.42,
-      "amplitude": 0.0227,
-      "volume": 18915574,
-      "volume_ma5": 29603943.2,
-      "volume_ratio_5d": 0.639,
-      "volume_complete": true,
-      "ma5": 43.288,
-      "ma10": 43.225,
-      "ma20": 41.0925,
-      "ma20_distance": 0.045,
-      "recent_gain_20d": -0.1378,
-      "previous_high": 52.35,
-      "recent_support": 38.9,
-      "recent_high_20d": 47.0,
-      "recent_low_20d": 35.6,
-      "industry": "小金属",
-      "industry_return": 0.0017,
-      "industry_rank": null,
-      "limit_up_count": null,
-      "advance_ratio": null,
-      "relative_sector_strength": -0.0068,
-      "turnover_rate": null,
-      "pe": null,
-      "pb": null,
-      "market_cap": null,
-      "concepts": [
-        {
-          "code": "BK0695",
-          "name": "小金属概念"
-        },
-        {
-          "code": "BK0683",
-          "name": "央国企改革"
-        },
-        {
-          "code": "BK0578",
-          "name": "稀土永磁"
-        }
-      ],
-      "source": "sina_fallback",
-      "sources": {
-        "daily_bars": "sina_fallback",
-        "quote": "tencent",
-        "industry": "eastmoney",
-        "concepts": "eastmoney"
-      },
-      "source_timestamp": "2026-12-14",
-      "retrieved_at": "2026-12-15T08:35:11+08:00",
-      "freshness": "current",
-      "missing_data": [
-        "mootdx: mootdx is not installed",
-        "concept_quotes: not requested under rate budget"
-      ],
-      "labels": [
-        "MA20上方",
-        "缩量"
-      ],
-      "shares": 100,
-      "cost": 51.208,
-      "current_price": 42.94,
-      "market_value": 4294.0,
-      "cost_basis": 5120.8,
-      "unrealized_pnl": -826.8,
-      "position_return": -0.1615,
-      "volume_state": "缩量",
-      "yesterday_volume_state": "缩量",
-      "observation_levels": [
-        {
-          "label": "第一支撑",
-          "value": 38.9
-        },
-        {
-          "label": "MA20",
-          "value": 41.0925
-        },
-        {
-          "label": "昨日低点",
-          "value": 42.42
-        },
-        {
-          "label": "昨日高点",
-          "value": 43.4
-        },
-        {
-          "label": "近期前高",
-          "value": 52.35
-        },
-        {
-          "label": "20日高点",
-          "value": 47.0
-        },
-        {
-          "label": "20日低点",
-          "value": 35.6
-        }
-      ],
-      "conditional_plan": [
-        "若放量越过近期前高 52.35 且强于所属行业，观察趋势状态是否增强。"
-      ],
-      "attention_score": 10,
-      "attention_level": "正常"
-    },
-    {
       "code": "600172",
       "name": "黄河旋风",
       "date": "2026-12-14",
@@ -871,11 +1010,11 @@
       "recent_high_20d": 10.9,
       "recent_low_20d": 8.64,
       "industry": "通用设备",
-      "industry_return": 0.004,
+      "industry_return": 0.0089,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0176,
+      "relative_sector_strength": 0.0127,
       "turnover_rate": null,
       "pe": null,
       "pb": null,
@@ -962,143 +1101,6 @@
       ],
       "attention_score": 10,
       "attention_level": "正常"
-    },
-    {
-      "code": "603938",
-      "name": "三孚股份",
-      "date": "2026-12-14",
-      "close": 28.21,
-      "previous_close": 28.7,
-      "change_pct": -0.0171,
-      "open": 28.42,
-      "high": 28.88,
-      "low": 27.78,
-      "amplitude": 0.0383,
-      "volume": 6335837,
-      "volume_ma5": 6416614,
-      "volume_ratio_5d": 0.9874,
-      "volume_complete": true,
-      "ma5": 28.35,
-      "ma10": 28.746,
-      "ma20": 27.9425,
-      "ma20_distance": 0.0096,
-      "recent_gain_20d": 0.0147,
-      "previous_high": 31.59,
-      "recent_support": 26.96,
-      "recent_high_20d": 31.59,
-      "recent_low_20d": 24.57,
-      "industry": "化学原料",
-      "industry_return": -0.0083,
-      "industry_rank": null,
-      "limit_up_count": null,
-      "advance_ratio": null,
-      "relative_sector_strength": -0.0088,
-      "turnover_rate": null,
-      "pe": null,
-      "pb": null,
-      "market_cap": null,
-      "concepts": [
-        {
-          "code": "BK0981",
-          "name": "工业气体"
-        },
-        {
-          "code": "BK0977",
-          "name": "碳化硅"
-        },
-        {
-          "code": "BK0961",
-          "name": "有机硅概念"
-        },
-        {
-          "code": "BK0917",
-          "name": "半导体概念"
-        },
-        {
-          "code": "BK0864",
-          "name": "氢能源"
-        },
-        {
-          "code": "BK0512",
-          "name": "化工原料"
-        },
-        {
-          "code": "BK1778",
-          "name": "硅能源"
-        },
-        {
-          "code": "BK1660",
-          "name": "光纤概念"
-        },
-        {
-          "code": "BK1137",
-          "name": "存储芯片"
-        }
-      ],
-      "source": "sina_fallback",
-      "sources": {
-        "daily_bars": "sina_fallback",
-        "quote": "tencent",
-        "industry": "eastmoney",
-        "concepts": "eastmoney"
-      },
-      "source_timestamp": "2026-12-14",
-      "retrieved_at": "2026-12-15T08:35:39+08:00",
-      "freshness": "current",
-      "missing_data": [
-        "mootdx: mootdx is not installed",
-        "concept_quotes: not requested under rate budget",
-        "sector_history:BK1019: eastmoney recently failed: Remote end closed connection without response"
-      ],
-      "labels": [
-        "MA20上方",
-        "正常量能"
-      ],
-      "shares": 100,
-      "cost": 52.751,
-      "current_price": 28.21,
-      "market_value": 2821.0,
-      "cost_basis": 5275.1,
-      "unrealized_pnl": -2454.1,
-      "position_return": -0.4652,
-      "volume_state": "正常量能",
-      "yesterday_volume_state": "正常量能",
-      "observation_levels": [
-        {
-          "label": "第一支撑",
-          "value": 26.96
-        },
-        {
-          "label": "MA20",
-          "value": 27.9425
-        },
-        {
-          "label": "昨日低点",
-          "value": 27.78
-        },
-        {
-          "label": "昨日高点",
-          "value": 28.88
-        },
-        {
-          "label": "近期前高",
-          "value": 31.59
-        },
-        {
-          "label": "20日高点",
-          "value": 31.59
-        },
-        {
-          "label": "20日低点",
-          "value": 24.57
-        }
-      ],
-      "conditional_plan": [
-        "若回踩 MA20 附近且量能继续收缩，维持承接观察。",
-        "若放量越过近期前高 31.59 且强于所属行业，观察趋势状态是否增强。"
-      ],
-      "attention_score": 10,
-      "attention_level": "正常"
     }
   ],
   "holdings": [
@@ -1106,36 +1108,36 @@
       "code": "600664",
       "name": "哈药股份",
       "date": "2026-12-15",
-      "close": 5.05,
+      "close": 5.03,
       "previous_close": 5.21,
-      "change_pct": -0.0307,
+      "change_pct": -0.0345,
       "open": 5.2,
       "high": 5.39,
       "low": 4.99,
       "amplitude": 0.0768,
-      "volume": 257835500,
+      "volume": 269312300,
       "volume_ma5": 352550371.6,
-      "volume_ratio_5d": 0.7313,
+      "volume_ratio_5d": 0.7639,
       "volume_complete": false,
-      "ma5": 5.028,
-      "ma10": 4.956,
-      "ma20": 4.8775,
-      "ma20_distance": 0.0354,
-      "recent_gain_20d": 0.0412,
+      "ma5": 5.024,
+      "ma10": 4.954,
+      "ma20": 4.8765,
+      "ma20_distance": 0.0315,
+      "recent_gain_20d": 0.0371,
       "previous_high": 5.34,
       "recent_support": 4.62,
       "recent_high_20d": 5.39,
       "recent_low_20d": 4.42,
       "industry": "化学制药",
-      "industry_return": -0.0101,
+      "industry_return": -0.0084,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": -0.0206,
-      "turnover_rate": 0.1024,
-      "pe": 20.09,
-      "pb": 2.02,
-      "market_cap": 12718000000.0,
+      "relative_sector_strength": -0.0261,
+      "turnover_rate": 0.1069,
+      "pe": 20.01,
+      "pb": 2.01,
+      "market_cap": 12668000000.0,
       "concepts": [
         {
           "code": "BK0906",
@@ -1189,8 +1191,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-15T13:46:23",
-      "retrieved_at": "2026-12-15T13:46:27+08:00",
+      "source_timestamp": "2026-12-15T14:09:02",
+      "retrieved_at": "2026-12-15T14:09:06+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -1203,11 +1205,11 @@
       ],
       "shares": 300,
       "cost": 9.097,
-      "current_price": 5.05,
-      "market_value": 1515.0,
+      "current_price": 5.03,
+      "market_value": 1509.0,
       "cost_basis": 2729.1,
-      "unrealized_pnl": -1214.1,
-      "position_return": -0.4449,
+      "unrealized_pnl": -1220.1,
+      "position_return": -0.4471,
       "volume_state": "数据缺失",
       "yesterday_volume_state": "暂无数据",
       "observation_levels": [
@@ -1217,7 +1219,7 @@
         },
         {
           "label": "MA20",
-          "value": 4.8775
+          "value": 4.8765
         },
         {
           "label": "昨日低点",
@@ -1250,36 +1252,36 @@
       "code": "000066",
       "name": "中国长城",
       "date": "2026-12-15",
-      "close": 13.37,
+      "close": 13.38,
       "previous_close": 14.05,
-      "change_pct": -0.0484,
+      "change_pct": -0.0477,
       "open": 13.76,
       "high": 14.29,
       "low": 13.23,
       "amplitude": 0.0754,
-      "volume": 157783400,
+      "volume": 166422900,
       "volume_ma5": 384391060.8,
-      "volume_ratio_5d": 0.4105,
+      "volume_ratio_5d": 0.433,
       "volume_complete": false,
-      "ma5": 14.116,
-      "ma10": 13.82,
-      "ma20": 12.5535,
-      "ma20_distance": 0.065,
-      "recent_gain_20d": 0.1427,
+      "ma5": 14.118,
+      "ma10": 13.821,
+      "ma20": 12.554,
+      "ma20_distance": 0.0658,
+      "recent_gain_20d": 0.1436,
       "previous_high": 15.59,
       "recent_support": 12.2,
       "recent_high_20d": 15.59,
       "recent_low_20d": 10.26,
       "industry": "计算机设备",
-      "industry_return": -0.0159,
+      "industry_return": -0.0119,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": -0.0325,
-      "turnover_rate": 0.0489,
-      "pe": 252.39,
-      "pb": 3.83,
-      "market_cap": 43126000000.0,
+      "relative_sector_strength": -0.0358,
+      "turnover_rate": 0.0516,
+      "pe": 252.58,
+      "pb": 3.84,
+      "market_cap": 43158000000.0,
       "concepts": [
         {
           "code": "BK0988",
@@ -1405,8 +1407,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-15T13:46:27",
-      "retrieved_at": "2026-12-15T13:46:30+08:00",
+      "source_timestamp": "2026-12-15T14:09:09",
+      "retrieved_at": "2026-12-15T14:09:10+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -1419,11 +1421,11 @@
       ],
       "shares": 100,
       "cost": 16.04,
-      "current_price": 13.37,
-      "market_value": 1337.0,
+      "current_price": 13.38,
+      "market_value": 1338.0,
       "cost_basis": 1604.0,
-      "unrealized_pnl": -267.0,
-      "position_return": -0.1665,
+      "unrealized_pnl": -266.0,
+      "position_return": -0.1658,
       "volume_state": "数据缺失",
       "yesterday_volume_state": "暂无数据",
       "observation_levels": [
@@ -1433,7 +1435,7 @@
         },
         {
           "label": "MA20",
-          "value": 12.5535
+          "value": 12.554
         },
         {
           "label": "昨日低点",
@@ -1474,9 +1476,9 @@
       "high": 7.12,
       "low": 7.03,
       "amplitude": 0.0127,
-      "volume": 12316100,
+      "volume": 13683200,
       "volume_ma5": 19924366.8,
-      "volume_ratio_5d": 0.6181,
+      "volume_ratio_5d": 0.6868,
       "volume_complete": false,
       "ma5": 6.946,
       "ma10": 6.815,
@@ -1488,12 +1490,12 @@
       "recent_high_20d": 7.14,
       "recent_low_20d": 6.32,
       "industry": "养殖业",
-      "industry_return": -0.0241,
+      "industry_return": -0.024,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0199,
-      "turnover_rate": 0.0125,
+      "relative_sector_strength": 0.0198,
+      "turnover_rate": 0.0139,
       "pe": 17.54,
       "pb": 2.22,
       "market_cap": 6966000000.0,
@@ -1518,8 +1520,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-15T13:46:24",
-      "retrieved_at": "2026-12-15T13:46:25+08:00",
+      "source_timestamp": "2026-12-15T14:09:03",
+      "retrieved_at": "2026-12-15T14:09:05+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -1579,36 +1581,36 @@
       "code": "002836",
       "name": "新宏泽",
       "date": "2026-12-15",
-      "close": 8.73,
+      "close": 8.76,
       "previous_close": 8.84,
-      "change_pct": -0.0124,
+      "change_pct": -0.009,
       "open": 8.85,
       "high": 8.93,
       "low": 8.6,
       "amplitude": 0.0373,
-      "volume": 2094600,
+      "volume": 2268600,
       "volume_ma5": 3115632.8,
-      "volume_ratio_5d": 0.6723,
+      "volume_ratio_5d": 0.7281,
       "volume_complete": false,
-      "ma5": 8.738,
-      "ma10": 8.576,
-      "ma20": 8.367,
-      "ma20_distance": 0.0434,
-      "recent_gain_20d": -0.048,
+      "ma5": 8.744,
+      "ma10": 8.579,
+      "ma20": 8.3685,
+      "ma20_distance": 0.0468,
+      "recent_gain_20d": -0.0447,
       "previous_high": 9.54,
       "recent_support": 8.03,
       "recent_high_20d": 9.3,
       "recent_low_20d": 7.37,
       "industry": "包装印刷",
-      "industry_return": -0.0093,
+      "industry_return": -0.0054,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": -0.0031,
-      "turnover_rate": 0.0091,
-      "pe": 62.39,
-      "pb": 5.11,
-      "market_cap": 2011000000.0,
+      "relative_sector_strength": -0.0036,
+      "turnover_rate": 0.0098,
+      "pe": 62.6,
+      "pb": 5.13,
+      "market_cap": 2018000000.0,
       "concepts": [],
       "source": "tencent",
       "sources": {
@@ -1617,8 +1619,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-15T13:46:18",
-      "retrieved_at": "2026-12-15T13:46:29+08:00",
+      "source_timestamp": "2026-12-15T14:09:06",
+      "retrieved_at": "2026-12-15T14:09:08+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -1629,11 +1631,11 @@
       ],
       "shares": 200,
       "cost": 12.155,
-      "current_price": 8.73,
-      "market_value": 1746.0,
+      "current_price": 8.76,
+      "market_value": 1752.0,
       "cost_basis": 2431.0,
-      "unrealized_pnl": -685.0,
-      "position_return": -0.2818,
+      "unrealized_pnl": -679.0,
+      "position_return": -0.2793,
       "volume_state": "数据缺失",
       "yesterday_volume_state": "暂无数据",
       "observation_levels": [
@@ -1643,7 +1645,7 @@
         },
         {
           "label": "MA20",
-          "value": 8.367
+          "value": 8.3685
         },
         {
           "label": "昨日低点",
@@ -1676,36 +1678,36 @@
       "code": "000831",
       "name": "中国稀土",
       "date": "2026-12-15",
-      "close": 43.36,
+      "close": 43.66,
       "previous_close": 42.94,
-      "change_pct": 0.0098,
+      "change_pct": 0.0168,
       "open": 42.51,
       "high": 43.85,
       "low": 42.45,
       "amplitude": 0.0326,
-      "volume": 12999700,
+      "volume": 15470700,
       "volume_ma5": 26855063.8,
-      "volume_ratio_5d": 0.4841,
+      "volume_ratio_5d": 0.5761,
       "volume_complete": false,
-      "ma5": 43.394,
-      "ma10": 43.212,
-      "ma20": 41.0195,
-      "ma20_distance": 0.0571,
-      "recent_gain_20d": -0.0326,
+      "ma5": 43.454,
+      "ma10": 43.242,
+      "ma20": 41.0345,
+      "ma20_distance": 0.064,
+      "recent_gain_20d": -0.0259,
       "previous_high": 47.0,
       "recent_support": 41.2,
       "recent_high_20d": 46.5,
       "recent_low_20d": 35.6,
       "industry": "小金属",
-      "industry_return": 0.0017,
+      "industry_return": 0.0062,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0081,
-      "turnover_rate": 0.012199999999999999,
-      "pe": 118.43,
-      "pb": 8.85,
-      "market_cap": 46015000000.0,
+      "relative_sector_strength": 0.0106,
+      "turnover_rate": 0.0146,
+      "pe": 119.25,
+      "pb": 8.91,
+      "market_cap": 46333000000.0,
       "concepts": [
         {
           "code": "BK0695",
@@ -1727,23 +1729,24 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-15T13:46:30",
-      "retrieved_at": "2026-12-15T13:46:32+08:00",
+      "source_timestamp": "2026-12-15T14:09:09",
+      "retrieved_at": "2026-12-15T14:09:12+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
         "concept_quotes: not requested under rate budget"
       ],
       "labels": [
-        "MA20上方"
+        "MA20上方",
+        "强于板块"
       ],
       "shares": 100,
       "cost": 51.208,
-      "current_price": 43.36,
-      "market_value": 4336.0,
+      "current_price": 43.66,
+      "market_value": 4366.0,
       "cost_basis": 5120.8,
-      "unrealized_pnl": -784.8,
-      "position_return": -0.1533,
+      "unrealized_pnl": -754.8,
+      "position_return": -0.1474,
       "volume_state": "数据缺失",
       "yesterday_volume_state": "暂无数据",
       "observation_levels": [
@@ -1753,7 +1756,7 @@
         },
         {
           "label": "MA20",
-          "value": 41.0195
+          "value": 41.0345
         },
         {
           "label": "昨日低点",
@@ -1786,36 +1789,36 @@
       "code": "600172",
       "name": "黄河旋风",
       "date": "2026-12-15",
-      "close": 10.09,
+      "close": 10.14,
       "previous_close": 9.91,
-      "change_pct": 0.0182,
+      "change_pct": 0.0232,
       "open": 10.5,
       "high": 10.5,
       "low": 10.0,
       "amplitude": 0.0505,
-      "volume": 108322900,
+      "volume": 111422800,
       "volume_ma5": 59050609,
-      "volume_ratio_5d": 1.8344,
+      "volume_ratio_5d": 1.8869,
       "volume_complete": false,
-      "ma5": 9.818,
-      "ma10": 9.933,
-      "ma20": 9.759,
-      "ma20_distance": 0.0339,
-      "recent_gain_20d": 0.009,
+      "ma5": 9.828,
+      "ma10": 9.938,
+      "ma20": 9.7615,
+      "ma20_distance": 0.0388,
+      "recent_gain_20d": 0.014,
       "previous_high": 10.9,
       "recent_support": 9.31,
       "recent_high_20d": 10.9,
       "recent_low_20d": 8.64,
       "industry": "通用设备",
-      "industry_return": 0.004,
+      "industry_return": 0.0089,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0142,
-      "turnover_rate": 0.0843,
-      "pe": -19.56,
-      "pb": 59.78,
-      "market_cap": 12959000000.0,
+      "relative_sector_strength": 0.0143,
+      "turnover_rate": 0.0868,
+      "pe": -19.65,
+      "pb": 60.08,
+      "market_cap": 13022999999.999998,
       "concepts": [
         {
           "code": "BK0683",
@@ -1841,8 +1844,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-15T13:46:33",
-      "retrieved_at": "2026-12-15T13:46:34+08:00",
+      "source_timestamp": "2026-12-15T14:09:12",
+      "retrieved_at": "2026-12-15T14:09:14+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -1854,11 +1857,11 @@
       ],
       "shares": 100,
       "cost": 20.157,
-      "current_price": 10.09,
-      "market_value": 1009.0,
+      "current_price": 10.14,
+      "market_value": 1014.0,
       "cost_basis": 2015.7,
-      "unrealized_pnl": -1006.7,
-      "position_return": -0.4994,
+      "unrealized_pnl": -1001.7,
+      "position_return": -0.4969,
       "volume_state": "数据缺失",
       "yesterday_volume_state": "暂无数据",
       "observation_levels": [
@@ -1868,7 +1871,7 @@
         },
         {
           "label": "MA20",
-          "value": 9.759
+          "value": 9.7615
         },
         {
           "label": "昨日低点",
@@ -1902,36 +1905,36 @@
       "code": "603002",
       "name": "宏昌电子",
       "date": "2026-12-15",
-      "close": 12.31,
+      "close": 12.38,
       "previous_close": 12.23,
-      "change_pct": 0.0065,
+      "change_pct": 0.0123,
       "open": 12.05,
-      "high": 12.32,
+      "high": 12.48,
       "low": 11.82,
-      "amplitude": 0.0409,
-      "volume": 18657100,
+      "amplitude": 0.054,
+      "volume": 22246800,
       "volume_ma5": 29435039.2,
-      "volume_ratio_5d": 0.6338,
+      "volume_ratio_5d": 0.7558,
       "volume_complete": false,
-      "ma5": 12.348,
-      "ma10": 12.619,
-      "ma20": 12.2505,
-      "ma20_distance": 0.0049,
-      "recent_gain_20d": 0.0723,
+      "ma5": 12.362,
+      "ma10": 12.626,
+      "ma20": 12.254,
+      "ma20_distance": 0.0103,
+      "recent_gain_20d": 0.0784,
       "previous_high": 14.16,
       "recent_support": 11.92,
       "recent_high_20d": 14.16,
       "recent_low_20d": 10.78,
       "industry": "电子化学品Ⅱ",
-      "industry_return": 0.0071,
+      "industry_return": 0.0135,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": -0.0006,
-      "turnover_rate": 0.0165,
-      "pe": 52.36,
-      "pb": 3.78,
-      "market_cap": 13961000000.000002,
+      "relative_sector_strength": -0.0012,
+      "turnover_rate": 0.0196,
+      "pe": 52.66,
+      "pb": 3.8,
+      "market_cap": 14040000000.0,
       "concepts": [
         {
           "code": "BK0877",
@@ -1965,8 +1968,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-15T13:46:32",
-      "retrieved_at": "2026-12-15T13:46:36+08:00",
+      "source_timestamp": "2026-12-15T14:09:14",
+      "retrieved_at": "2026-12-15T14:09:16+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -1977,11 +1980,11 @@
       ],
       "shares": 100,
       "cost": 66.545,
-      "current_price": 12.31,
-      "market_value": 1231.0,
+      "current_price": 12.38,
+      "market_value": 1238.0,
       "cost_basis": 6654.5,
-      "unrealized_pnl": -5423.5,
-      "position_return": -0.815,
+      "unrealized_pnl": -5416.5,
+      "position_return": -0.814,
       "volume_state": "数据缺失",
       "yesterday_volume_state": "暂无数据",
       "observation_levels": [
@@ -1991,7 +1994,7 @@
         },
         {
           "label": "MA20",
-          "value": 12.2505
+          "value": 12.254
         },
         {
           "label": "昨日低点",
@@ -1999,7 +2002,7 @@
         },
         {
           "label": "昨日高点",
-          "value": 12.32
+          "value": 12.48
         },
         {
           "label": "近期前高",
@@ -2025,36 +2028,36 @@
       "code": "603938",
       "name": "三孚股份",
       "date": "2026-12-15",
-      "close": 28.4,
+      "close": 28.58,
       "previous_close": 28.21,
-      "change_pct": 0.0067,
+      "change_pct": 0.0131,
       "open": 27.9,
-      "high": 28.48,
+      "high": 28.79,
       "low": 27.61,
-      "amplitude": 0.0308,
-      "volume": 3195800,
+      "amplitude": 0.0418,
+      "volume": 3960100,
       "volume_ma5": 6102253.4,
-      "volume_ratio_5d": 0.5237,
+      "volume_ratio_5d": 0.649,
       "volume_complete": false,
-      "ma5": 28.384,
-      "ma10": 28.649,
-      "ma20": 27.9525,
-      "ma20_distance": 0.016,
-      "recent_gain_20d": 0.0071,
+      "ma5": 28.42,
+      "ma10": 28.667,
+      "ma20": 27.9615,
+      "ma20_distance": 0.0221,
+      "recent_gain_20d": 0.0135,
       "previous_high": 31.59,
       "recent_support": 26.96,
       "recent_high_20d": 31.59,
       "recent_low_20d": 24.57,
       "industry": "化学原料",
-      "industry_return": -0.0083,
+      "industry_return": -0.0052,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.015,
-      "turnover_rate": 0.0084,
-      "pe": 56.25,
-      "pb": 4.03,
-      "market_cap": 10867000000.0,
+      "relative_sector_strength": 0.0183,
+      "turnover_rate": 0.0103,
+      "pe": 56.6,
+      "pb": 4.05,
+      "market_cap": 10935000000.0,
       "concepts": [
         {
           "code": "BK0981",
@@ -2100,8 +2103,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-15T13:46:33",
-      "retrieved_at": "2026-12-15T13:46:38+08:00",
+      "source_timestamp": "2026-12-15T14:09:15",
+      "retrieved_at": "2026-12-15T14:09:18+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -2114,11 +2117,11 @@
       ],
       "shares": 100,
       "cost": 52.751,
-      "current_price": 28.4,
-      "market_value": 2840.0,
+      "current_price": 28.58,
+      "market_value": 2858.0,
       "cost_basis": 5275.1,
-      "unrealized_pnl": -2435.1,
-      "position_return": -0.4616,
+      "unrealized_pnl": -2417.1,
+      "position_return": -0.4582,
       "volume_state": "数据缺失",
       "yesterday_volume_state": "暂无数据",
       "observation_levels": [
@@ -2128,7 +2131,7 @@
         },
         {
           "label": "MA20",
-          "value": 27.9525
+          "value": 27.9615
         },
         {
           "label": "昨日低点",
@@ -2136,7 +2139,7 @@
         },
         {
           "label": "昨日高点",
-          "value": 28.48
+          "value": 28.79
         },
         {
           "label": "近期前高",
@@ -2163,10 +2166,10 @@
     "id": "astock",
     "label": "A股公开数据",
     "stage": "intraday",
-    "generated_at": "2026-12-15T13:46:40+08:00",
+    "generated_at": "2026-12-15T14:09:19+08:00",
     "source": "tencent",
-    "source_timestamp": "2026-12-15T13:46:18",
-    "retrieved_at": "2026-12-15T13:46:20+08:00",
+    "source_timestamp": "2026-12-15T14:08:57",
+    "retrieved_at": "2026-12-15T14:09:00+08:00",
     "freshness": "current",
     "last_trading_day": "2026-12-15",
     "fallback": true,
