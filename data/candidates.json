@@ -8,233 +8,39 @@
   "strong_sectors": [],
   "strong_stocks": [
     {
-      "code": "002836",
-      "name": "新宏泽",
-      "date": "2026-12-17",
-      "close": 8.59,
-      "previous_close": 8.55,
-      "change_pct": 0.0047,
-      "open": 8.59,
-      "high": 8.65,
-      "low": 8.55,
-      "amplitude": 0.0117,
-      "volume": 412900,
-      "volume_ma5": 3063986.4,
-      "volume_ratio_5d": 0.1348,
-      "volume_complete": false,
-      "ma5": 8.766,
-      "ma10": 8.582,
-      "ma20": 8.359,
-      "ma20_distance": 0.0276,
-      "recent_gain_20d": 0.0178,
-      "previous_high": 9.2,
-      "recent_support": 8.03,
-      "recent_high_20d": 9.2,
-      "recent_low_20d": 7.37,
-      "industry": "包装印刷",
-      "industry_return": 0.0043,
-      "industry_rank": null,
-      "limit_up_count": null,
-      "advance_ratio": null,
-      "relative_sector_strength": 0.0004,
-      "turnover_rate": 0.0018,
-      "pe": 61.39,
-      "pb": 5.03,
-      "market_cap": 1979000000.0,
-      "concepts": [],
-      "source": "tencent",
-      "sources": {
-        "daily_bars": "sina_fallback",
-        "quote": "tencent",
-        "industry": "eastmoney",
-        "concepts": "eastmoney"
-      },
-      "source_timestamp": "2026-12-17T09:47:33",
-      "retrieved_at": "2026-12-17T09:47:37+08:00",
-      "freshness": "current",
-      "missing_data": [
-        "mootdx: mootdx is not installed",
-        "sector_history:BK1265: eastmoney recently failed: Remote end closed connection without response"
-      ],
-      "sector": {
-        "code": "BK1265",
-        "name": "包装印刷",
-        "return_pct": 0.0043,
-        "source": "eastmoney",
-        "source_timestamp": null,
-        "retrieved_at": "2026-12-17T09:47:38+08:00",
-        "return_5d": null,
-        "return_20d": null,
-        "previous_return_pct": null,
-        "ma20_above": null,
-        "turnover_change": null,
-        "turnover_5d_change": null,
-        "history_source_timestamp": null,
-        "history_retrieved_at": null,
-        "freshness": "unknown",
-        "advance_ratio": null,
-        "limit_up_count": null,
-        "rank": null,
-        "missing_data": [
-          "return_5d",
-          "return_20d",
-          "ma20_above",
-          "turnover_change",
-          "turnover_5d_change",
-          "advance_ratio",
-          "limit_up_count",
-          "rank"
-        ],
-        "rank_total": null,
-        "rank_percentile": null,
-        "ma20_status": "数据缺失",
-        "status": "数据缺失",
-        "is_strong": false
-      },
-      "labels": [
-        "MA20上方"
-      ],
-      "conditions": [
-        {
-          "id": "shrink_pullback",
-          "name": "条件 A · 缩量回踩",
-          "checks": [
-            {
-              "label": "价格位于 MA20 观察区",
-              "met": false
-            },
-            {
-              "label": "日涨跌位于回踩区间",
-              "met": true
-            },
-            {
-              "label": "量能缩至 5 日均量阈值内",
-              "met": null
-            },
-            {
-              "label": "所属板块处于强势区",
-              "met": null
-            },
-            {
-              "label": "未明显跌破近期支撑",
-              "met": true
-            }
-          ],
-          "status": "未满足",
-          "met_count": 2,
-          "total_count": 5,
-          "missing_count": 2
-        },
-        {
-          "id": "volume_breakout",
-          "name": "条件 B · 放量突破",
-          "checks": [
-            {
-              "label": "突破近 20 日关键高点",
-              "met": false
-            },
-            {
-              "label": "成交量达到 5 日均量阈值",
-              "met": null
-            },
-            {
-              "label": "所属板块处于强势区",
-              "met": null
-            },
-            {
-              "label": "个股强于所属板块",
-              "met": true
-            },
-            {
-              "label": "距离 MA20 未超过限制",
-              "met": true
-            }
-          ],
-          "status": "未满足",
-          "met_count": 2,
-          "total_count": 5,
-          "missing_count": 2
-        },
-        {
-          "id": "strong_sector_pullback",
-          "name": "条件 C · 强势板块回踩",
-          "checks": [
-            {
-              "label": "所属板块保持强势",
-              "met": null
-            },
-            {
-              "label": "板块 5 日涨幅为正",
-              "met": null
-            },
-            {
-              "label": "股价接近 MA10 或 MA20",
-              "met": true
-            },
-            {
-              "label": "量能处于收缩状态",
-              "met": null
-            },
-            {
-              "label": "未出现趋势破坏",
-              "met": true
-            }
-          ],
-          "status": "未满足",
-          "met_count": 2,
-          "total_count": 5,
-          "missing_count": 3
-        }
-      ],
-      "strength_relation": "板块数据不足 + 个股强",
-      "priority": 3,
-      "selection_status": "等待确认",
-      "selection_reasons": [
-        "所属包装印刷板块今日涨跌 +0.43%。",
-        "个股今日涨跌 +0.47%，位于 MA20 上方 +2.76%。",
-        "当日累计成交量为前 5 个交易日均量的 13%（盘中未完成）。"
-      ],
-      "waiting_for": [
-        "等待价格回到 MA20 附近，当前距离 +2.76%",
-        "等待量能确认，当前为 5 日均量的 13%",
-        "等待包装印刷板块进入强势区"
-      ],
-      "satisfied_condition_count": 0
-    },
-    {
       "code": "000831",
       "name": "中国稀土",
       "date": "2026-12-17",
-      "close": 43.79,
+      "close": 43.45,
       "previous_close": 43.25,
-      "change_pct": 0.0125,
+      "change_pct": 0.0046,
       "open": 43.43,
       "high": 44.09,
-      "low": 43.41,
-      "amplitude": 0.0157,
-      "volume": 5123300,
+      "low": 43.35,
+      "amplitude": 0.0171,
+      "volume": 8010000,
       "volume_ma5": 23212954,
-      "volume_ratio_5d": 0.2207,
+      "volume_ratio_5d": 0.3451,
       "volume_complete": false,
-      "ma5": 43.312,
-      "ma10": 43.058,
-      "ma20": 41.3225,
-      "ma20_distance": 0.0597,
-      "recent_gain_20d": 0.0759,
+      "ma5": 43.244,
+      "ma10": 43.024,
+      "ma20": 41.3055,
+      "ma20_distance": 0.0519,
+      "recent_gain_20d": 0.0676,
       "previous_high": 46.5,
       "recent_support": 41.2,
       "recent_high_20d": 46.5,
       "recent_low_20d": 35.6,
       "industry": "小金属",
-      "industry_return": 0.0039,
+      "industry_return": 0.0034,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0086,
-      "turnover_rate": 0.0048,
-      "pe": 119.61,
-      "pb": 8.94,
-      "market_cap": 46471000000.0,
+      "relative_sector_strength": 0.0012,
+      "turnover_rate": 0.0075,
+      "pe": 118.68,
+      "pb": 8.87,
+      "market_cap": 46110000000.0,
       "concepts": [
         {
           "code": "BK0695",
@@ -256,8 +62,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-17T09:47:36",
-      "retrieved_at": "2026-12-17T09:47:40+08:00",
+      "source_timestamp": "2026-12-17T10:19:27",
+      "retrieved_at": "2026-12-17T10:19:30+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -267,10 +73,10 @@
       "sector": {
         "code": "BK1027",
         "name": "小金属",
-        "return_pct": 0.0039,
+        "return_pct": 0.0034,
         "source": "eastmoney",
         "source_timestamp": null,
-        "retrieved_at": "2026-12-17T09:47:42+08:00",
+        "retrieved_at": "2026-12-17T10:19:32+08:00",
         "return_5d": null,
         "return_20d": null,
         "previous_return_pct": null,
@@ -313,7 +119,7 @@
             },
             {
               "label": "日涨跌位于回踩区间",
-              "met": false
+              "met": true
             },
             {
               "label": "量能缩至 5 日均量阈值内",
@@ -329,7 +135,7 @@
             }
           ],
           "status": "未满足",
-          "met_count": 1,
+          "met_count": 2,
           "total_count": 5,
           "missing_count": 2
         },
@@ -398,14 +204,246 @@
       "priority": 3,
       "selection_status": "等待确认",
       "selection_reasons": [
-        "所属小金属板块今日涨跌 +0.39%。",
-        "个股今日涨跌 +1.25%，位于 MA20 上方 +5.97%。",
-        "当日累计成交量为前 5 个交易日均量的 22%（盘中未完成）。"
+        "所属小金属板块今日涨跌 +0.34%。",
+        "个股今日涨跌 +0.46%，位于 MA20 上方 +5.19%。",
+        "当日累计成交量为前 5 个交易日均量的 35%（盘中未完成）。"
       ],
       "waiting_for": [
-        "等待价格回到 MA20 附近，当前距离 +5.97%",
-        "等待量能确认，当前为 5 日均量的 22%",
+        "等待价格回到 MA20 附近，当前距离 +5.19%",
+        "等待量能确认，当前为 5 日均量的 35%",
         "等待小金属板块进入强势区"
+      ],
+      "satisfied_condition_count": 0
+    },
+    {
+      "code": "603938",
+      "name": "三孚股份",
+      "date": "2026-12-17",
+      "close": 28.6,
+      "previous_close": 28.52,
+      "change_pct": 0.0028,
+      "open": 28.8,
+      "high": 29.01,
+      "low": 28.42,
+      "amplitude": 0.0207,
+      "volume": 1268000,
+      "volume_ma5": 5977816.8,
+      "volume_ratio_5d": 0.2121,
+      "volume_complete": false,
+      "ma5": 28.528,
+      "ma10": 28.296,
+      "ma20": 28.019,
+      "ma20_distance": 0.0207,
+      "recent_gain_20d": 0.0295,
+      "previous_high": 31.59,
+      "recent_support": 26.96,
+      "recent_high_20d": 31.59,
+      "recent_low_20d": 24.57,
+      "industry": "化学原料",
+      "industry_return": 0.0019,
+      "industry_rank": null,
+      "limit_up_count": null,
+      "advance_ratio": null,
+      "relative_sector_strength": 0.0009,
+      "turnover_rate": 0.0033,
+      "pe": 56.64,
+      "pb": 4.05,
+      "market_cap": 10943000000.0,
+      "concepts": [
+        {
+          "code": "BK0981",
+          "name": "工业气体"
+        },
+        {
+          "code": "BK0977",
+          "name": "碳化硅"
+        },
+        {
+          "code": "BK0961",
+          "name": "有机硅概念"
+        },
+        {
+          "code": "BK0917",
+          "name": "半导体概念"
+        },
+        {
+          "code": "BK0864",
+          "name": "氢能源"
+        },
+        {
+          "code": "BK0512",
+          "name": "化工原料"
+        },
+        {
+          "code": "BK1778",
+          "name": "硅能源"
+        },
+        {
+          "code": "BK1660",
+          "name": "光纤概念"
+        },
+        {
+          "code": "BK1137",
+          "name": "存储芯片"
+        }
+      ],
+      "source": "tencent",
+      "sources": {
+        "daily_bars": "sina_fallback",
+        "quote": "tencent",
+        "industry": "eastmoney",
+        "concepts": "eastmoney"
+      },
+      "source_timestamp": "2026-12-17T10:19:34",
+      "retrieved_at": "2026-12-17T10:19:36+08:00",
+      "freshness": "current",
+      "missing_data": [
+        "mootdx: mootdx is not installed",
+        "concept_quotes: not requested under rate budget",
+        "sector_history:BK1019: eastmoney recently failed: Remote end closed connection without response"
+      ],
+      "sector": {
+        "code": "BK1019",
+        "name": "化学原料",
+        "return_pct": 0.0019,
+        "source": "eastmoney",
+        "source_timestamp": null,
+        "retrieved_at": "2026-12-17T10:19:38+08:00",
+        "return_5d": null,
+        "return_20d": null,
+        "previous_return_pct": null,
+        "ma20_above": null,
+        "turnover_change": null,
+        "turnover_5d_change": null,
+        "history_source_timestamp": null,
+        "history_retrieved_at": null,
+        "freshness": "unknown",
+        "advance_ratio": null,
+        "limit_up_count": null,
+        "rank": null,
+        "missing_data": [
+          "return_5d",
+          "return_20d",
+          "ma20_above",
+          "turnover_change",
+          "turnover_5d_change",
+          "advance_ratio",
+          "limit_up_count",
+          "rank"
+        ],
+        "rank_total": null,
+        "rank_percentile": null,
+        "ma20_status": "数据缺失",
+        "status": "数据缺失",
+        "is_strong": false
+      },
+      "labels": [
+        "MA20上方"
+      ],
+      "conditions": [
+        {
+          "id": "shrink_pullback",
+          "name": "条件 A · 缩量回踩",
+          "checks": [
+            {
+              "label": "价格位于 MA20 观察区",
+              "met": false
+            },
+            {
+              "label": "日涨跌位于回踩区间",
+              "met": true
+            },
+            {
+              "label": "量能缩至 5 日均量阈值内",
+              "met": null
+            },
+            {
+              "label": "所属板块处于强势区",
+              "met": null
+            },
+            {
+              "label": "未明显跌破近期支撑",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 2
+        },
+        {
+          "id": "volume_breakout",
+          "name": "条件 B · 放量突破",
+          "checks": [
+            {
+              "label": "突破近 20 日关键高点",
+              "met": false
+            },
+            {
+              "label": "成交量达到 5 日均量阈值",
+              "met": null
+            },
+            {
+              "label": "所属板块处于强势区",
+              "met": null
+            },
+            {
+              "label": "个股强于所属板块",
+              "met": true
+            },
+            {
+              "label": "距离 MA20 未超过限制",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 2
+        },
+        {
+          "id": "strong_sector_pullback",
+          "name": "条件 C · 强势板块回踩",
+          "checks": [
+            {
+              "label": "所属板块保持强势",
+              "met": null
+            },
+            {
+              "label": "板块 5 日涨幅为正",
+              "met": null
+            },
+            {
+              "label": "股价接近 MA10 或 MA20",
+              "met": true
+            },
+            {
+              "label": "量能处于收缩状态",
+              "met": null
+            },
+            {
+              "label": "未出现趋势破坏",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 3
+        }
+      ],
+      "strength_relation": "板块数据不足 + 个股强",
+      "priority": 3,
+      "selection_status": "等待确认",
+      "selection_reasons": [
+        "所属化学原料板块今日涨跌 +0.19%。",
+        "个股今日涨跌 +0.28%，位于 MA20 上方 +2.07%。",
+        "当日累计成交量为前 5 个交易日均量的 21%（盘中未完成）。"
+      ],
+      "waiting_for": [
+        "等待价格回到 MA20 附近，当前距离 +2.07%",
+        "等待量能确认，当前为 5 日均量的 21%",
+        "等待化学原料板块进入强势区"
       ],
       "satisfied_condition_count": 0
     }
@@ -413,233 +451,39 @@
   "pullback_watch": [],
   "waiting": [
     {
-      "code": "002836",
-      "name": "新宏泽",
-      "date": "2026-12-17",
-      "close": 8.59,
-      "previous_close": 8.55,
-      "change_pct": 0.0047,
-      "open": 8.59,
-      "high": 8.65,
-      "low": 8.55,
-      "amplitude": 0.0117,
-      "volume": 412900,
-      "volume_ma5": 3063986.4,
-      "volume_ratio_5d": 0.1348,
-      "volume_complete": false,
-      "ma5": 8.766,
-      "ma10": 8.582,
-      "ma20": 8.359,
-      "ma20_distance": 0.0276,
-      "recent_gain_20d": 0.0178,
-      "previous_high": 9.2,
-      "recent_support": 8.03,
-      "recent_high_20d": 9.2,
-      "recent_low_20d": 7.37,
-      "industry": "包装印刷",
-      "industry_return": 0.0043,
-      "industry_rank": null,
-      "limit_up_count": null,
-      "advance_ratio": null,
-      "relative_sector_strength": 0.0004,
-      "turnover_rate": 0.0018,
-      "pe": 61.39,
-      "pb": 5.03,
-      "market_cap": 1979000000.0,
-      "concepts": [],
-      "source": "tencent",
-      "sources": {
-        "daily_bars": "sina_fallback",
-        "quote": "tencent",
-        "industry": "eastmoney",
-        "concepts": "eastmoney"
-      },
-      "source_timestamp": "2026-12-17T09:47:33",
-      "retrieved_at": "2026-12-17T09:47:37+08:00",
-      "freshness": "current",
-      "missing_data": [
-        "mootdx: mootdx is not installed",
-        "sector_history:BK1265: eastmoney recently failed: Remote end closed connection without response"
-      ],
-      "sector": {
-        "code": "BK1265",
-        "name": "包装印刷",
-        "return_pct": 0.0043,
-        "source": "eastmoney",
-        "source_timestamp": null,
-        "retrieved_at": "2026-12-17T09:47:38+08:00",
-        "return_5d": null,
-        "return_20d": null,
-        "previous_return_pct": null,
-        "ma20_above": null,
-        "turnover_change": null,
-        "turnover_5d_change": null,
-        "history_source_timestamp": null,
-        "history_retrieved_at": null,
-        "freshness": "unknown",
-        "advance_ratio": null,
-        "limit_up_count": null,
-        "rank": null,
-        "missing_data": [
-          "return_5d",
-          "return_20d",
-          "ma20_above",
-          "turnover_change",
-          "turnover_5d_change",
-          "advance_ratio",
-          "limit_up_count",
-          "rank"
-        ],
-        "rank_total": null,
-        "rank_percentile": null,
-        "ma20_status": "数据缺失",
-        "status": "数据缺失",
-        "is_strong": false
-      },
-      "labels": [
-        "MA20上方"
-      ],
-      "conditions": [
-        {
-          "id": "shrink_pullback",
-          "name": "条件 A · 缩量回踩",
-          "checks": [
-            {
-              "label": "价格位于 MA20 观察区",
-              "met": false
-            },
-            {
-              "label": "日涨跌位于回踩区间",
-              "met": true
-            },
-            {
-              "label": "量能缩至 5 日均量阈值内",
-              "met": null
-            },
-            {
-              "label": "所属板块处于强势区",
-              "met": null
-            },
-            {
-              "label": "未明显跌破近期支撑",
-              "met": true
-            }
-          ],
-          "status": "未满足",
-          "met_count": 2,
-          "total_count": 5,
-          "missing_count": 2
-        },
-        {
-          "id": "volume_breakout",
-          "name": "条件 B · 放量突破",
-          "checks": [
-            {
-              "label": "突破近 20 日关键高点",
-              "met": false
-            },
-            {
-              "label": "成交量达到 5 日均量阈值",
-              "met": null
-            },
-            {
-              "label": "所属板块处于强势区",
-              "met": null
-            },
-            {
-              "label": "个股强于所属板块",
-              "met": true
-            },
-            {
-              "label": "距离 MA20 未超过限制",
-              "met": true
-            }
-          ],
-          "status": "未满足",
-          "met_count": 2,
-          "total_count": 5,
-          "missing_count": 2
-        },
-        {
-          "id": "strong_sector_pullback",
-          "name": "条件 C · 强势板块回踩",
-          "checks": [
-            {
-              "label": "所属板块保持强势",
-              "met": null
-            },
-            {
-              "label": "板块 5 日涨幅为正",
-              "met": null
-            },
-            {
-              "label": "股价接近 MA10 或 MA20",
-              "met": true
-            },
-            {
-              "label": "量能处于收缩状态",
-              "met": null
-            },
-            {
-              "label": "未出现趋势破坏",
-              "met": true
-            }
-          ],
-          "status": "未满足",
-          "met_count": 2,
-          "total_count": 5,
-          "missing_count": 3
-        }
-      ],
-      "strength_relation": "板块数据不足 + 个股强",
-      "priority": 3,
-      "selection_status": "等待确认",
-      "selection_reasons": [
-        "所属包装印刷板块今日涨跌 +0.43%。",
-        "个股今日涨跌 +0.47%，位于 MA20 上方 +2.76%。",
-        "当日累计成交量为前 5 个交易日均量的 13%（盘中未完成）。"
-      ],
-      "waiting_for": [
-        "等待价格回到 MA20 附近，当前距离 +2.76%",
-        "等待量能确认，当前为 5 日均量的 13%",
-        "等待包装印刷板块进入强势区"
-      ],
-      "satisfied_condition_count": 0
-    },
-    {
       "code": "000831",
       "name": "中国稀土",
       "date": "2026-12-17",
-      "close": 43.79,
+      "close": 43.45,
       "previous_close": 43.25,
-      "change_pct": 0.0125,
+      "change_pct": 0.0046,
       "open": 43.43,
       "high": 44.09,
-      "low": 43.41,
-      "amplitude": 0.0157,
-      "volume": 5123300,
+      "low": 43.35,
+      "amplitude": 0.0171,
+      "volume": 8010000,
       "volume_ma5": 23212954,
-      "volume_ratio_5d": 0.2207,
+      "volume_ratio_5d": 0.3451,
       "volume_complete": false,
-      "ma5": 43.312,
-      "ma10": 43.058,
-      "ma20": 41.3225,
-      "ma20_distance": 0.0597,
-      "recent_gain_20d": 0.0759,
+      "ma5": 43.244,
+      "ma10": 43.024,
+      "ma20": 41.3055,
+      "ma20_distance": 0.0519,
+      "recent_gain_20d": 0.0676,
       "previous_high": 46.5,
       "recent_support": 41.2,
       "recent_high_20d": 46.5,
       "recent_low_20d": 35.6,
       "industry": "小金属",
-      "industry_return": 0.0039,
+      "industry_return": 0.0034,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0086,
-      "turnover_rate": 0.0048,
-      "pe": 119.61,
-      "pb": 8.94,
-      "market_cap": 46471000000.0,
+      "relative_sector_strength": 0.0012,
+      "turnover_rate": 0.0075,
+      "pe": 118.68,
+      "pb": 8.87,
+      "market_cap": 46110000000.0,
       "concepts": [
         {
           "code": "BK0695",
@@ -661,8 +505,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-17T09:47:36",
-      "retrieved_at": "2026-12-17T09:47:40+08:00",
+      "source_timestamp": "2026-12-17T10:19:27",
+      "retrieved_at": "2026-12-17T10:19:30+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -672,10 +516,10 @@
       "sector": {
         "code": "BK1027",
         "name": "小金属",
-        "return_pct": 0.0039,
+        "return_pct": 0.0034,
         "source": "eastmoney",
         "source_timestamp": null,
-        "retrieved_at": "2026-12-17T09:47:42+08:00",
+        "retrieved_at": "2026-12-17T10:19:32+08:00",
         "return_5d": null,
         "return_20d": null,
         "previous_return_pct": null,
@@ -718,7 +562,7 @@
             },
             {
               "label": "日涨跌位于回踩区间",
-              "met": false
+              "met": true
             },
             {
               "label": "量能缩至 5 日均量阈值内",
@@ -734,7 +578,7 @@
             }
           ],
           "status": "未满足",
-          "met_count": 1,
+          "met_count": 2,
           "total_count": 5,
           "missing_count": 2
         },
@@ -803,247 +647,285 @@
       "priority": 3,
       "selection_status": "等待确认",
       "selection_reasons": [
-        "所属小金属板块今日涨跌 +0.39%。",
-        "个股今日涨跌 +1.25%，位于 MA20 上方 +5.97%。",
-        "当日累计成交量为前 5 个交易日均量的 22%（盘中未完成）。"
+        "所属小金属板块今日涨跌 +0.34%。",
+        "个股今日涨跌 +0.46%，位于 MA20 上方 +5.19%。",
+        "当日累计成交量为前 5 个交易日均量的 35%（盘中未完成）。"
       ],
       "waiting_for": [
-        "等待价格回到 MA20 附近，当前距离 +5.97%",
-        "等待量能确认，当前为 5 日均量的 22%",
+        "等待价格回到 MA20 附近，当前距离 +5.19%",
+        "等待量能确认，当前为 5 日均量的 35%",
         "等待小金属板块进入强势区"
+      ],
+      "satisfied_condition_count": 0
+    },
+    {
+      "code": "603938",
+      "name": "三孚股份",
+      "date": "2026-12-17",
+      "close": 28.6,
+      "previous_close": 28.52,
+      "change_pct": 0.0028,
+      "open": 28.8,
+      "high": 29.01,
+      "low": 28.42,
+      "amplitude": 0.0207,
+      "volume": 1268000,
+      "volume_ma5": 5977816.8,
+      "volume_ratio_5d": 0.2121,
+      "volume_complete": false,
+      "ma5": 28.528,
+      "ma10": 28.296,
+      "ma20": 28.019,
+      "ma20_distance": 0.0207,
+      "recent_gain_20d": 0.0295,
+      "previous_high": 31.59,
+      "recent_support": 26.96,
+      "recent_high_20d": 31.59,
+      "recent_low_20d": 24.57,
+      "industry": "化学原料",
+      "industry_return": 0.0019,
+      "industry_rank": null,
+      "limit_up_count": null,
+      "advance_ratio": null,
+      "relative_sector_strength": 0.0009,
+      "turnover_rate": 0.0033,
+      "pe": 56.64,
+      "pb": 4.05,
+      "market_cap": 10943000000.0,
+      "concepts": [
+        {
+          "code": "BK0981",
+          "name": "工业气体"
+        },
+        {
+          "code": "BK0977",
+          "name": "碳化硅"
+        },
+        {
+          "code": "BK0961",
+          "name": "有机硅概念"
+        },
+        {
+          "code": "BK0917",
+          "name": "半导体概念"
+        },
+        {
+          "code": "BK0864",
+          "name": "氢能源"
+        },
+        {
+          "code": "BK0512",
+          "name": "化工原料"
+        },
+        {
+          "code": "BK1778",
+          "name": "硅能源"
+        },
+        {
+          "code": "BK1660",
+          "name": "光纤概念"
+        },
+        {
+          "code": "BK1137",
+          "name": "存储芯片"
+        }
+      ],
+      "source": "tencent",
+      "sources": {
+        "daily_bars": "sina_fallback",
+        "quote": "tencent",
+        "industry": "eastmoney",
+        "concepts": "eastmoney"
+      },
+      "source_timestamp": "2026-12-17T10:19:34",
+      "retrieved_at": "2026-12-17T10:19:36+08:00",
+      "freshness": "current",
+      "missing_data": [
+        "mootdx: mootdx is not installed",
+        "concept_quotes: not requested under rate budget",
+        "sector_history:BK1019: eastmoney recently failed: Remote end closed connection without response"
+      ],
+      "sector": {
+        "code": "BK1019",
+        "name": "化学原料",
+        "return_pct": 0.0019,
+        "source": "eastmoney",
+        "source_timestamp": null,
+        "retrieved_at": "2026-12-17T10:19:38+08:00",
+        "return_5d": null,
+        "return_20d": null,
+        "previous_return_pct": null,
+        "ma20_above": null,
+        "turnover_change": null,
+        "turnover_5d_change": null,
+        "history_source_timestamp": null,
+        "history_retrieved_at": null,
+        "freshness": "unknown",
+        "advance_ratio": null,
+        "limit_up_count": null,
+        "rank": null,
+        "missing_data": [
+          "return_5d",
+          "return_20d",
+          "ma20_above",
+          "turnover_change",
+          "turnover_5d_change",
+          "advance_ratio",
+          "limit_up_count",
+          "rank"
+        ],
+        "rank_total": null,
+        "rank_percentile": null,
+        "ma20_status": "数据缺失",
+        "status": "数据缺失",
+        "is_strong": false
+      },
+      "labels": [
+        "MA20上方"
+      ],
+      "conditions": [
+        {
+          "id": "shrink_pullback",
+          "name": "条件 A · 缩量回踩",
+          "checks": [
+            {
+              "label": "价格位于 MA20 观察区",
+              "met": false
+            },
+            {
+              "label": "日涨跌位于回踩区间",
+              "met": true
+            },
+            {
+              "label": "量能缩至 5 日均量阈值内",
+              "met": null
+            },
+            {
+              "label": "所属板块处于强势区",
+              "met": null
+            },
+            {
+              "label": "未明显跌破近期支撑",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 2
+        },
+        {
+          "id": "volume_breakout",
+          "name": "条件 B · 放量突破",
+          "checks": [
+            {
+              "label": "突破近 20 日关键高点",
+              "met": false
+            },
+            {
+              "label": "成交量达到 5 日均量阈值",
+              "met": null
+            },
+            {
+              "label": "所属板块处于强势区",
+              "met": null
+            },
+            {
+              "label": "个股强于所属板块",
+              "met": true
+            },
+            {
+              "label": "距离 MA20 未超过限制",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 2
+        },
+        {
+          "id": "strong_sector_pullback",
+          "name": "条件 C · 强势板块回踩",
+          "checks": [
+            {
+              "label": "所属板块保持强势",
+              "met": null
+            },
+            {
+              "label": "板块 5 日涨幅为正",
+              "met": null
+            },
+            {
+              "label": "股价接近 MA10 或 MA20",
+              "met": true
+            },
+            {
+              "label": "量能处于收缩状态",
+              "met": null
+            },
+            {
+              "label": "未出现趋势破坏",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 3
+        }
+      ],
+      "strength_relation": "板块数据不足 + 个股强",
+      "priority": 3,
+      "selection_status": "等待确认",
+      "selection_reasons": [
+        "所属化学原料板块今日涨跌 +0.19%。",
+        "个股今日涨跌 +0.28%，位于 MA20 上方 +2.07%。",
+        "当日累计成交量为前 5 个交易日均量的 21%（盘中未完成）。"
+      ],
+      "waiting_for": [
+        "等待价格回到 MA20 附近，当前距离 +2.07%",
+        "等待量能确认，当前为 5 日均量的 21%",
+        "等待化学原料板块进入强势区"
       ],
       "satisfied_condition_count": 0
     }
   ],
   "all": [
     {
-      "code": "002836",
-      "name": "新宏泽",
-      "date": "2026-12-17",
-      "close": 8.59,
-      "previous_close": 8.55,
-      "change_pct": 0.0047,
-      "open": 8.59,
-      "high": 8.65,
-      "low": 8.55,
-      "amplitude": 0.0117,
-      "volume": 412900,
-      "volume_ma5": 3063986.4,
-      "volume_ratio_5d": 0.1348,
-      "volume_complete": false,
-      "ma5": 8.766,
-      "ma10": 8.582,
-      "ma20": 8.359,
-      "ma20_distance": 0.0276,
-      "recent_gain_20d": 0.0178,
-      "previous_high": 9.2,
-      "recent_support": 8.03,
-      "recent_high_20d": 9.2,
-      "recent_low_20d": 7.37,
-      "industry": "包装印刷",
-      "industry_return": 0.0043,
-      "industry_rank": null,
-      "limit_up_count": null,
-      "advance_ratio": null,
-      "relative_sector_strength": 0.0004,
-      "turnover_rate": 0.0018,
-      "pe": 61.39,
-      "pb": 5.03,
-      "market_cap": 1979000000.0,
-      "concepts": [],
-      "source": "tencent",
-      "sources": {
-        "daily_bars": "sina_fallback",
-        "quote": "tencent",
-        "industry": "eastmoney",
-        "concepts": "eastmoney"
-      },
-      "source_timestamp": "2026-12-17T09:47:33",
-      "retrieved_at": "2026-12-17T09:47:37+08:00",
-      "freshness": "current",
-      "missing_data": [
-        "mootdx: mootdx is not installed",
-        "sector_history:BK1265: eastmoney recently failed: Remote end closed connection without response"
-      ],
-      "sector": {
-        "code": "BK1265",
-        "name": "包装印刷",
-        "return_pct": 0.0043,
-        "source": "eastmoney",
-        "source_timestamp": null,
-        "retrieved_at": "2026-12-17T09:47:38+08:00",
-        "return_5d": null,
-        "return_20d": null,
-        "previous_return_pct": null,
-        "ma20_above": null,
-        "turnover_change": null,
-        "turnover_5d_change": null,
-        "history_source_timestamp": null,
-        "history_retrieved_at": null,
-        "freshness": "unknown",
-        "advance_ratio": null,
-        "limit_up_count": null,
-        "rank": null,
-        "missing_data": [
-          "return_5d",
-          "return_20d",
-          "ma20_above",
-          "turnover_change",
-          "turnover_5d_change",
-          "advance_ratio",
-          "limit_up_count",
-          "rank"
-        ],
-        "rank_total": null,
-        "rank_percentile": null,
-        "ma20_status": "数据缺失",
-        "status": "数据缺失",
-        "is_strong": false
-      },
-      "labels": [
-        "MA20上方"
-      ],
-      "conditions": [
-        {
-          "id": "shrink_pullback",
-          "name": "条件 A · 缩量回踩",
-          "checks": [
-            {
-              "label": "价格位于 MA20 观察区",
-              "met": false
-            },
-            {
-              "label": "日涨跌位于回踩区间",
-              "met": true
-            },
-            {
-              "label": "量能缩至 5 日均量阈值内",
-              "met": null
-            },
-            {
-              "label": "所属板块处于强势区",
-              "met": null
-            },
-            {
-              "label": "未明显跌破近期支撑",
-              "met": true
-            }
-          ],
-          "status": "未满足",
-          "met_count": 2,
-          "total_count": 5,
-          "missing_count": 2
-        },
-        {
-          "id": "volume_breakout",
-          "name": "条件 B · 放量突破",
-          "checks": [
-            {
-              "label": "突破近 20 日关键高点",
-              "met": false
-            },
-            {
-              "label": "成交量达到 5 日均量阈值",
-              "met": null
-            },
-            {
-              "label": "所属板块处于强势区",
-              "met": null
-            },
-            {
-              "label": "个股强于所属板块",
-              "met": true
-            },
-            {
-              "label": "距离 MA20 未超过限制",
-              "met": true
-            }
-          ],
-          "status": "未满足",
-          "met_count": 2,
-          "total_count": 5,
-          "missing_count": 2
-        },
-        {
-          "id": "strong_sector_pullback",
-          "name": "条件 C · 强势板块回踩",
-          "checks": [
-            {
-              "label": "所属板块保持强势",
-              "met": null
-            },
-            {
-              "label": "板块 5 日涨幅为正",
-              "met": null
-            },
-            {
-              "label": "股价接近 MA10 或 MA20",
-              "met": true
-            },
-            {
-              "label": "量能处于收缩状态",
-              "met": null
-            },
-            {
-              "label": "未出现趋势破坏",
-              "met": true
-            }
-          ],
-          "status": "未满足",
-          "met_count": 2,
-          "total_count": 5,
-          "missing_count": 3
-        }
-      ],
-      "strength_relation": "板块数据不足 + 个股强",
-      "priority": 3,
-      "selection_status": "等待确认",
-      "selection_reasons": [
-        "所属包装印刷板块今日涨跌 +0.43%。",
-        "个股今日涨跌 +0.47%，位于 MA20 上方 +2.76%。",
-        "当日累计成交量为前 5 个交易日均量的 13%（盘中未完成）。"
-      ],
-      "waiting_for": [
-        "等待价格回到 MA20 附近，当前距离 +2.76%",
-        "等待量能确认，当前为 5 日均量的 13%",
-        "等待包装印刷板块进入强势区"
-      ],
-      "satisfied_condition_count": 0
-    },
-    {
       "code": "000831",
       "name": "中国稀土",
       "date": "2026-12-17",
-      "close": 43.79,
+      "close": 43.45,
       "previous_close": 43.25,
-      "change_pct": 0.0125,
+      "change_pct": 0.0046,
       "open": 43.43,
       "high": 44.09,
-      "low": 43.41,
-      "amplitude": 0.0157,
-      "volume": 5123300,
+      "low": 43.35,
+      "amplitude": 0.0171,
+      "volume": 8010000,
       "volume_ma5": 23212954,
-      "volume_ratio_5d": 0.2207,
+      "volume_ratio_5d": 0.3451,
       "volume_complete": false,
-      "ma5": 43.312,
-      "ma10": 43.058,
-      "ma20": 41.3225,
-      "ma20_distance": 0.0597,
-      "recent_gain_20d": 0.0759,
+      "ma5": 43.244,
+      "ma10": 43.024,
+      "ma20": 41.3055,
+      "ma20_distance": 0.0519,
+      "recent_gain_20d": 0.0676,
       "previous_high": 46.5,
       "recent_support": 41.2,
       "recent_high_20d": 46.5,
       "recent_low_20d": 35.6,
       "industry": "小金属",
-      "industry_return": 0.0039,
+      "industry_return": 0.0034,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0086,
-      "turnover_rate": 0.0048,
-      "pe": 119.61,
-      "pb": 8.94,
-      "market_cap": 46471000000.0,
+      "relative_sector_strength": 0.0012,
+      "turnover_rate": 0.0075,
+      "pe": 118.68,
+      "pb": 8.87,
+      "market_cap": 46110000000.0,
       "concepts": [
         {
           "code": "BK0695",
@@ -1065,8 +947,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-17T09:47:36",
-      "retrieved_at": "2026-12-17T09:47:40+08:00",
+      "source_timestamp": "2026-12-17T10:19:27",
+      "retrieved_at": "2026-12-17T10:19:30+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -1076,10 +958,10 @@
       "sector": {
         "code": "BK1027",
         "name": "小金属",
-        "return_pct": 0.0039,
+        "return_pct": 0.0034,
         "source": "eastmoney",
         "source_timestamp": null,
-        "retrieved_at": "2026-12-17T09:47:42+08:00",
+        "retrieved_at": "2026-12-17T10:19:32+08:00",
         "return_5d": null,
         "return_20d": null,
         "previous_return_pct": null,
@@ -1122,7 +1004,7 @@
             },
             {
               "label": "日涨跌位于回踩区间",
-              "met": false
+              "met": true
             },
             {
               "label": "量能缩至 5 日均量阈值内",
@@ -1138,7 +1020,7 @@
             }
           ],
           "status": "未满足",
-          "met_count": 1,
+          "met_count": 2,
           "total_count": 5,
           "missing_count": 2
         },
@@ -1207,14 +1089,246 @@
       "priority": 3,
       "selection_status": "等待确认",
       "selection_reasons": [
-        "所属小金属板块今日涨跌 +0.39%。",
-        "个股今日涨跌 +1.25%，位于 MA20 上方 +5.97%。",
-        "当日累计成交量为前 5 个交易日均量的 22%（盘中未完成）。"
+        "所属小金属板块今日涨跌 +0.34%。",
+        "个股今日涨跌 +0.46%，位于 MA20 上方 +5.19%。",
+        "当日累计成交量为前 5 个交易日均量的 35%（盘中未完成）。"
       ],
       "waiting_for": [
-        "等待价格回到 MA20 附近，当前距离 +5.97%",
-        "等待量能确认，当前为 5 日均量的 22%",
+        "等待价格回到 MA20 附近，当前距离 +5.19%",
+        "等待量能确认，当前为 5 日均量的 35%",
         "等待小金属板块进入强势区"
+      ],
+      "satisfied_condition_count": 0
+    },
+    {
+      "code": "603938",
+      "name": "三孚股份",
+      "date": "2026-12-17",
+      "close": 28.6,
+      "previous_close": 28.52,
+      "change_pct": 0.0028,
+      "open": 28.8,
+      "high": 29.01,
+      "low": 28.42,
+      "amplitude": 0.0207,
+      "volume": 1268000,
+      "volume_ma5": 5977816.8,
+      "volume_ratio_5d": 0.2121,
+      "volume_complete": false,
+      "ma5": 28.528,
+      "ma10": 28.296,
+      "ma20": 28.019,
+      "ma20_distance": 0.0207,
+      "recent_gain_20d": 0.0295,
+      "previous_high": 31.59,
+      "recent_support": 26.96,
+      "recent_high_20d": 31.59,
+      "recent_low_20d": 24.57,
+      "industry": "化学原料",
+      "industry_return": 0.0019,
+      "industry_rank": null,
+      "limit_up_count": null,
+      "advance_ratio": null,
+      "relative_sector_strength": 0.0009,
+      "turnover_rate": 0.0033,
+      "pe": 56.64,
+      "pb": 4.05,
+      "market_cap": 10943000000.0,
+      "concepts": [
+        {
+          "code": "BK0981",
+          "name": "工业气体"
+        },
+        {
+          "code": "BK0977",
+          "name": "碳化硅"
+        },
+        {
+          "code": "BK0961",
+          "name": "有机硅概念"
+        },
+        {
+          "code": "BK0917",
+          "name": "半导体概念"
+        },
+        {
+          "code": "BK0864",
+          "name": "氢能源"
+        },
+        {
+          "code": "BK0512",
+          "name": "化工原料"
+        },
+        {
+          "code": "BK1778",
+          "name": "硅能源"
+        },
+        {
+          "code": "BK1660",
+          "name": "光纤概念"
+        },
+        {
+          "code": "BK1137",
+          "name": "存储芯片"
+        }
+      ],
+      "source": "tencent",
+      "sources": {
+        "daily_bars": "sina_fallback",
+        "quote": "tencent",
+        "industry": "eastmoney",
+        "concepts": "eastmoney"
+      },
+      "source_timestamp": "2026-12-17T10:19:34",
+      "retrieved_at": "2026-12-17T10:19:36+08:00",
+      "freshness": "current",
+      "missing_data": [
+        "mootdx: mootdx is not installed",
+        "concept_quotes: not requested under rate budget",
+        "sector_history:BK1019: eastmoney recently failed: Remote end closed connection without response"
+      ],
+      "sector": {
+        "code": "BK1019",
+        "name": "化学原料",
+        "return_pct": 0.0019,
+        "source": "eastmoney",
+        "source_timestamp": null,
+        "retrieved_at": "2026-12-17T10:19:38+08:00",
+        "return_5d": null,
+        "return_20d": null,
+        "previous_return_pct": null,
+        "ma20_above": null,
+        "turnover_change": null,
+        "turnover_5d_change": null,
+        "history_source_timestamp": null,
+        "history_retrieved_at": null,
+        "freshness": "unknown",
+        "advance_ratio": null,
+        "limit_up_count": null,
+        "rank": null,
+        "missing_data": [
+          "return_5d",
+          "return_20d",
+          "ma20_above",
+          "turnover_change",
+          "turnover_5d_change",
+          "advance_ratio",
+          "limit_up_count",
+          "rank"
+        ],
+        "rank_total": null,
+        "rank_percentile": null,
+        "ma20_status": "数据缺失",
+        "status": "数据缺失",
+        "is_strong": false
+      },
+      "labels": [
+        "MA20上方"
+      ],
+      "conditions": [
+        {
+          "id": "shrink_pullback",
+          "name": "条件 A · 缩量回踩",
+          "checks": [
+            {
+              "label": "价格位于 MA20 观察区",
+              "met": false
+            },
+            {
+              "label": "日涨跌位于回踩区间",
+              "met": true
+            },
+            {
+              "label": "量能缩至 5 日均量阈值内",
+              "met": null
+            },
+            {
+              "label": "所属板块处于强势区",
+              "met": null
+            },
+            {
+              "label": "未明显跌破近期支撑",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 2
+        },
+        {
+          "id": "volume_breakout",
+          "name": "条件 B · 放量突破",
+          "checks": [
+            {
+              "label": "突破近 20 日关键高点",
+              "met": false
+            },
+            {
+              "label": "成交量达到 5 日均量阈值",
+              "met": null
+            },
+            {
+              "label": "所属板块处于强势区",
+              "met": null
+            },
+            {
+              "label": "个股强于所属板块",
+              "met": true
+            },
+            {
+              "label": "距离 MA20 未超过限制",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 2
+        },
+        {
+          "id": "strong_sector_pullback",
+          "name": "条件 C · 强势板块回踩",
+          "checks": [
+            {
+              "label": "所属板块保持强势",
+              "met": null
+            },
+            {
+              "label": "板块 5 日涨幅为正",
+              "met": null
+            },
+            {
+              "label": "股价接近 MA10 或 MA20",
+              "met": true
+            },
+            {
+              "label": "量能处于收缩状态",
+              "met": null
+            },
+            {
+              "label": "未出现趋势破坏",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 3
+        }
+      ],
+      "strength_relation": "板块数据不足 + 个股强",
+      "priority": 3,
+      "selection_status": "等待确认",
+      "selection_reasons": [
+        "所属化学原料板块今日涨跌 +0.19%。",
+        "个股今日涨跌 +0.28%，位于 MA20 上方 +2.07%。",
+        "当日累计成交量为前 5 个交易日均量的 21%（盘中未完成）。"
+      ],
+      "waiting_for": [
+        "等待价格回到 MA20 附近，当前距离 +2.07%",
+        "等待量能确认，当前为 5 日均量的 21%",
+        "等待化学原料板块进入强势区"
       ],
       "satisfied_condition_count": 0
     }
@@ -1223,10 +1337,10 @@
     "id": "astock",
     "label": "A股公开数据",
     "stage": "intraday",
-    "generated_at": "2026-12-17T09:47:47+08:00",
+    "generated_at": "2026-12-17T10:19:38+08:00",
     "source": "tencent",
-    "source_timestamp": "2026-12-17T09:47:27",
-    "retrieved_at": "2026-12-17T09:47:28+08:00",
+    "source_timestamp": "2026-12-17T10:19:15",
+    "retrieved_at": "2026-12-17T10:19:18+08:00",
     "freshness": "current",
     "last_trading_day": "2026-12-17",
     "fallback": true,

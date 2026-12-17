@@ -6,24 +6,359 @@
   },
   "holdings": [
     {
+      "code": "600172",
+      "name": "黄河旋风",
+      "industry": "通用设备",
+      "current_price": 10.04,
+      "open": 10.2,
+      "high": 10.49,
+      "low": 10.01,
+      "volume": 47376400,
+      "turnover_rate": 0.0369,
+      "pe": -19.46,
+      "pb": 59.49,
+      "market_cap": 12894999999.999998,
+      "realtime_volume_ratio": null,
+      "vwap": null,
+      "sector_return": 0.0073,
+      "source": "tencent",
+      "source_timestamp": "2026-12-17T10:19:30",
+      "retrieved_at": "2026-12-17T10:19:32+08:00",
+      "freshness": "current",
+      "missing_data": [
+        "concept_quotes: not requested under rate budget",
+        "mootdx: mootdx is not installed",
+        "realtime_volume_ratio",
+        "sector_history:BK0545: eastmoney recently failed: Remote end closed connection without response",
+        "volume_ratio_5d: intraday partial",
+        "vwap"
+      ],
+      "shares": 100,
+      "cost": 20.157,
+      "cost_basis": 2015.7,
+      "market_value": 1004.0,
+      "unrealized_pnl": -1011.7,
+      "position_return": -0.5019,
+      "change_pct": -0.0147,
+      "amplitude": 0.0471,
+      "ma20": 9.794,
+      "ma5": 9.976,
+      "ma10": 9.833,
+      "ma20_distance": 0.0251,
+      "volume_ma5": 85280984.6,
+      "volume_ratio_5d": 0.5555,
+      "volume_complete": false,
+      "volume_state": "数据缺失",
+      "concepts": [
+        {
+          "code": "BK0683",
+          "name": "央国企改革"
+        },
+        {
+          "code": "BK0523",
+          "name": "新材料"
+        },
+        {
+          "code": "BK0494",
+          "name": "节能环保"
+        },
+        {
+          "code": "BK1023",
+          "name": "培育钻石"
+        }
+      ],
+      "sources": {
+        "daily_bars": "sina_fallback",
+        "quote": "tencent",
+        "industry": "eastmoney",
+        "concepts": "eastmoney"
+      },
+      "relative_sector_strength": -0.022,
+      "statuses": [
+        "MA20上方",
+        "弱于板块",
+        "冲高回落"
+      ],
+      "flags": {
+        "rush_fade": true,
+        "bottom_rebound": false,
+        "volume_expansion": false,
+        "key_level_break": false
+      },
+      "conditional_note": "当前从日内高点回落，结合量能与板块同步性继续观察结构变化。",
+      "attention_score": 70
+    },
+    {
+      "code": "002458",
+      "name": "益生股份",
+      "industry": "养殖业",
+      "current_price": 6.94,
+      "open": 6.93,
+      "high": 6.98,
+      "low": 6.92,
+      "volume": 2931200,
+      "turnover_rate": 0.003,
+      "pe": 17.22,
+      "pb": 2.18,
+      "market_cap": 6838000000.0,
+      "realtime_volume_ratio": null,
+      "vwap": null,
+      "sector_return": 0.0054,
+      "source": "tencent",
+      "source_timestamp": "2026-12-17T10:19:21",
+      "retrieved_at": "2026-12-17T10:19:23+08:00",
+      "freshness": "current",
+      "missing_data": [
+        "concept_quotes: not requested under rate budget",
+        "mootdx: mootdx is not installed",
+        "realtime_volume_ratio",
+        "sector_history:BK1259: eastmoney recently failed: Remote end closed connection without response",
+        "volume_ratio_5d: intraday partial",
+        "vwap"
+      ],
+      "shares": 600,
+      "cost": 8.412,
+      "cost_basis": 5047.2,
+      "market_value": 4164.0,
+      "unrealized_pnl": -883.2,
+      "position_return": -0.175,
+      "change_pct": 0.0,
+      "amplitude": 0.0086,
+      "ma20": 6.751,
+      "ma5": 7.002,
+      "ma10": 6.875,
+      "ma20_distance": 0.028,
+      "volume_ma5": 19407065.4,
+      "volume_ratio_5d": 0.151,
+      "volume_complete": false,
+      "volume_state": "数据缺失",
+      "concepts": [
+        {
+          "code": "BK0892",
+          "name": "乳业"
+        },
+        {
+          "code": "BK0887",
+          "name": "鸡肉概念"
+        },
+        {
+          "code": "BK0882",
+          "name": "猪肉概念"
+        }
+      ],
+      "sources": {
+        "daily_bars": "sina_fallback",
+        "quote": "tencent",
+        "industry": "eastmoney",
+        "concepts": "eastmoney"
+      },
+      "relative_sector_strength": -0.0054,
+      "statuses": [
+        "MA20上方",
+        "正常"
+      ],
+      "flags": {
+        "rush_fade": false,
+        "bottom_rebound": false,
+        "volume_expansion": false,
+        "key_level_break": false
+      },
+      "conditional_note": "当前仍位于 MA20 上方，量能状态以已取得的数据为准，暂未出现结构性变化。",
+      "attention_score": 10
+    },
+    {
+      "code": "600664",
+      "name": "哈药股份",
+      "industry": "化学制药",
+      "current_price": 4.91,
+      "open": 4.95,
+      "high": 4.98,
+      "low": 4.88,
+      "volume": 56314400,
+      "turnover_rate": 0.022400000000000003,
+      "pe": 19.53,
+      "pb": 1.96,
+      "market_cap": 12366000000.0,
+      "realtime_volume_ratio": null,
+      "vwap": null,
+      "sector_return": 0.0025,
+      "source": "tencent",
+      "source_timestamp": "2026-12-17T10:19:21",
+      "retrieved_at": "2026-12-17T10:19:25+08:00",
+      "freshness": "current",
+      "missing_data": [
+        "concept_quotes: not requested under rate budget",
+        "mootdx: mootdx is not installed",
+        "realtime_volume_ratio",
+        "sector_history:BK0465: eastmoney recently failed: Remote end closed connection without response",
+        "volume_ratio_5d: intraday partial",
+        "vwap"
+      ],
+      "shares": 300,
+      "cost": 9.097,
+      "cost_basis": 2729.1,
+      "market_value": 1473.0,
+      "unrealized_pnl": -1256.1,
+      "position_return": -0.4603,
+      "change_pct": -0.002,
+      "amplitude": 0.0203,
+      "ma20": 4.894,
+      "ma5": 5.03,
+      "ma10": 4.95,
+      "ma20_distance": 0.0033,
+      "volume_ma5": 308074058.2,
+      "volume_ratio_5d": 0.1828,
+      "volume_complete": false,
+      "volume_state": "数据缺失",
+      "concepts": [
+        {
+          "code": "BK0906",
+          "name": "流感"
+        },
+        {
+          "code": "BK0852",
+          "name": "冷链物流"
+        },
+        {
+          "code": "BK0838",
+          "name": "东北振兴"
+        },
+        {
+          "code": "BK0653",
+          "name": "养老概念"
+        },
+        {
+          "code": "BK0615",
+          "name": "中药概念"
+        },
+        {
+          "code": "BK1776",
+          "name": "黑龙江自贸区"
+        },
+        {
+          "code": "BK1775",
+          "name": "民营医院"
+        },
+        {
+          "code": "BK1763",
+          "name": "医药电商"
+        },
+        {
+          "code": "BK1657",
+          "name": "病原体防治"
+        },
+        {
+          "code": "BK1106",
+          "name": "创新药"
+        },
+        {
+          "code": "BK1078",
+          "name": "肝炎概念"
+        }
+      ],
+      "sources": {
+        "daily_bars": "sina_fallback",
+        "quote": "tencent",
+        "industry": "eastmoney",
+        "concepts": "eastmoney"
+      },
+      "relative_sector_strength": -0.0045,
+      "statuses": [
+        "MA20上方",
+        "正常"
+      ],
+      "flags": {
+        "rush_fade": false,
+        "bottom_rebound": false,
+        "volume_expansion": false,
+        "key_level_break": false
+      },
+      "conditional_note": "当前仍位于 MA20 上方，量能状态以已取得的数据为准，暂未出现结构性变化。",
+      "attention_score": 10
+    },
+    {
+      "code": "002836",
+      "name": "新宏泽",
+      "industry": "包装印刷",
+      "current_price": 8.57,
+      "open": 8.59,
+      "high": 8.65,
+      "low": 8.55,
+      "volume": 860500,
+      "turnover_rate": 0.0037,
+      "pe": 61.25,
+      "pb": 5.01,
+      "market_cap": 1975000000.0,
+      "realtime_volume_ratio": null,
+      "vwap": null,
+      "sector_return": 0.0044,
+      "source": "tencent",
+      "source_timestamp": "2026-12-17T10:19:24",
+      "retrieved_at": "2026-12-17T10:19:27+08:00",
+      "freshness": "current",
+      "missing_data": [
+        "mootdx: mootdx is not installed",
+        "realtime_volume_ratio",
+        "sector_history:BK1265: eastmoney recently failed: Remote end closed connection without response",
+        "volume_ratio_5d: intraday partial",
+        "vwap"
+      ],
+      "shares": 200,
+      "cost": 12.155,
+      "cost_basis": 2431.0,
+      "market_value": 1714.0,
+      "unrealized_pnl": -717.0,
+      "position_return": -0.2949,
+      "change_pct": 0.0023,
+      "amplitude": 0.0117,
+      "ma20": 8.358,
+      "ma5": 8.762,
+      "ma10": 8.58,
+      "ma20_distance": 0.0254,
+      "volume_ma5": 3063986.4,
+      "volume_ratio_5d": 0.2808,
+      "volume_complete": false,
+      "volume_state": "数据缺失",
+      "concepts": [],
+      "sources": {
+        "daily_bars": "sina_fallback",
+        "quote": "tencent",
+        "industry": "eastmoney",
+        "concepts": "eastmoney"
+      },
+      "relative_sector_strength": -0.0021,
+      "statuses": [
+        "MA20上方",
+        "正常"
+      ],
+      "flags": {
+        "rush_fade": false,
+        "bottom_rebound": false,
+        "volume_expansion": false,
+        "key_level_break": false
+      },
+      "conditional_note": "当前仍位于 MA20 上方，量能状态以已取得的数据为准，暂未出现结构性变化。",
+      "attention_score": 10
+    },
+    {
       "code": "000066",
       "name": "中国长城",
       "industry": "计算机设备",
-      "current_price": 12.72,
+      "current_price": 12.97,
       "open": 12.81,
-      "high": 12.89,
-      "low": 12.7,
-      "volume": 23831200,
-      "turnover_rate": 0.0074,
-      "pe": 240.12,
-      "pb": 3.65,
-      "market_cap": 41030000000.0,
+      "high": 13.05,
+      "low": 12.67,
+      "volume": 63654800,
+      "turnover_rate": 0.0197,
+      "pe": 244.84,
+      "pb": 3.72,
+      "market_cap": 41836000000.0,
       "realtime_volume_ratio": null,
       "vwap": null,
-      "sector_return": 0.0141,
+      "sector_return": 0.0174,
       "source": "tencent",
-      "source_timestamp": "2026-12-17T09:47:36",
-      "retrieved_at": "2026-12-17T09:47:38+08:00",
+      "source_timestamp": "2026-12-17T10:19:27",
+      "retrieved_at": "2026-12-17T10:19:28+08:00",
       "freshness": "current",
       "missing_data": [
         "concept_quotes: not requested under rate budget",
@@ -35,17 +370,17 @@
       "shares": 100,
       "cost": 16.04,
       "cost_basis": 1604.0,
-      "market_value": 1272.0,
-      "unrealized_pnl": -332.0,
-      "position_return": -0.207,
-      "change_pct": -0.0039,
-      "amplitude": 0.0149,
-      "ma20": 12.658,
-      "ma5": 13.378,
-      "ma10": 13.785,
-      "ma20_distance": 0.0049,
+      "market_value": 1297.0,
+      "unrealized_pnl": -307.0,
+      "position_return": -0.1914,
+      "change_pct": 0.0157,
+      "amplitude": 0.0298,
+      "ma20": 12.6705,
+      "ma5": 13.428,
+      "ma10": 13.81,
+      "ma20_distance": 0.0236,
       "volume_ma5": 302419846.4,
-      "volume_ratio_5d": 0.0788,
+      "volume_ratio_5d": 0.2105,
       "volume_complete": false,
       "volume_state": "数据缺失",
       "concepts": [
@@ -172,259 +507,7 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "relative_sector_strength": -0.018,
-      "statuses": [
-        "MA20上方",
-        "弱于板块"
-      ],
-      "flags": {
-        "rush_fade": false,
-        "bottom_rebound": false,
-        "volume_expansion": false,
-        "key_level_break": false
-      },
-      "conditional_note": "当前仍位于 MA20 上方，量能状态以已取得的数据为准，暂未出现结构性变化。",
-      "attention_score": 70
-    },
-    {
-      "code": "002458",
-      "name": "益生股份",
-      "industry": "养殖业",
-      "current_price": 6.96,
-      "open": 6.93,
-      "high": 6.98,
-      "low": 6.92,
-      "volume": 1593600,
-      "turnover_rate": 0.0016,
-      "pe": 17.27,
-      "pb": 2.18,
-      "market_cap": 6858000000.0,
-      "realtime_volume_ratio": null,
-      "vwap": null,
-      "sector_return": 0.0075,
-      "source": "tencent",
-      "source_timestamp": "2026-12-17T09:47:30",
-      "retrieved_at": "2026-12-17T09:47:33+08:00",
-      "freshness": "current",
-      "missing_data": [
-        "concept_quotes: not requested under rate budget",
-        "mootdx: mootdx is not installed",
-        "realtime_volume_ratio",
-        "sector_history:BK1259: eastmoney recently failed: Remote end closed connection without response",
-        "volume_ratio_5d: intraday partial",
-        "vwap"
-      ],
-      "shares": 600,
-      "cost": 8.412,
-      "cost_basis": 5047.2,
-      "market_value": 4176.0,
-      "unrealized_pnl": -871.2,
-      "position_return": -0.1726,
-      "change_pct": 0.0029,
-      "amplitude": 0.0086,
-      "ma20": 6.752,
-      "ma5": 7.006,
-      "ma10": 6.877,
-      "ma20_distance": 0.0308,
-      "volume_ma5": 19407065.4,
-      "volume_ratio_5d": 0.0821,
-      "volume_complete": false,
-      "volume_state": "数据缺失",
-      "concepts": [
-        {
-          "code": "BK0892",
-          "name": "乳业"
-        },
-        {
-          "code": "BK0887",
-          "name": "鸡肉概念"
-        },
-        {
-          "code": "BK0882",
-          "name": "猪肉概念"
-        }
-      ],
-      "sources": {
-        "daily_bars": "sina_fallback",
-        "quote": "tencent",
-        "industry": "eastmoney",
-        "concepts": "eastmoney"
-      },
-      "relative_sector_strength": -0.0046,
-      "statuses": [
-        "MA20上方",
-        "正常"
-      ],
-      "flags": {
-        "rush_fade": false,
-        "bottom_rebound": false,
-        "volume_expansion": false,
-        "key_level_break": false
-      },
-      "conditional_note": "当前仍位于 MA20 上方，量能状态以已取得的数据为准，暂未出现结构性变化。",
-      "attention_score": 10
-    },
-    {
-      "code": "600664",
-      "name": "哈药股份",
-      "industry": "化学制药",
-      "current_price": 4.91,
-      "open": 4.95,
-      "high": 4.98,
-      "low": 4.91,
-      "volume": 29361900,
-      "turnover_rate": 0.011699999999999999,
-      "pe": 19.53,
-      "pb": 1.96,
-      "market_cap": 12366000000.0,
-      "realtime_volume_ratio": null,
-      "vwap": null,
-      "sector_return": 0.0034,
-      "source": "tencent",
-      "source_timestamp": "2026-12-17T09:47:33",
-      "retrieved_at": "2026-12-17T09:47:35+08:00",
-      "freshness": "current",
-      "missing_data": [
-        "concept_quotes: not requested under rate budget",
-        "mootdx: mootdx is not installed",
-        "realtime_volume_ratio",
-        "sector_history:BK0465: eastmoney recently failed: Remote end closed connection without response",
-        "volume_ratio_5d: intraday partial",
-        "vwap"
-      ],
-      "shares": 300,
-      "cost": 9.097,
-      "cost_basis": 2729.1,
-      "market_value": 1473.0,
-      "unrealized_pnl": -1256.1,
-      "position_return": -0.4603,
-      "change_pct": -0.002,
-      "amplitude": 0.0142,
-      "ma20": 4.894,
-      "ma5": 5.03,
-      "ma10": 4.95,
-      "ma20_distance": 0.0033,
-      "volume_ma5": 308074058.2,
-      "volume_ratio_5d": 0.0953,
-      "volume_complete": false,
-      "volume_state": "数据缺失",
-      "concepts": [
-        {
-          "code": "BK0906",
-          "name": "流感"
-        },
-        {
-          "code": "BK0852",
-          "name": "冷链物流"
-        },
-        {
-          "code": "BK0838",
-          "name": "东北振兴"
-        },
-        {
-          "code": "BK0653",
-          "name": "养老概念"
-        },
-        {
-          "code": "BK0615",
-          "name": "中药概念"
-        },
-        {
-          "code": "BK1776",
-          "name": "黑龙江自贸区"
-        },
-        {
-          "code": "BK1775",
-          "name": "民营医院"
-        },
-        {
-          "code": "BK1763",
-          "name": "医药电商"
-        },
-        {
-          "code": "BK1657",
-          "name": "病原体防治"
-        },
-        {
-          "code": "BK1106",
-          "name": "创新药"
-        },
-        {
-          "code": "BK1078",
-          "name": "肝炎概念"
-        }
-      ],
-      "sources": {
-        "daily_bars": "sina_fallback",
-        "quote": "tencent",
-        "industry": "eastmoney",
-        "concepts": "eastmoney"
-      },
-      "relative_sector_strength": -0.0054,
-      "statuses": [
-        "MA20上方",
-        "正常"
-      ],
-      "flags": {
-        "rush_fade": false,
-        "bottom_rebound": false,
-        "volume_expansion": false,
-        "key_level_break": false
-      },
-      "conditional_note": "当前仍位于 MA20 上方，量能状态以已取得的数据为准，暂未出现结构性变化。",
-      "attention_score": 10
-    },
-    {
-      "code": "002836",
-      "name": "新宏泽",
-      "industry": "包装印刷",
-      "current_price": 8.59,
-      "open": 8.59,
-      "high": 8.65,
-      "low": 8.55,
-      "volume": 412900,
-      "turnover_rate": 0.0018,
-      "pe": 61.39,
-      "pb": 5.03,
-      "market_cap": 1979000000.0,
-      "realtime_volume_ratio": null,
-      "vwap": null,
-      "sector_return": 0.0043,
-      "source": "tencent",
-      "source_timestamp": "2026-12-17T09:47:33",
-      "retrieved_at": "2026-12-17T09:47:37+08:00",
-      "freshness": "current",
-      "missing_data": [
-        "mootdx: mootdx is not installed",
-        "realtime_volume_ratio",
-        "sector_history:BK1265: eastmoney recently failed: Remote end closed connection without response",
-        "volume_ratio_5d: intraday partial",
-        "vwap"
-      ],
-      "shares": 200,
-      "cost": 12.155,
-      "cost_basis": 2431.0,
-      "market_value": 1718.0,
-      "unrealized_pnl": -713.0,
-      "position_return": -0.2933,
-      "change_pct": 0.0047,
-      "amplitude": 0.0117,
-      "ma20": 8.359,
-      "ma5": 8.766,
-      "ma10": 8.582,
-      "ma20_distance": 0.0276,
-      "volume_ma5": 3063986.4,
-      "volume_ratio_5d": 0.1348,
-      "volume_complete": false,
-      "volume_state": "数据缺失",
-      "concepts": [],
-      "sources": {
-        "daily_bars": "sina_fallback",
-        "quote": "tencent",
-        "industry": "eastmoney",
-        "concepts": "eastmoney"
-      },
-      "relative_sector_strength": 0.0004,
+      "relative_sector_strength": -0.0017,
       "statuses": [
         "MA20上方",
         "正常"
@@ -442,21 +525,21 @@
       "code": "000831",
       "name": "中国稀土",
       "industry": "小金属",
-      "current_price": 43.79,
+      "current_price": 43.45,
       "open": 43.43,
       "high": 44.09,
-      "low": 43.41,
-      "volume": 5123300,
-      "turnover_rate": 0.0048,
-      "pe": 119.61,
-      "pb": 8.94,
-      "market_cap": 46471000000.0,
+      "low": 43.35,
+      "volume": 8010000,
+      "turnover_rate": 0.0075,
+      "pe": 118.68,
+      "pb": 8.87,
+      "market_cap": 46110000000.0,
       "realtime_volume_ratio": null,
       "vwap": null,
-      "sector_return": 0.0039,
+      "sector_return": 0.0034,
       "source": "tencent",
-      "source_timestamp": "2026-12-17T09:47:36",
-      "retrieved_at": "2026-12-17T09:47:40+08:00",
+      "source_timestamp": "2026-12-17T10:19:27",
+      "retrieved_at": "2026-12-17T10:19:30+08:00",
       "freshness": "current",
       "missing_data": [
         "concept_quotes: not requested under rate budget",
@@ -469,17 +552,17 @@
       "shares": 100,
       "cost": 51.208,
       "cost_basis": 5120.8,
-      "market_value": 4379.0,
-      "unrealized_pnl": -741.8,
-      "position_return": -0.1449,
-      "change_pct": 0.0125,
-      "amplitude": 0.0157,
-      "ma20": 41.3225,
-      "ma5": 43.312,
-      "ma10": 43.058,
-      "ma20_distance": 0.0597,
+      "market_value": 4345.0,
+      "unrealized_pnl": -775.8,
+      "position_return": -0.1515,
+      "change_pct": 0.0046,
+      "amplitude": 0.0171,
+      "ma20": 41.3055,
+      "ma5": 43.244,
+      "ma10": 43.024,
+      "ma20_distance": 0.0519,
       "volume_ma5": 23212954,
-      "volume_ratio_5d": 0.2207,
+      "volume_ratio_5d": 0.3451,
       "volume_complete": false,
       "volume_state": "数据缺失",
       "concepts": [
@@ -502,7 +585,7 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "relative_sector_strength": 0.0086,
+      "relative_sector_strength": 0.0012,
       "statuses": [
         "MA20上方",
         "正常"
@@ -517,106 +600,24 @@
       "attention_score": 10
     },
     {
-      "code": "600172",
-      "name": "黄河旋风",
-      "industry": "通用设备",
-      "current_price": 10.22,
-      "open": 10.2,
-      "high": 10.49,
-      "low": 10.2,
-      "volume": 31603200,
-      "turnover_rate": 0.0246,
-      "pe": -19.81,
-      "pb": 60.55,
-      "market_cap": 13126000000.0,
-      "realtime_volume_ratio": null,
-      "vwap": null,
-      "sector_return": 0.0059,
-      "source": "tencent",
-      "source_timestamp": "2026-12-17T09:47:39",
-      "retrieved_at": "2026-12-17T09:47:42+08:00",
-      "freshness": "current",
-      "missing_data": [
-        "concept_quotes: not requested under rate budget",
-        "mootdx: mootdx is not installed",
-        "realtime_volume_ratio",
-        "sector_history:BK0545: eastmoney recently failed: Remote end closed connection without response",
-        "volume_ratio_5d: intraday partial",
-        "vwap"
-      ],
-      "shares": 100,
-      "cost": 20.157,
-      "cost_basis": 2015.7,
-      "market_value": 1022.0,
-      "unrealized_pnl": -993.7,
-      "position_return": -0.493,
-      "change_pct": 0.0029,
-      "amplitude": 0.0285,
-      "ma20": 9.803,
-      "ma5": 10.012,
-      "ma10": 9.851,
-      "ma20_distance": 0.0425,
-      "volume_ma5": 85280984.6,
-      "volume_ratio_5d": 0.3706,
-      "volume_complete": false,
-      "volume_state": "数据缺失",
-      "concepts": [
-        {
-          "code": "BK0683",
-          "name": "央国企改革"
-        },
-        {
-          "code": "BK0523",
-          "name": "新材料"
-        },
-        {
-          "code": "BK0494",
-          "name": "节能环保"
-        },
-        {
-          "code": "BK1023",
-          "name": "培育钻石"
-        }
-      ],
-      "sources": {
-        "daily_bars": "sina_fallback",
-        "quote": "tencent",
-        "industry": "eastmoney",
-        "concepts": "eastmoney"
-      },
-      "relative_sector_strength": -0.003,
-      "statuses": [
-        "MA20上方",
-        "冲高回落"
-      ],
-      "flags": {
-        "rush_fade": true,
-        "bottom_rebound": false,
-        "volume_expansion": false,
-        "key_level_break": false
-      },
-      "conditional_note": "当前从日内高点回落，结合量能与板块同步性继续观察结构变化。",
-      "attention_score": 10
-    },
-    {
       "code": "603002",
       "name": "宏昌电子",
       "industry": "电子化学品Ⅱ",
-      "current_price": 12.43,
+      "current_price": 12.5,
       "open": 12.51,
       "high": 12.59,
-      "low": 12.42,
-      "volume": 4296200,
-      "turnover_rate": 0.0038,
-      "pe": 52.88,
-      "pb": 3.82,
-      "market_cap": 14097000000.0,
+      "low": 12.38,
+      "volume": 7669400,
+      "turnover_rate": 0.0068000000000000005,
+      "pe": 53.17,
+      "pb": 3.84,
+      "market_cap": 14176000000.0,
       "realtime_volume_ratio": null,
       "vwap": null,
-      "sector_return": 0.0028,
+      "sector_return": 0.0091,
       "source": "tencent",
-      "source_timestamp": "2026-12-17T09:47:41",
-      "retrieved_at": "2026-12-17T09:47:44+08:00",
+      "source_timestamp": "2026-12-17T10:19:32",
+      "retrieved_at": "2026-12-17T10:19:34+08:00",
       "freshness": "current",
       "missing_data": [
         "concept_quotes: not requested under rate budget",
@@ -629,17 +630,17 @@
       "shares": 100,
       "cost": 66.545,
       "cost_basis": 6654.5,
-      "market_value": 1243.0,
-      "unrealized_pnl": -5411.5,
-      "position_return": -0.8132,
-      "change_pct": 0.0016,
-      "amplitude": 0.0137,
-      "ma20": 12.323,
-      "ma5": 12.394,
-      "ma10": 12.389,
-      "ma20_distance": 0.0087,
+      "market_value": 1250.0,
+      "unrealized_pnl": -5404.5,
+      "position_return": -0.8122,
+      "change_pct": 0.0073,
+      "amplitude": 0.0169,
+      "ma20": 12.3265,
+      "ma5": 12.408,
+      "ma10": 12.396,
+      "ma20_distance": 0.0141,
       "volume_ma5": 28814962.6,
-      "volume_ratio_5d": 0.1491,
+      "volume_ratio_5d": 0.2662,
       "volume_complete": false,
       "volume_state": "数据缺失",
       "concepts": [
@@ -674,7 +675,7 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "relative_sector_strength": -0.0012,
+      "relative_sector_strength": -0.0018,
       "statuses": [
         "MA20上方",
         "正常"
@@ -692,21 +693,21 @@
       "code": "603938",
       "name": "三孚股份",
       "industry": "化学原料",
-      "current_price": 28.45,
+      "current_price": 28.6,
       "open": 28.8,
       "high": 29.01,
-      "low": 28.43,
-      "volume": 690300,
-      "turnover_rate": 0.0018,
-      "pe": 56.35,
-      "pb": 4.03,
-      "market_cap": 10886000000.0,
+      "low": 28.42,
+      "volume": 1268000,
+      "turnover_rate": 0.0033,
+      "pe": 56.64,
+      "pb": 4.05,
+      "market_cap": 10943000000.0,
       "realtime_volume_ratio": null,
       "vwap": null,
-      "sector_return": 0.0016,
+      "sector_return": 0.0019,
       "source": "tencent",
-      "source_timestamp": "2026-12-17T09:47:43",
-      "retrieved_at": "2026-12-17T09:47:46+08:00",
+      "source_timestamp": "2026-12-17T10:19:34",
+      "retrieved_at": "2026-12-17T10:19:36+08:00",
       "freshness": "current",
       "missing_data": [
         "concept_quotes: not requested under rate budget",
@@ -719,17 +720,17 @@
       "shares": 100,
       "cost": 52.751,
       "cost_basis": 5275.1,
-      "market_value": 2845.0,
-      "unrealized_pnl": -2430.1,
-      "position_return": -0.4607,
-      "change_pct": -0.0025,
-      "amplitude": 0.0203,
-      "ma20": 28.0115,
-      "ma5": 28.498,
-      "ma10": 28.281,
-      "ma20_distance": 0.0157,
+      "market_value": 2860.0,
+      "unrealized_pnl": -2415.1,
+      "position_return": -0.4578,
+      "change_pct": 0.0028,
+      "amplitude": 0.0207,
+      "ma20": 28.019,
+      "ma5": 28.528,
+      "ma10": 28.296,
+      "ma20_distance": 0.0207,
       "volume_ma5": 5977816.8,
-      "volume_ratio_5d": 0.1155,
+      "volume_ratio_5d": 0.2121,
       "volume_complete": false,
       "volume_state": "数据缺失",
       "concepts": [
@@ -776,7 +777,7 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "relative_sector_strength": -0.0041,
+      "relative_sector_strength": 0.0009,
       "statuses": [
         "MA20上方",
         "正常"
@@ -795,10 +796,10 @@
     "id": "astock",
     "label": "A股公开数据",
     "stage": "intraday",
-    "generated_at": "2026-12-17T09:47:47+08:00",
+    "generated_at": "2026-12-17T10:19:38+08:00",
     "source": "tencent",
-    "source_timestamp": "2026-12-17T09:47:27",
-    "retrieved_at": "2026-12-17T09:47:28+08:00",
+    "source_timestamp": "2026-12-17T10:19:15",
+    "retrieved_at": "2026-12-17T10:19:18+08:00",
     "freshness": "current",
     "last_trading_day": "2026-12-17",
     "fallback": true,
