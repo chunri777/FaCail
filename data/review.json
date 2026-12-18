@@ -2,20 +2,20 @@
   "summary": {
     "trade_date": "2026-12-18",
     "holding_count": 8,
-    "portfolio_change_pct": -0.0052,
-    "total_market_value": 17899.0,
+    "portfolio_change_pct": -0.0054,
+    "total_market_value": 17895.0,
     "total_cost_basis": 30877.4,
-    "total_unrealized_pnl": -12978.4,
-    "total_unrealized_pnl_pct": -0.4203,
-    "stronger_than_sector_count": 2,
+    "total_unrealized_pnl": -12982.4,
+    "total_unrealized_pnl_pct": -0.4204,
+    "stronger_than_sector_count": 1,
     "weaker_than_sector_count": 2,
     "above_ma20_count": 4,
     "below_ma20_count": 4,
-    "shrink_pullback_count": 0,
+    "shrink_pullback_count": 5,
     "abnormal_volume_count": 0,
     "trend_break_count": 0,
     "anomaly_count": 4,
-    "narrative": "最近交易日组合 -0.52%，当前市值 17,899.00 元，相对持仓成本浮动盈亏 -12,978.40 元。8 只持仓中，4 只位于 MA20 上方，2 只弱于所属板块。缩量回踩 0 只，放量异常 0 只，趋势破坏 0 只。整体继续以结构变化和板块同步性为观察重点。"
+    "narrative": "最近交易日组合 -0.54%，当前市值 17,895.00 元，相对持仓成本浮动盈亏 -12,982.40 元。8 只持仓中，4 只位于 MA20 上方，2 只弱于所属板块。缩量回踩 5 只，放量异常 0 只，趋势破坏 0 只。整体继续以结构变化和板块同步性为观察重点。"
   },
   "holdings": [
     {
@@ -25,24 +25,24 @@
       "shares": 100,
       "cost": 16.04,
       "cost_basis": 1604.0,
-      "market_value": 1258.0,
-      "unrealized_pnl": -346.0,
-      "position_return": -0.2157,
-      "change_pct": -0.0202,
+      "market_value": 1252.0,
+      "unrealized_pnl": -352.0,
+      "position_return": -0.2195,
+      "change_pct": -0.0249,
       "high": 13.05,
-      "low": 12.57,
-      "amplitude": 0.0374,
-      "ma5": 13.078,
-      "ma10": 13.638,
-      "ma20": 12.7555,
-      "ma20_distance": -0.0138,
-      "volume": 105182200,
+      "low": 12.46,
+      "amplitude": 0.046,
+      "ma5": 13.066,
+      "ma10": 13.632,
+      "ma20": 12.7525,
+      "ma20_distance": -0.0182,
+      "volume": 136329600,
       "volume_ma5": 245497475.6,
-      "volume_ratio_5d": 0.4284,
-      "volume_state": "数据缺失",
-      "turnover_rate": 0.0326,
-      "industry_return": -0.0098,
-      "relative_sector_strength": -0.0104,
+      "volume_ratio_5d": 0.5553,
+      "volume_state": "缩量",
+      "turnover_rate": 0.042300000000000004,
+      "industry_return": -0.0102,
+      "relative_sector_strength": -0.0147,
       "concepts": [
         {
           "code": "BK0988",
@@ -165,6 +165,7 @@
         "MA20下方",
         "跌破 MA20",
         "接近支撑",
+        "缩量",
         "弱于板块"
       ],
       "source": "tencent",
@@ -174,19 +175,20 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-18T14:25:15",
-      "retrieved_at": "2026-12-18T14:25:16+08:00",
+      "source_timestamp": "2026-12-18T15:10:15",
+      "retrieved_at": "2026-12-18T15:10:19+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
         "concept_quotes: not requested under rate budget",
         "sector_history:BK0735: eastmoney recently failed: Remote end closed connection without response"
       ],
-      "what_happened": "最近交易日涨跌 -2.02%，高低 13.05/12.57，振幅 +3.74%；位于 MA20 下方，距 MA20 -1.38%。行业涨跌 -0.98%，个股相对行业 -1.04%；量能状态暂无完整数据，冲高回落。",
+      "what_happened": "最近交易日涨跌 -2.49%，高低 13.05/12.46，振幅 +4.60%；位于 MA20 下方，距 MA20 -1.82%。行业涨跌 -1.02%，个股相对行业 -1.47%；缩量，为前 5 日均量的 56%，冲高回落。",
       "changes_from_yesterday": [
-        "收盘由 12.84 变为 12.58，涨跌 -2.02%",
-        "距 MA20 由 +1.39% 变为 -1.38%",
-        "昨日 MA20 上方 → 今日跌破"
+        "收盘由 12.84 变为 12.52，涨跌 -2.49%",
+        "距 MA20 由 +1.39% 变为 -1.82%",
+        "昨日 MA20 上方 → 今日跌破",
+        "量能比由 0.52 倍变为 0.56 倍"
       ]
     },
     {
@@ -196,24 +198,24 @@
       "shares": 100,
       "cost": 66.545,
       "cost_basis": 6654.5,
-      "market_value": 1214.0,
-      "unrealized_pnl": -5440.5,
-      "position_return": -0.8176,
-      "change_pct": -0.0194,
+      "market_value": 1211.0,
+      "unrealized_pnl": -5443.5,
+      "position_return": -0.818,
+      "change_pct": -0.0218,
       "high": 12.64,
-      "low": 12.1,
-      "amplitude": 0.0436,
-      "ma5": 12.302,
-      "ma10": 12.333,
-      "ma20": 12.3495,
-      "ma20_distance": -0.017,
-      "volume": 17851200,
+      "low": 12.07,
+      "amplitude": 0.046,
+      "ma5": 12.296,
+      "ma10": 12.33,
+      "ma20": 12.348,
+      "ma20_distance": -0.0193,
+      "volume": 22221100,
       "volume_ma5": 26255922.4,
-      "volume_ratio_5d": 0.6799,
-      "volume_state": "数据缺失",
-      "turnover_rate": 0.015700000000000002,
-      "industry_return": -0.0141,
-      "relative_sector_strength": -0.0053,
+      "volume_ratio_5d": 0.8463,
+      "volume_state": "正常量能",
+      "turnover_rate": 0.0196,
+      "industry_return": -0.0179,
+      "relative_sector_strength": -0.0039,
       "concepts": [
         {
           "code": "BK0877",
@@ -242,7 +244,8 @@
       ],
       "labels": [
         "MA20下方",
-        "跌破 MA20"
+        "跌破 MA20",
+        "正常量能"
       ],
       "source": "tencent",
       "sources": {
@@ -251,19 +254,21 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-18T14:25:18",
-      "retrieved_at": "2026-12-18T14:25:21+08:00",
+      "source_timestamp": "2026-12-18T15:10:09",
+      "retrieved_at": "2026-12-18T15:10:26+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
         "concept_quotes: not requested under rate budget",
         "sector_history:BK1039: eastmoney recently failed: Remote end closed connection without response"
       ],
-      "what_happened": "最近交易日涨跌 -1.94%，高低 12.64/12.10，振幅 +4.36%；位于 MA20 下方，距 MA20 -1.70%。行业涨跌 -1.41%，个股相对行业 -0.53%；量能状态暂无完整数据，冲高回落。",
+      "what_happened": "最近交易日涨跌 -2.18%，高低 12.64/12.07，振幅 +4.60%；位于 MA20 下方，距 MA20 -1.93%。行业涨跌 -1.79%，个股相对行业 -0.39%；正常量能，为前 5 日均量的 85%，冲高回落。",
       "changes_from_yesterday": [
-        "收盘由 12.38 变为 12.14，涨跌 -1.94%",
-        "距 MA20 由 +0.48% 变为 -1.70%",
-        "昨日 MA20 上方 → 今日跌破"
+        "收盘由 12.38 变为 12.11，涨跌 -2.18%",
+        "距 MA20 由 +0.48% 变为 -1.93%",
+        "昨日 MA20 上方 → 今日跌破",
+        "量能比由 0.65 倍变为 0.85 倍",
+        "昨日缩量 → 今日正常量能"
       ]
     },
     {
@@ -273,24 +278,24 @@
       "shares": 100,
       "cost": 52.751,
       "cost_basis": 5275.1,
-      "market_value": 2795.0,
-      "unrealized_pnl": -2480.1,
-      "position_return": -0.4702,
-      "change_pct": -0.0165,
+      "market_value": 2791.0,
+      "unrealized_pnl": -2484.1,
+      "position_return": -0.4709,
+      "change_pct": -0.0179,
       "high": 28.99,
-      "low": 27.85,
-      "amplitude": 0.0401,
-      "ma5": 28.342,
-      "ma10": 28.246,
-      "ma20": 28.105,
-      "ma20_distance": -0.0055,
-      "volume": 2865000,
+      "low": 27.75,
+      "amplitude": 0.0436,
+      "ma5": 28.334,
+      "ma10": 28.242,
+      "ma20": 28.103,
+      "ma20_distance": -0.0069,
+      "volume": 3507600,
       "volume_ma5": 5390198.4,
-      "volume_ratio_5d": 0.5315,
-      "volume_state": "数据缺失",
-      "turnover_rate": 0.0075,
-      "industry_return": -0.0003,
-      "relative_sector_strength": -0.0162,
+      "volume_ratio_5d": 0.6507,
+      "volume_state": "缩量",
+      "turnover_rate": 0.0092,
+      "industry_return": -0.0009,
+      "relative_sector_strength": -0.017,
       "concepts": [
         {
           "code": "BK0981",
@@ -332,6 +337,7 @@
       "labels": [
         "MA20下方",
         "跌破 MA20",
+        "缩量",
         "弱于板块"
       ],
       "source": "tencent",
@@ -341,18 +347,19 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-18T14:25:22",
-      "retrieved_at": "2026-12-18T14:25:23+08:00",
+      "source_timestamp": "2026-12-18T15:10:10",
+      "retrieved_at": "2026-12-18T15:10:27+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
         "concept_quotes: not requested under rate budget"
       ],
-      "what_happened": "最近交易日涨跌 -1.65%，高低 28.99/27.85，振幅 +4.01%；位于 MA20 下方，距 MA20 -0.55%。行业涨跌 -0.03%，个股相对行业 -1.62%；量能状态暂无完整数据，冲高回落。",
+      "what_happened": "最近交易日涨跌 -1.79%，高低 28.99/27.75，振幅 +4.36%；位于 MA20 下方，距 MA20 -0.69%。行业涨跌 -0.09%，个股相对行业 -1.70%；缩量，为前 5 日均量的 65%，冲高回落。",
       "changes_from_yesterday": [
-        "收盘由 28.42 变为 27.95，涨跌 -1.65%",
-        "距 MA20 由 +1.46% 变为 -0.55%",
-        "昨日 MA20 上方 → 今日跌破"
+        "收盘由 28.42 变为 27.91，涨跌 -1.79%",
+        "距 MA20 由 +1.46% 变为 -0.69%",
+        "昨日 MA20 上方 → 今日跌破",
+        "量能比由 0.63 倍变为 0.65 倍"
       ]
     },
     {
@@ -362,24 +369,24 @@
       "shares": 300,
       "cost": 9.097,
       "cost_basis": 2729.1,
-      "market_value": 1461.0,
-      "unrealized_pnl": -1268.1,
-      "position_return": -0.4647,
-      "change_pct": -0.002,
+      "market_value": 1464.0,
+      "unrealized_pnl": -1265.1,
+      "position_return": -0.4636,
+      "change_pct": 0.0,
       "high": 4.99,
-      "low": 4.86,
-      "amplitude": 0.0266,
-      "ma5": 4.988,
-      "ma10": 4.963,
-      "ma20": 4.9105,
-      "ma20_distance": -0.0082,
-      "volume": 163174700,
+      "low": 4.85,
+      "amplitude": 0.0287,
+      "ma5": 4.99,
+      "ma10": 4.964,
+      "ma20": 4.911,
+      "ma20_distance": -0.0063,
+      "volume": 186990400,
       "volume_ma5": 256701565.8,
-      "volume_ratio_5d": 0.6357,
-      "volume_state": "数据缺失",
-      "turnover_rate": 0.06480000000000001,
-      "industry_return": 0.0015,
-      "relative_sector_strength": -0.0035,
+      "volume_ratio_5d": 0.7284,
+      "volume_state": "缩量",
+      "turnover_rate": 0.0742,
+      "industry_return": 0.0024,
+      "relative_sector_strength": -0.0024,
       "concepts": [
         {
           "code": "BK0906",
@@ -427,7 +434,8 @@
         }
       ],
       "labels": [
-        "MA20下方"
+        "MA20下方",
+        "缩量"
       ],
       "source": "tencent",
       "sources": {
@@ -436,18 +444,19 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-18T14:25:11",
-      "retrieved_at": "2026-12-18T14:25:12+08:00",
+      "source_timestamp": "2026-12-18T15:10:14",
+      "retrieved_at": "2026-12-18T15:10:16+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
         "concept_quotes: not requested under rate budget",
         "sector_history:BK0465: eastmoney recently failed: Remote end closed connection without response"
       ],
-      "what_happened": "最近交易日涨跌 -0.20%，高低 4.99/4.86，振幅 +2.66%；位于 MA20 下方，距 MA20 -0.82%。行业涨跌 +0.15%，个股相对行业 -0.35%；量能状态暂无完整数据，未触发特定日内结构规则。",
+      "what_happened": "最近交易日涨跌 +0.00%，高低 4.99/4.85，振幅 +2.87%；位于 MA20 下方，距 MA20 -0.63%。行业涨跌 +0.24%，个股相对行业 -0.24%；缩量，为前 5 日均量的 73%，未触发特定日内结构规则。",
       "changes_from_yesterday": [
-        "收盘由 4.88 变为 4.87，涨跌 -0.20%",
-        "距 MA20 由 -0.26% 变为 -0.82%"
+        "收盘由 4.88 变为 4.88，涨跌 +0.00%",
+        "距 MA20 由 -0.26% 变为 -0.63%",
+        "量能比由 0.43 倍变为 0.73 倍"
       ]
     },
     {
@@ -457,24 +466,24 @@
       "shares": 600,
       "cost": 8.412,
       "cost_basis": 5047.2,
-      "market_value": 4116.0,
-      "unrealized_pnl": -931.2,
-      "position_return": -0.1845,
-      "change_pct": 0.0015,
+      "market_value": 4110.0,
+      "unrealized_pnl": -937.2,
+      "position_return": -0.1857,
+      "change_pct": 0.0,
       "high": 6.94,
       "low": 6.84,
       "amplitude": 0.0146,
-      "ma5": 6.964,
-      "ma10": 6.895,
-      "ma20": 6.756,
-      "ma20_distance": 0.0154,
-      "volume": 7706800,
+      "ma5": 6.962,
+      "ma10": 6.894,
+      "ma20": 6.7555,
+      "ma20_distance": 0.014,
+      "volume": 9182400,
       "volume_ma5": 17982099.6,
-      "volume_ratio_5d": 0.4286,
-      "volume_state": "数据缺失",
-      "turnover_rate": 0.0078000000000000005,
-      "industry_return": -0.009,
-      "relative_sector_strength": 0.0105,
+      "volume_ratio_5d": 0.5106,
+      "volume_state": "缩量",
+      "turnover_rate": 0.009300000000000001,
+      "industry_return": -0.0084,
+      "relative_sector_strength": 0.0084,
       "concepts": [
         {
           "code": "BK0892",
@@ -491,7 +500,7 @@
       ],
       "labels": [
         "MA20上方",
-        "强于板块"
+        "缩量"
       ],
       "source": "tencent",
       "sources": {
@@ -500,18 +509,19 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-18T14:25:09",
-      "retrieved_at": "2026-12-18T14:25:10+08:00",
+      "source_timestamp": "2026-12-18T15:09:45",
+      "retrieved_at": "2026-12-18T15:10:14+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
         "concept_quotes: not requested under rate budget",
         "sector_history:BK1259: eastmoney recently failed: Remote end closed connection without response"
       ],
-      "what_happened": "最近交易日涨跌 +0.15%，高低 6.94/6.84，振幅 +1.46%；位于 MA20 上方，距 MA20 +1.54%。行业涨跌 -0.90%，个股相对行业 +1.05%；量能状态暂无完整数据，未触发特定日内结构规则。",
+      "what_happened": "最近交易日涨跌 +0.00%，高低 6.94/6.84，振幅 +1.46%；位于 MA20 上方，距 MA20 +1.40%。行业涨跌 -0.84%，个股相对行业 +0.84%；缩量，为前 5 日均量的 51%，未触发特定日内结构规则。",
       "changes_from_yesterday": [
-        "收盘由 6.85 变为 6.86，涨跌 +0.15%",
-        "距 MA20 由 +1.53% 变为 +1.54%"
+        "收盘由 6.85 变为 6.85，涨跌 +0.00%",
+        "距 MA20 由 +1.53% 变为 +1.40%",
+        "量能比由 0.55 倍变为 0.51 倍"
       ]
     },
     {
@@ -521,27 +531,28 @@
       "shares": 200,
       "cost": 12.155,
       "cost_basis": 2431.0,
-      "market_value": 1754.0,
-      "unrealized_pnl": -677.0,
-      "position_return": -0.2785,
-      "change_pct": 0.0174,
+      "market_value": 1758.0,
+      "unrealized_pnl": -673.0,
+      "position_return": -0.2768,
+      "change_pct": 0.0197,
       "high": 8.9,
       "low": 8.65,
       "amplitude": 0.029,
-      "ma5": 8.71,
-      "ma10": 8.642,
-      "ma20": 8.4075,
-      "ma20_distance": 0.0431,
-      "volume": 2266000,
+      "ma5": 8.714,
+      "ma10": 8.644,
+      "ma20": 8.4085,
+      "ma20_distance": 0.0454,
+      "volume": 2479700,
       "volume_ma5": 2962357.6,
-      "volume_ratio_5d": 0.7649,
-      "volume_state": "数据缺失",
-      "turnover_rate": 0.0098,
-      "industry_return": -0.003,
-      "relative_sector_strength": 0.0204,
+      "volume_ratio_5d": 0.8371,
+      "volume_state": "正常量能",
+      "turnover_rate": 0.0108,
+      "industry_return": -0.0028,
+      "relative_sector_strength": 0.0225,
       "concepts": [],
       "labels": [
         "MA20上方",
+        "正常量能",
         "强于板块"
       ],
       "source": "tencent",
@@ -551,17 +562,19 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-18T14:25:12",
-      "retrieved_at": "2026-12-18T14:25:14+08:00",
+      "source_timestamp": "2026-12-18T15:10:15",
+      "retrieved_at": "2026-12-18T15:10:18+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
         "sector_history:BK1265: eastmoney recently failed: Remote end closed connection without response"
       ],
-      "what_happened": "最近交易日涨跌 +1.74%，高低 8.90/8.65，振幅 +2.90%；位于 MA20 上方，距 MA20 +4.31%。行业涨跌 -0.30%，个股相对行业 +2.04%；量能状态暂无完整数据，未触发特定日内结构规则。",
+      "what_happened": "最近交易日涨跌 +1.97%，高低 8.90/8.65，振幅 +2.90%；位于 MA20 上方，距 MA20 +4.54%。行业涨跌 -0.28%，个股相对行业 +2.25%；正常量能，为前 5 日均量的 84%，未触发特定日内结构规则。",
       "changes_from_yesterday": [
-        "收盘由 8.62 变为 8.77，涨跌 +1.74%",
-        "距 MA20 由 +3.10% 变为 +4.31%"
+        "收盘由 8.62 变为 8.79，涨跌 +1.97%",
+        "距 MA20 由 +3.10% 变为 +4.54%",
+        "量能比由 0.64 倍变为 0.84 倍",
+        "昨日缩量 → 今日正常量能"
       ]
     },
     {
@@ -571,24 +584,24 @@
       "shares": 100,
       "cost": 51.208,
       "cost_basis": 5120.8,
-      "market_value": 4315.0,
-      "unrealized_pnl": -805.8,
-      "position_return": -0.1574,
-      "change_pct": -0.0023,
+      "market_value": 4325.0,
+      "unrealized_pnl": -795.8,
+      "position_return": -0.1554,
+      "change_pct": 0.0,
       "high": 43.96,
       "low": 42.52,
       "amplitude": 0.0333,
-      "ma5": 43.202,
-      "ma10": 43.154,
-      "ma20": 41.62,
-      "ma20_distance": 0.0368,
-      "volume": 17578700,
+      "ma5": 43.222,
+      "ma10": 43.164,
+      "ma20": 41.625,
+      "ma20_distance": 0.039,
+      "volume": 20771700,
       "volume_ma5": 19313741,
-      "volume_ratio_5d": 0.9102,
-      "volume_state": "数据缺失",
-      "turnover_rate": 0.0166,
-      "industry_return": -0.003,
-      "relative_sector_strength": 0.0007,
+      "volume_ratio_5d": 1.0755,
+      "volume_state": "正常量能",
+      "turnover_rate": 0.0196,
+      "industry_return": -0.0015,
+      "relative_sector_strength": 0.0015,
       "concepts": [
         {
           "code": "BK0695",
@@ -604,7 +617,8 @@
         }
       ],
       "labels": [
-        "MA20上方"
+        "MA20上方",
+        "正常量能"
       ],
       "source": "tencent",
       "sources": {
@@ -613,18 +627,20 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-18T14:25:15",
-      "retrieved_at": "2026-12-18T14:25:18+08:00",
+      "source_timestamp": "2026-12-18T15:10:00",
+      "retrieved_at": "2026-12-18T15:10:21+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
         "concept_quotes: not requested under rate budget",
         "sector_history:BK1027: eastmoney recently failed: Remote end closed connection without response"
       ],
-      "what_happened": "最近交易日涨跌 -0.23%，高低 43.96/42.52，振幅 +3.33%；位于 MA20 上方，距 MA20 +3.68%。行业涨跌 -0.30%，个股相对行业 +0.07%；量能状态暂无完整数据，未触发特定日内结构规则。",
+      "what_happened": "最近交易日涨跌 +0.00%，高低 43.96/42.52，振幅 +3.33%；位于 MA20 上方，距 MA20 +3.90%。行业涨跌 -0.15%，个股相对行业 +0.15%；正常量能，为前 5 日均量的 108%，未触发特定日内结构规则。",
       "changes_from_yesterday": [
-        "收盘由 43.25 变为 43.15，涨跌 -0.23%",
-        "距 MA20 由 +4.73% 变为 +3.68%"
+        "收盘由 43.25 变为 43.25，涨跌 +0.00%",
+        "距 MA20 由 +4.73% 变为 +3.90%",
+        "量能比由 0.74 倍变为 1.08 倍",
+        "昨日缩量 → 今日正常量能"
       ]
     },
     {
@@ -634,24 +650,24 @@
       "shares": 100,
       "cost": 20.157,
       "cost_basis": 2015.7,
-      "market_value": 986.0,
-      "unrealized_pnl": -1029.7,
-      "position_return": -0.5108,
-      "change_pct": -0.0189,
+      "market_value": 984.0,
+      "unrealized_pnl": -1031.7,
+      "position_return": -0.5118,
+      "change_pct": -0.0209,
       "high": 10.35,
       "low": 9.82,
       "amplitude": 0.0527,
-      "ma5": 10.01,
-      "ma10": 9.836,
-      "ma20": 9.829,
-      "ma20_distance": 0.0032,
-      "volume": 56179300,
+      "ma5": 10.006,
+      "ma10": 9.834,
+      "ma20": 9.828,
+      "ma20_distance": 0.0012,
+      "volume": 65104300,
       "volume_ma5": 89648958.8,
-      "volume_ratio_5d": 0.6267,
-      "volume_state": "数据缺失",
-      "turnover_rate": 0.0437,
-      "industry_return": -0.0103,
-      "relative_sector_strength": -0.0086,
+      "volume_ratio_5d": 0.7262,
+      "volume_state": "缩量",
+      "turnover_rate": 0.0507,
+      "industry_return": -0.0115,
+      "relative_sector_strength": -0.0094,
       "concepts": [
         {
           "code": "BK0683",
@@ -671,7 +687,8 @@
         }
       ],
       "labels": [
-        "MA20上方"
+        "MA20上方",
+        "缩量"
       ],
       "source": "tencent",
       "sources": {
@@ -680,29 +697,31 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-18T14:25:19",
-      "retrieved_at": "2026-12-18T14:25:19+08:00",
+      "source_timestamp": "2026-12-18T15:10:13",
+      "retrieved_at": "2026-12-18T15:10:23+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
         "concept_quotes: not requested under rate budget",
         "sector_history:BK0545: eastmoney recently failed: Remote end closed connection without response"
       ],
-      "what_happened": "最近交易日涨跌 -1.89%，高低 10.35/9.82，振幅 +5.27%；位于 MA20 上方，距 MA20 +0.32%。行业涨跌 -1.03%，个股相对行业 -0.86%；量能状态暂无完整数据，冲高回落。",
+      "what_happened": "最近交易日涨跌 -2.09%，高低 10.35/9.82，振幅 +5.27%；位于 MA20 上方，距 MA20 +0.12%。行业涨跌 -1.15%，个股相对行业 -0.94%；缩量，为前 5 日均量的 73%，冲高回落。",
       "changes_from_yesterday": [
-        "收盘由 10.05 变为 9.86，涨跌 -1.89%",
-        "距 MA20 由 +2.61% 变为 +0.32%"
+        "收盘由 10.05 变为 9.84，涨跌 -2.09%",
+        "距 MA20 由 +2.61% 变为 +0.12%",
+        "量能比由 1.13 倍变为 0.73 倍",
+        "昨日正常量能 → 今日缩量"
       ]
     }
   ],
   "data_source": {
     "id": "astock",
     "label": "A股公开数据",
-    "stage": "intraday",
-    "generated_at": "2026-12-18T14:25:25+08:00",
+    "stage": "postmarket",
+    "generated_at": "2026-12-18T15:10:28+08:00",
     "source": "tencent",
-    "source_timestamp": "2026-12-18T14:25:03",
-    "retrieved_at": "2026-12-18T14:25:05+08:00",
+    "source_timestamp": "2026-12-18T15:10:06",
+    "retrieved_at": "2026-12-18T15:10:09+08:00",
     "freshness": "current",
     "last_trading_day": "2026-12-18",
     "fallback": true,
