@@ -1,30 +1,249 @@
 {
   "summary": {
-    "candidate_count": 1,
+    "candidate_count": 2,
     "strong_stock_count": 0,
     "pullback_count": 0,
-    "waiting_count": 1
+    "waiting_count": 2
   },
   "strong_sectors": [],
   "strong_stocks": [
     {
+      "code": "600519",
+      "name": "贵州茅台",
+      "date": "2026-12-29",
+      "close": 1526.77,
+      "previous_close": 1528.0,
+      "change_pct": -0.0008,
+      "open": 1528.0,
+      "high": 1538.0,
+      "low": 1523.0,
+      "amplitude": 0.0098,
+      "volume": 1260100,
+      "volume_ma5": 2734393.2,
+      "volume_ratio_5d": 0.4608,
+      "volume_complete": false,
+      "ma5": 1529.77,
+      "ma10": 1522.224,
+      "ma20": 1519.611,
+      "ma20_distance": 0.0047,
+      "recent_gain_20d": 0.0309,
+      "previous_high": 1558.73,
+      "recent_support": 1486.6,
+      "recent_high_20d": 1558.73,
+      "recent_low_20d": 1462.0,
+      "industry": "白酒Ⅱ",
+      "industry_return": -0.0013,
+      "industry_rank": null,
+      "limit_up_count": null,
+      "advance_ratio": null,
+      "relative_sector_strength": 0.0005,
+      "turnover_rate": 0.001,
+      "pe": 23.23,
+      "pb": 7.98,
+      "market_cap": 1908587000000.0,
+      "concepts": [
+        {
+          "code": "BK0896",
+          "name": "白酒"
+        },
+        {
+          "code": "BK0834",
+          "name": "乡村振兴"
+        },
+        {
+          "code": "BK0811",
+          "name": "超级品牌"
+        },
+        {
+          "code": "BK0683",
+          "name": "央国企改革"
+        },
+        {
+          "code": "BK0665",
+          "name": "电商概念"
+        },
+        {
+          "code": "BK0590",
+          "name": "西部大开发"
+        },
+        {
+          "code": "BK1653",
+          "name": "味蕾经济"
+        }
+      ],
+      "source": "tencent",
+      "sources": {
+        "daily_bars": "sina_fallback",
+        "quote": "tencent",
+        "industry": "eastmoney",
+        "concepts": "eastmoney"
+      },
+      "source_timestamp": "2026-12-29T11:25:04",
+      "retrieved_at": "2026-12-29T11:25:07+08:00",
+      "freshness": "current",
+      "missing_data": [
+        "mootdx: mootdx is not installed",
+        "concept_quotes: not requested under rate budget"
+      ],
+      "sector": {
+        "code": "BK1277",
+        "name": "白酒Ⅱ",
+        "return_pct": -0.0013,
+        "source": "eastmoney",
+        "source_timestamp": null,
+        "retrieved_at": "2026-12-29T11:25:07+08:00",
+        "return_5d": -0.051301,
+        "return_20d": 0.016696,
+        "previous_return_pct": -0.006786,
+        "ma20_above": false,
+        "turnover_change": -0.7827,
+        "turnover_5d_change": -0.799428,
+        "history_source_timestamp": "2026-12-29",
+        "history_retrieved_at": "2026-12-29T10:15:10+08:00",
+        "freshness": "unknown",
+        "advance_ratio": null,
+        "limit_up_count": null,
+        "rank": null,
+        "missing_data": [
+          "advance_ratio",
+          "limit_up_count",
+          "rank"
+        ],
+        "rank_total": null,
+        "rank_percentile": null,
+        "ma20_status": "MA20下方",
+        "status": "转弱",
+        "is_strong": false
+      },
+      "labels": [
+        "MA20上方"
+      ],
+      "conditions": [
+        {
+          "id": "shrink_pullback",
+          "name": "条件 A · 缩量回踩",
+          "checks": [
+            {
+              "label": "价格位于 MA20 观察区",
+              "met": true
+            },
+            {
+              "label": "日涨跌位于回踩区间",
+              "met": true
+            },
+            {
+              "label": "量能缩至 5 日均量阈值内",
+              "met": null
+            },
+            {
+              "label": "所属板块处于强势区",
+              "met": false
+            },
+            {
+              "label": "未明显跌破近期支撑",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 3,
+          "total_count": 5,
+          "missing_count": 1
+        },
+        {
+          "id": "volume_breakout",
+          "name": "条件 B · 放量突破",
+          "checks": [
+            {
+              "label": "突破近 20 日关键高点",
+              "met": false
+            },
+            {
+              "label": "成交量达到 5 日均量阈值",
+              "met": null
+            },
+            {
+              "label": "所属板块处于强势区",
+              "met": false
+            },
+            {
+              "label": "个股强于所属板块",
+              "met": true
+            },
+            {
+              "label": "距离 MA20 未超过限制",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 1
+        },
+        {
+          "id": "strong_sector_pullback",
+          "name": "条件 C · 强势板块回踩",
+          "checks": [
+            {
+              "label": "所属板块保持强势",
+              "met": false
+            },
+            {
+              "label": "板块 5 日涨幅为正",
+              "met": false
+            },
+            {
+              "label": "股价接近 MA10 或 MA20",
+              "met": true
+            },
+            {
+              "label": "量能处于收缩状态",
+              "met": null
+            },
+            {
+              "label": "未出现趋势破坏",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 1
+        }
+      ],
+      "strength_relation": "板块弱 + 个股强",
+      "priority": 3,
+      "selection_status": "等待确认",
+      "selection_reasons": [
+        "所属白酒Ⅱ板块今日涨跌 -0.13%。",
+        "板块 5 日涨跌 -5.13%，状态为转弱。",
+        "个股今日涨跌 -0.08%，位于 MA20 上方 +0.47%。",
+        "当日累计成交量为前 5 个交易日均量的 46%（盘中未完成）。"
+      ],
+      "waiting_for": [
+        "等待量能确认，当前为 5 日均量的 46%",
+        "等待白酒Ⅱ板块进入强势区",
+        "等待价格突破 1558.73"
+      ],
+      "satisfied_condition_count": 0
+    },
+    {
       "code": "300750",
       "name": "宁德时代",
       "date": "2026-12-29",
-      "close": 206.88,
+      "close": 206.89,
       "previous_close": 208.88,
-      "change_pct": -0.0096,
+      "change_pct": -0.0095,
       "open": 208.88,
       "high": 210.5,
       "low": 202.8,
       "amplitude": 0.0369,
-      "volume": 20789500,
+      "volume": 21460300,
       "volume_ma5": 32425620.8,
-      "volume_ratio_5d": 0.6411,
+      "volume_ratio_5d": 0.6618,
       "volume_complete": false,
-      "ma5": 207.658,
-      "ma10": 207.304,
-      "ma20": 206.537,
+      "ma5": 207.66,
+      "ma10": 207.305,
+      "ma20": 206.5375,
       "ma20_distance": 0.0017,
       "recent_gain_20d": -0.0596,
       "previous_high": 222.96,
@@ -32,15 +251,15 @@
       "recent_high_20d": 218.95,
       "recent_low_20d": 197.66,
       "industry": "电池",
-      "industry_return": -0.0171,
+      "industry_return": -0.0198,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0075,
-      "turnover_rate": 0.0049,
+      "relative_sector_strength": 0.0103,
+      "turnover_rate": 0.005,
       "pe": 10.92,
       "pb": 2.47,
-      "market_cap": 881436000000.0,
+      "market_cap": 881479000000.0001,
       "concepts": [
         {
           "code": "BK0989",
@@ -110,8 +329,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-29T11:15:03",
-      "retrieved_at": "2026-12-29T11:15:09+08:00",
+      "source_timestamp": "2026-12-29T11:25:06",
+      "retrieved_at": "2026-12-29T11:25:09+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -121,10 +340,10 @@
       "sector": {
         "code": "BK1033",
         "name": "电池",
-        "return_pct": -0.0171,
+        "return_pct": -0.0198,
         "source": "eastmoney",
         "source_timestamp": null,
-        "retrieved_at": "2026-12-29T11:15:10+08:00",
+        "retrieved_at": "2026-12-29T11:25:11+08:00",
         "return_5d": null,
         "return_20d": null,
         "previous_return_pct": null,
@@ -154,7 +373,8 @@
         "is_strong": false
       },
       "labels": [
-        "MA20上方"
+        "MA20上方",
+        "强于板块"
       ],
       "conditions": [
         {
@@ -252,12 +472,12 @@
       "priority": 3,
       "selection_status": "等待确认",
       "selection_reasons": [
-        "所属电池板块今日涨跌 -1.71%。",
-        "个股今日涨跌 -0.96%，位于 MA20 上方 +0.17%。",
-        "当日累计成交量为前 5 个交易日均量的 64%（盘中未完成）。"
+        "所属电池板块今日涨跌 -1.98%。",
+        "个股今日涨跌 -0.95%，位于 MA20 上方 +0.17%。",
+        "当日累计成交量为前 5 个交易日均量的 66%（盘中未完成）。"
       ],
       "waiting_for": [
-        "等待量能确认，当前为 5 日均量的 64%",
+        "等待量能确认，当前为 5 日均量的 66%",
         "等待电池板块进入强势区",
         "等待价格突破 222.96"
       ],
@@ -267,23 +487,242 @@
   "pullback_watch": [],
   "waiting": [
     {
+      "code": "600519",
+      "name": "贵州茅台",
+      "date": "2026-12-29",
+      "close": 1526.77,
+      "previous_close": 1528.0,
+      "change_pct": -0.0008,
+      "open": 1528.0,
+      "high": 1538.0,
+      "low": 1523.0,
+      "amplitude": 0.0098,
+      "volume": 1260100,
+      "volume_ma5": 2734393.2,
+      "volume_ratio_5d": 0.4608,
+      "volume_complete": false,
+      "ma5": 1529.77,
+      "ma10": 1522.224,
+      "ma20": 1519.611,
+      "ma20_distance": 0.0047,
+      "recent_gain_20d": 0.0309,
+      "previous_high": 1558.73,
+      "recent_support": 1486.6,
+      "recent_high_20d": 1558.73,
+      "recent_low_20d": 1462.0,
+      "industry": "白酒Ⅱ",
+      "industry_return": -0.0013,
+      "industry_rank": null,
+      "limit_up_count": null,
+      "advance_ratio": null,
+      "relative_sector_strength": 0.0005,
+      "turnover_rate": 0.001,
+      "pe": 23.23,
+      "pb": 7.98,
+      "market_cap": 1908587000000.0,
+      "concepts": [
+        {
+          "code": "BK0896",
+          "name": "白酒"
+        },
+        {
+          "code": "BK0834",
+          "name": "乡村振兴"
+        },
+        {
+          "code": "BK0811",
+          "name": "超级品牌"
+        },
+        {
+          "code": "BK0683",
+          "name": "央国企改革"
+        },
+        {
+          "code": "BK0665",
+          "name": "电商概念"
+        },
+        {
+          "code": "BK0590",
+          "name": "西部大开发"
+        },
+        {
+          "code": "BK1653",
+          "name": "味蕾经济"
+        }
+      ],
+      "source": "tencent",
+      "sources": {
+        "daily_bars": "sina_fallback",
+        "quote": "tencent",
+        "industry": "eastmoney",
+        "concepts": "eastmoney"
+      },
+      "source_timestamp": "2026-12-29T11:25:04",
+      "retrieved_at": "2026-12-29T11:25:07+08:00",
+      "freshness": "current",
+      "missing_data": [
+        "mootdx: mootdx is not installed",
+        "concept_quotes: not requested under rate budget"
+      ],
+      "sector": {
+        "code": "BK1277",
+        "name": "白酒Ⅱ",
+        "return_pct": -0.0013,
+        "source": "eastmoney",
+        "source_timestamp": null,
+        "retrieved_at": "2026-12-29T11:25:07+08:00",
+        "return_5d": -0.051301,
+        "return_20d": 0.016696,
+        "previous_return_pct": -0.006786,
+        "ma20_above": false,
+        "turnover_change": -0.7827,
+        "turnover_5d_change": -0.799428,
+        "history_source_timestamp": "2026-12-29",
+        "history_retrieved_at": "2026-12-29T10:15:10+08:00",
+        "freshness": "unknown",
+        "advance_ratio": null,
+        "limit_up_count": null,
+        "rank": null,
+        "missing_data": [
+          "advance_ratio",
+          "limit_up_count",
+          "rank"
+        ],
+        "rank_total": null,
+        "rank_percentile": null,
+        "ma20_status": "MA20下方",
+        "status": "转弱",
+        "is_strong": false
+      },
+      "labels": [
+        "MA20上方"
+      ],
+      "conditions": [
+        {
+          "id": "shrink_pullback",
+          "name": "条件 A · 缩量回踩",
+          "checks": [
+            {
+              "label": "价格位于 MA20 观察区",
+              "met": true
+            },
+            {
+              "label": "日涨跌位于回踩区间",
+              "met": true
+            },
+            {
+              "label": "量能缩至 5 日均量阈值内",
+              "met": null
+            },
+            {
+              "label": "所属板块处于强势区",
+              "met": false
+            },
+            {
+              "label": "未明显跌破近期支撑",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 3,
+          "total_count": 5,
+          "missing_count": 1
+        },
+        {
+          "id": "volume_breakout",
+          "name": "条件 B · 放量突破",
+          "checks": [
+            {
+              "label": "突破近 20 日关键高点",
+              "met": false
+            },
+            {
+              "label": "成交量达到 5 日均量阈值",
+              "met": null
+            },
+            {
+              "label": "所属板块处于强势区",
+              "met": false
+            },
+            {
+              "label": "个股强于所属板块",
+              "met": true
+            },
+            {
+              "label": "距离 MA20 未超过限制",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 1
+        },
+        {
+          "id": "strong_sector_pullback",
+          "name": "条件 C · 强势板块回踩",
+          "checks": [
+            {
+              "label": "所属板块保持强势",
+              "met": false
+            },
+            {
+              "label": "板块 5 日涨幅为正",
+              "met": false
+            },
+            {
+              "label": "股价接近 MA10 或 MA20",
+              "met": true
+            },
+            {
+              "label": "量能处于收缩状态",
+              "met": null
+            },
+            {
+              "label": "未出现趋势破坏",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 1
+        }
+      ],
+      "strength_relation": "板块弱 + 个股强",
+      "priority": 3,
+      "selection_status": "等待确认",
+      "selection_reasons": [
+        "所属白酒Ⅱ板块今日涨跌 -0.13%。",
+        "板块 5 日涨跌 -5.13%，状态为转弱。",
+        "个股今日涨跌 -0.08%，位于 MA20 上方 +0.47%。",
+        "当日累计成交量为前 5 个交易日均量的 46%（盘中未完成）。"
+      ],
+      "waiting_for": [
+        "等待量能确认，当前为 5 日均量的 46%",
+        "等待白酒Ⅱ板块进入强势区",
+        "等待价格突破 1558.73"
+      ],
+      "satisfied_condition_count": 0
+    },
+    {
       "code": "300750",
       "name": "宁德时代",
       "date": "2026-12-29",
-      "close": 206.88,
+      "close": 206.89,
       "previous_close": 208.88,
-      "change_pct": -0.0096,
+      "change_pct": -0.0095,
       "open": 208.88,
       "high": 210.5,
       "low": 202.8,
       "amplitude": 0.0369,
-      "volume": 20789500,
+      "volume": 21460300,
       "volume_ma5": 32425620.8,
-      "volume_ratio_5d": 0.6411,
+      "volume_ratio_5d": 0.6618,
       "volume_complete": false,
-      "ma5": 207.658,
-      "ma10": 207.304,
-      "ma20": 206.537,
+      "ma5": 207.66,
+      "ma10": 207.305,
+      "ma20": 206.5375,
       "ma20_distance": 0.0017,
       "recent_gain_20d": -0.0596,
       "previous_high": 222.96,
@@ -291,15 +730,15 @@
       "recent_high_20d": 218.95,
       "recent_low_20d": 197.66,
       "industry": "电池",
-      "industry_return": -0.0171,
+      "industry_return": -0.0198,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0075,
-      "turnover_rate": 0.0049,
+      "relative_sector_strength": 0.0103,
+      "turnover_rate": 0.005,
       "pe": 10.92,
       "pb": 2.47,
-      "market_cap": 881436000000.0,
+      "market_cap": 881479000000.0001,
       "concepts": [
         {
           "code": "BK0989",
@@ -369,8 +808,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-29T11:15:03",
-      "retrieved_at": "2026-12-29T11:15:09+08:00",
+      "source_timestamp": "2026-12-29T11:25:06",
+      "retrieved_at": "2026-12-29T11:25:09+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -380,10 +819,10 @@
       "sector": {
         "code": "BK1033",
         "name": "电池",
-        "return_pct": -0.0171,
+        "return_pct": -0.0198,
         "source": "eastmoney",
         "source_timestamp": null,
-        "retrieved_at": "2026-12-29T11:15:10+08:00",
+        "retrieved_at": "2026-12-29T11:25:11+08:00",
         "return_5d": null,
         "return_20d": null,
         "previous_return_pct": null,
@@ -413,7 +852,8 @@
         "is_strong": false
       },
       "labels": [
-        "MA20上方"
+        "MA20上方",
+        "强于板块"
       ],
       "conditions": [
         {
@@ -511,12 +951,12 @@
       "priority": 3,
       "selection_status": "等待确认",
       "selection_reasons": [
-        "所属电池板块今日涨跌 -1.71%。",
-        "个股今日涨跌 -0.96%，位于 MA20 上方 +0.17%。",
-        "当日累计成交量为前 5 个交易日均量的 64%（盘中未完成）。"
+        "所属电池板块今日涨跌 -1.98%。",
+        "个股今日涨跌 -0.95%，位于 MA20 上方 +0.17%。",
+        "当日累计成交量为前 5 个交易日均量的 66%（盘中未完成）。"
       ],
       "waiting_for": [
-        "等待量能确认，当前为 5 日均量的 64%",
+        "等待量能确认，当前为 5 日均量的 66%",
         "等待电池板块进入强势区",
         "等待价格突破 222.96"
       ],
@@ -525,23 +965,242 @@
   ],
   "all": [
     {
+      "code": "600519",
+      "name": "贵州茅台",
+      "date": "2026-12-29",
+      "close": 1526.77,
+      "previous_close": 1528.0,
+      "change_pct": -0.0008,
+      "open": 1528.0,
+      "high": 1538.0,
+      "low": 1523.0,
+      "amplitude": 0.0098,
+      "volume": 1260100,
+      "volume_ma5": 2734393.2,
+      "volume_ratio_5d": 0.4608,
+      "volume_complete": false,
+      "ma5": 1529.77,
+      "ma10": 1522.224,
+      "ma20": 1519.611,
+      "ma20_distance": 0.0047,
+      "recent_gain_20d": 0.0309,
+      "previous_high": 1558.73,
+      "recent_support": 1486.6,
+      "recent_high_20d": 1558.73,
+      "recent_low_20d": 1462.0,
+      "industry": "白酒Ⅱ",
+      "industry_return": -0.0013,
+      "industry_rank": null,
+      "limit_up_count": null,
+      "advance_ratio": null,
+      "relative_sector_strength": 0.0005,
+      "turnover_rate": 0.001,
+      "pe": 23.23,
+      "pb": 7.98,
+      "market_cap": 1908587000000.0,
+      "concepts": [
+        {
+          "code": "BK0896",
+          "name": "白酒"
+        },
+        {
+          "code": "BK0834",
+          "name": "乡村振兴"
+        },
+        {
+          "code": "BK0811",
+          "name": "超级品牌"
+        },
+        {
+          "code": "BK0683",
+          "name": "央国企改革"
+        },
+        {
+          "code": "BK0665",
+          "name": "电商概念"
+        },
+        {
+          "code": "BK0590",
+          "name": "西部大开发"
+        },
+        {
+          "code": "BK1653",
+          "name": "味蕾经济"
+        }
+      ],
+      "source": "tencent",
+      "sources": {
+        "daily_bars": "sina_fallback",
+        "quote": "tencent",
+        "industry": "eastmoney",
+        "concepts": "eastmoney"
+      },
+      "source_timestamp": "2026-12-29T11:25:04",
+      "retrieved_at": "2026-12-29T11:25:07+08:00",
+      "freshness": "current",
+      "missing_data": [
+        "mootdx: mootdx is not installed",
+        "concept_quotes: not requested under rate budget"
+      ],
+      "sector": {
+        "code": "BK1277",
+        "name": "白酒Ⅱ",
+        "return_pct": -0.0013,
+        "source": "eastmoney",
+        "source_timestamp": null,
+        "retrieved_at": "2026-12-29T11:25:07+08:00",
+        "return_5d": -0.051301,
+        "return_20d": 0.016696,
+        "previous_return_pct": -0.006786,
+        "ma20_above": false,
+        "turnover_change": -0.7827,
+        "turnover_5d_change": -0.799428,
+        "history_source_timestamp": "2026-12-29",
+        "history_retrieved_at": "2026-12-29T10:15:10+08:00",
+        "freshness": "unknown",
+        "advance_ratio": null,
+        "limit_up_count": null,
+        "rank": null,
+        "missing_data": [
+          "advance_ratio",
+          "limit_up_count",
+          "rank"
+        ],
+        "rank_total": null,
+        "rank_percentile": null,
+        "ma20_status": "MA20下方",
+        "status": "转弱",
+        "is_strong": false
+      },
+      "labels": [
+        "MA20上方"
+      ],
+      "conditions": [
+        {
+          "id": "shrink_pullback",
+          "name": "条件 A · 缩量回踩",
+          "checks": [
+            {
+              "label": "价格位于 MA20 观察区",
+              "met": true
+            },
+            {
+              "label": "日涨跌位于回踩区间",
+              "met": true
+            },
+            {
+              "label": "量能缩至 5 日均量阈值内",
+              "met": null
+            },
+            {
+              "label": "所属板块处于强势区",
+              "met": false
+            },
+            {
+              "label": "未明显跌破近期支撑",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 3,
+          "total_count": 5,
+          "missing_count": 1
+        },
+        {
+          "id": "volume_breakout",
+          "name": "条件 B · 放量突破",
+          "checks": [
+            {
+              "label": "突破近 20 日关键高点",
+              "met": false
+            },
+            {
+              "label": "成交量达到 5 日均量阈值",
+              "met": null
+            },
+            {
+              "label": "所属板块处于强势区",
+              "met": false
+            },
+            {
+              "label": "个股强于所属板块",
+              "met": true
+            },
+            {
+              "label": "距离 MA20 未超过限制",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 1
+        },
+        {
+          "id": "strong_sector_pullback",
+          "name": "条件 C · 强势板块回踩",
+          "checks": [
+            {
+              "label": "所属板块保持强势",
+              "met": false
+            },
+            {
+              "label": "板块 5 日涨幅为正",
+              "met": false
+            },
+            {
+              "label": "股价接近 MA10 或 MA20",
+              "met": true
+            },
+            {
+              "label": "量能处于收缩状态",
+              "met": null
+            },
+            {
+              "label": "未出现趋势破坏",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 1
+        }
+      ],
+      "strength_relation": "板块弱 + 个股强",
+      "priority": 3,
+      "selection_status": "等待确认",
+      "selection_reasons": [
+        "所属白酒Ⅱ板块今日涨跌 -0.13%。",
+        "板块 5 日涨跌 -5.13%，状态为转弱。",
+        "个股今日涨跌 -0.08%，位于 MA20 上方 +0.47%。",
+        "当日累计成交量为前 5 个交易日均量的 46%（盘中未完成）。"
+      ],
+      "waiting_for": [
+        "等待量能确认，当前为 5 日均量的 46%",
+        "等待白酒Ⅱ板块进入强势区",
+        "等待价格突破 1558.73"
+      ],
+      "satisfied_condition_count": 0
+    },
+    {
       "code": "300750",
       "name": "宁德时代",
       "date": "2026-12-29",
-      "close": 206.88,
+      "close": 206.89,
       "previous_close": 208.88,
-      "change_pct": -0.0096,
+      "change_pct": -0.0095,
       "open": 208.88,
       "high": 210.5,
       "low": 202.8,
       "amplitude": 0.0369,
-      "volume": 20789500,
+      "volume": 21460300,
       "volume_ma5": 32425620.8,
-      "volume_ratio_5d": 0.6411,
+      "volume_ratio_5d": 0.6618,
       "volume_complete": false,
-      "ma5": 207.658,
-      "ma10": 207.304,
-      "ma20": 206.537,
+      "ma5": 207.66,
+      "ma10": 207.305,
+      "ma20": 206.5375,
       "ma20_distance": 0.0017,
       "recent_gain_20d": -0.0596,
       "previous_high": 222.96,
@@ -549,15 +1208,15 @@
       "recent_high_20d": 218.95,
       "recent_low_20d": 197.66,
       "industry": "电池",
-      "industry_return": -0.0171,
+      "industry_return": -0.0198,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0075,
-      "turnover_rate": 0.0049,
+      "relative_sector_strength": 0.0103,
+      "turnover_rate": 0.005,
       "pe": 10.92,
       "pb": 2.47,
-      "market_cap": 881436000000.0,
+      "market_cap": 881479000000.0001,
       "concepts": [
         {
           "code": "BK0989",
@@ -627,8 +1286,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-29T11:15:03",
-      "retrieved_at": "2026-12-29T11:15:09+08:00",
+      "source_timestamp": "2026-12-29T11:25:06",
+      "retrieved_at": "2026-12-29T11:25:09+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -638,10 +1297,10 @@
       "sector": {
         "code": "BK1033",
         "name": "电池",
-        "return_pct": -0.0171,
+        "return_pct": -0.0198,
         "source": "eastmoney",
         "source_timestamp": null,
-        "retrieved_at": "2026-12-29T11:15:10+08:00",
+        "retrieved_at": "2026-12-29T11:25:11+08:00",
         "return_5d": null,
         "return_20d": null,
         "previous_return_pct": null,
@@ -671,7 +1330,8 @@
         "is_strong": false
       },
       "labels": [
-        "MA20上方"
+        "MA20上方",
+        "强于板块"
       ],
       "conditions": [
         {
@@ -769,12 +1429,12 @@
       "priority": 3,
       "selection_status": "等待确认",
       "selection_reasons": [
-        "所属电池板块今日涨跌 -1.71%。",
-        "个股今日涨跌 -0.96%，位于 MA20 上方 +0.17%。",
-        "当日累计成交量为前 5 个交易日均量的 64%（盘中未完成）。"
+        "所属电池板块今日涨跌 -1.98%。",
+        "个股今日涨跌 -0.95%，位于 MA20 上方 +0.17%。",
+        "当日累计成交量为前 5 个交易日均量的 66%（盘中未完成）。"
       ],
       "waiting_for": [
-        "等待量能确认，当前为 5 日均量的 64%",
+        "等待量能确认，当前为 5 日均量的 66%",
         "等待电池板块进入强势区",
         "等待价格突破 222.96"
       ],
@@ -785,10 +1445,10 @@
     "id": "astock",
     "label": "A股公开数据",
     "stage": "intraday",
-    "generated_at": "2026-12-29T11:15:24+08:00",
+    "generated_at": "2026-12-29T11:25:26+08:00",
     "source": "tencent",
-    "source_timestamp": "2026-12-29T11:15:03",
-    "retrieved_at": "2026-12-29T11:15:05+08:00",
+    "source_timestamp": "2026-12-29T11:25:03",
+    "retrieved_at": "2026-12-29T11:25:06+08:00",
     "freshness": "current",
     "last_trading_day": "2026-12-29",
     "fallback": true,
