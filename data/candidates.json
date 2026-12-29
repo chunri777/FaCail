@@ -11,36 +11,36 @@
       "code": "300750",
       "name": "宁德时代",
       "date": "2026-12-29",
-      "close": 206.73,
+      "close": 206.71,
       "previous_close": 208.88,
-      "change_pct": -0.0103,
+      "change_pct": -0.0104,
       "open": 208.88,
       "high": 210.5,
       "low": 202.8,
       "amplitude": 0.0369,
-      "volume": 29235500,
+      "volume": 29707600,
       "volume_ma5": 32425620.8,
-      "volume_ratio_5d": 0.9016,
-      "volume_complete": false,
-      "ma5": 207.628,
-      "ma10": 207.289,
-      "ma20": 206.5295,
-      "ma20_distance": 0.001,
-      "recent_gain_20d": -0.0603,
+      "volume_ratio_5d": 0.9162,
+      "volume_complete": true,
+      "ma5": 207.624,
+      "ma10": 207.287,
+      "ma20": 206.5285,
+      "ma20_distance": 0.0009,
+      "recent_gain_20d": -0.0604,
       "previous_high": 222.96,
       "recent_support": 202.89,
       "recent_high_20d": 218.95,
       "recent_low_20d": 197.66,
       "industry": "电池",
-      "industry_return": -0.0267,
+      "industry_return": -0.0253,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0164,
-      "turnover_rate": 0.0069,
+      "relative_sector_strength": 0.0149,
+      "turnover_rate": 0.006999999999999999,
       "pe": 10.91,
       "pb": 2.47,
-      "market_cap": 880796999999.9999,
+      "market_cap": 880712000000.0001,
       "concepts": [
         {
           "code": "BK0989",
@@ -110,8 +110,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-29T14:55:06",
-      "retrieved_at": "2026-12-29T14:55:09+08:00",
+      "source_timestamp": "2026-12-29T15:10:00",
+      "retrieved_at": "2026-12-29T15:10:09+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -121,10 +121,10 @@
       "sector": {
         "code": "BK1033",
         "name": "电池",
-        "return_pct": -0.0267,
+        "return_pct": -0.0253,
         "source": "eastmoney",
         "source_timestamp": null,
-        "retrieved_at": "2026-12-29T14:55:11+08:00",
+        "retrieved_at": "2026-12-29T15:10:11+08:00",
         "return_5d": null,
         "return_20d": null,
         "previous_return_pct": null,
@@ -155,6 +155,7 @@
       },
       "labels": [
         "MA20上方",
+        "正常量能",
         "强于板块"
       ],
       "conditions": [
@@ -172,7 +173,7 @@
             },
             {
               "label": "量能缩至 5 日均量阈值内",
-              "met": null
+              "met": false
             },
             {
               "label": "所属板块处于强势区",
@@ -186,7 +187,7 @@
           "status": "未满足",
           "met_count": 3,
           "total_count": 5,
-          "missing_count": 2
+          "missing_count": 1
         },
         {
           "id": "volume_breakout",
@@ -198,7 +199,7 @@
             },
             {
               "label": "成交量达到 5 日均量阈值",
-              "met": null
+              "met": false
             },
             {
               "label": "所属板块处于强势区",
@@ -216,7 +217,7 @@
           "status": "未满足",
           "met_count": 2,
           "total_count": 5,
-          "missing_count": 2
+          "missing_count": 1
         },
         {
           "id": "strong_sector_pullback",
@@ -236,7 +237,7 @@
             },
             {
               "label": "量能处于收缩状态",
-              "met": null
+              "met": false
             },
             {
               "label": "未出现趋势破坏",
@@ -246,19 +247,19 @@
           "status": "未满足",
           "met_count": 2,
           "total_count": 5,
-          "missing_count": 3
+          "missing_count": 2
         }
       ],
       "strength_relation": "板块数据不足 + 个股强",
       "priority": 3,
       "selection_status": "等待确认",
       "selection_reasons": [
-        "所属电池板块今日涨跌 -2.67%。",
-        "个股今日涨跌 -1.03%，位于 MA20 上方 +0.10%。",
-        "当日累计成交量为前 5 个交易日均量的 90%（盘中未完成）。"
+        "所属电池板块今日涨跌 -2.53%。",
+        "个股今日涨跌 -1.04%，位于 MA20 上方 +0.09%。",
+        "当日累计成交量为前 5 个交易日均量的 92%。"
       ],
       "waiting_for": [
-        "等待量能确认，当前为 5 日均量的 90%",
+        "等待量能确认，当前为 5 日均量的 92%",
         "等待电池板块进入强势区",
         "等待价格突破 222.96"
       ],
@@ -271,36 +272,36 @@
       "code": "300750",
       "name": "宁德时代",
       "date": "2026-12-29",
-      "close": 206.73,
+      "close": 206.71,
       "previous_close": 208.88,
-      "change_pct": -0.0103,
+      "change_pct": -0.0104,
       "open": 208.88,
       "high": 210.5,
       "low": 202.8,
       "amplitude": 0.0369,
-      "volume": 29235500,
+      "volume": 29707600,
       "volume_ma5": 32425620.8,
-      "volume_ratio_5d": 0.9016,
-      "volume_complete": false,
-      "ma5": 207.628,
-      "ma10": 207.289,
-      "ma20": 206.5295,
-      "ma20_distance": 0.001,
-      "recent_gain_20d": -0.0603,
+      "volume_ratio_5d": 0.9162,
+      "volume_complete": true,
+      "ma5": 207.624,
+      "ma10": 207.287,
+      "ma20": 206.5285,
+      "ma20_distance": 0.0009,
+      "recent_gain_20d": -0.0604,
       "previous_high": 222.96,
       "recent_support": 202.89,
       "recent_high_20d": 218.95,
       "recent_low_20d": 197.66,
       "industry": "电池",
-      "industry_return": -0.0267,
+      "industry_return": -0.0253,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0164,
-      "turnover_rate": 0.0069,
+      "relative_sector_strength": 0.0149,
+      "turnover_rate": 0.006999999999999999,
       "pe": 10.91,
       "pb": 2.47,
-      "market_cap": 880796999999.9999,
+      "market_cap": 880712000000.0001,
       "concepts": [
         {
           "code": "BK0989",
@@ -370,8 +371,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-29T14:55:06",
-      "retrieved_at": "2026-12-29T14:55:09+08:00",
+      "source_timestamp": "2026-12-29T15:10:00",
+      "retrieved_at": "2026-12-29T15:10:09+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -381,10 +382,10 @@
       "sector": {
         "code": "BK1033",
         "name": "电池",
-        "return_pct": -0.0267,
+        "return_pct": -0.0253,
         "source": "eastmoney",
         "source_timestamp": null,
-        "retrieved_at": "2026-12-29T14:55:11+08:00",
+        "retrieved_at": "2026-12-29T15:10:11+08:00",
         "return_5d": null,
         "return_20d": null,
         "previous_return_pct": null,
@@ -415,6 +416,7 @@
       },
       "labels": [
         "MA20上方",
+        "正常量能",
         "强于板块"
       ],
       "conditions": [
@@ -432,7 +434,7 @@
             },
             {
               "label": "量能缩至 5 日均量阈值内",
-              "met": null
+              "met": false
             },
             {
               "label": "所属板块处于强势区",
@@ -446,7 +448,7 @@
           "status": "未满足",
           "met_count": 3,
           "total_count": 5,
-          "missing_count": 2
+          "missing_count": 1
         },
         {
           "id": "volume_breakout",
@@ -458,7 +460,7 @@
             },
             {
               "label": "成交量达到 5 日均量阈值",
-              "met": null
+              "met": false
             },
             {
               "label": "所属板块处于强势区",
@@ -476,7 +478,7 @@
           "status": "未满足",
           "met_count": 2,
           "total_count": 5,
-          "missing_count": 2
+          "missing_count": 1
         },
         {
           "id": "strong_sector_pullback",
@@ -496,7 +498,7 @@
             },
             {
               "label": "量能处于收缩状态",
-              "met": null
+              "met": false
             },
             {
               "label": "未出现趋势破坏",
@@ -506,19 +508,19 @@
           "status": "未满足",
           "met_count": 2,
           "total_count": 5,
-          "missing_count": 3
+          "missing_count": 2
         }
       ],
       "strength_relation": "板块数据不足 + 个股强",
       "priority": 3,
       "selection_status": "等待确认",
       "selection_reasons": [
-        "所属电池板块今日涨跌 -2.67%。",
-        "个股今日涨跌 -1.03%，位于 MA20 上方 +0.10%。",
-        "当日累计成交量为前 5 个交易日均量的 90%（盘中未完成）。"
+        "所属电池板块今日涨跌 -2.53%。",
+        "个股今日涨跌 -1.04%，位于 MA20 上方 +0.09%。",
+        "当日累计成交量为前 5 个交易日均量的 92%。"
       ],
       "waiting_for": [
-        "等待量能确认，当前为 5 日均量的 90%",
+        "等待量能确认，当前为 5 日均量的 92%",
         "等待电池板块进入强势区",
         "等待价格突破 222.96"
       ],
@@ -530,36 +532,36 @@
       "code": "300750",
       "name": "宁德时代",
       "date": "2026-12-29",
-      "close": 206.73,
+      "close": 206.71,
       "previous_close": 208.88,
-      "change_pct": -0.0103,
+      "change_pct": -0.0104,
       "open": 208.88,
       "high": 210.5,
       "low": 202.8,
       "amplitude": 0.0369,
-      "volume": 29235500,
+      "volume": 29707600,
       "volume_ma5": 32425620.8,
-      "volume_ratio_5d": 0.9016,
-      "volume_complete": false,
-      "ma5": 207.628,
-      "ma10": 207.289,
-      "ma20": 206.5295,
-      "ma20_distance": 0.001,
-      "recent_gain_20d": -0.0603,
+      "volume_ratio_5d": 0.9162,
+      "volume_complete": true,
+      "ma5": 207.624,
+      "ma10": 207.287,
+      "ma20": 206.5285,
+      "ma20_distance": 0.0009,
+      "recent_gain_20d": -0.0604,
       "previous_high": 222.96,
       "recent_support": 202.89,
       "recent_high_20d": 218.95,
       "recent_low_20d": 197.66,
       "industry": "电池",
-      "industry_return": -0.0267,
+      "industry_return": -0.0253,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0164,
-      "turnover_rate": 0.0069,
+      "relative_sector_strength": 0.0149,
+      "turnover_rate": 0.006999999999999999,
       "pe": 10.91,
       "pb": 2.47,
-      "market_cap": 880796999999.9999,
+      "market_cap": 880712000000.0001,
       "concepts": [
         {
           "code": "BK0989",
@@ -629,8 +631,8 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-29T14:55:06",
-      "retrieved_at": "2026-12-29T14:55:09+08:00",
+      "source_timestamp": "2026-12-29T15:10:00",
+      "retrieved_at": "2026-12-29T15:10:09+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
@@ -640,10 +642,10 @@
       "sector": {
         "code": "BK1033",
         "name": "电池",
-        "return_pct": -0.0267,
+        "return_pct": -0.0253,
         "source": "eastmoney",
         "source_timestamp": null,
-        "retrieved_at": "2026-12-29T14:55:11+08:00",
+        "retrieved_at": "2026-12-29T15:10:11+08:00",
         "return_5d": null,
         "return_20d": null,
         "previous_return_pct": null,
@@ -674,6 +676,7 @@
       },
       "labels": [
         "MA20上方",
+        "正常量能",
         "强于板块"
       ],
       "conditions": [
@@ -691,7 +694,7 @@
             },
             {
               "label": "量能缩至 5 日均量阈值内",
-              "met": null
+              "met": false
             },
             {
               "label": "所属板块处于强势区",
@@ -705,7 +708,7 @@
           "status": "未满足",
           "met_count": 3,
           "total_count": 5,
-          "missing_count": 2
+          "missing_count": 1
         },
         {
           "id": "volume_breakout",
@@ -717,7 +720,7 @@
             },
             {
               "label": "成交量达到 5 日均量阈值",
-              "met": null
+              "met": false
             },
             {
               "label": "所属板块处于强势区",
@@ -735,7 +738,7 @@
           "status": "未满足",
           "met_count": 2,
           "total_count": 5,
-          "missing_count": 2
+          "missing_count": 1
         },
         {
           "id": "strong_sector_pullback",
@@ -755,7 +758,7 @@
             },
             {
               "label": "量能处于收缩状态",
-              "met": null
+              "met": false
             },
             {
               "label": "未出现趋势破坏",
@@ -765,19 +768,19 @@
           "status": "未满足",
           "met_count": 2,
           "total_count": 5,
-          "missing_count": 3
+          "missing_count": 2
         }
       ],
       "strength_relation": "板块数据不足 + 个股强",
       "priority": 3,
       "selection_status": "等待确认",
       "selection_reasons": [
-        "所属电池板块今日涨跌 -2.67%。",
-        "个股今日涨跌 -1.03%，位于 MA20 上方 +0.10%。",
-        "当日累计成交量为前 5 个交易日均量的 90%（盘中未完成）。"
+        "所属电池板块今日涨跌 -2.53%。",
+        "个股今日涨跌 -1.04%，位于 MA20 上方 +0.09%。",
+        "当日累计成交量为前 5 个交易日均量的 92%。"
       ],
       "waiting_for": [
-        "等待量能确认，当前为 5 日均量的 90%",
+        "等待量能确认，当前为 5 日均量的 92%",
         "等待电池板块进入强势区",
         "等待价格突破 222.96"
       ],
@@ -787,11 +790,11 @@
   "data_source": {
     "id": "astock",
     "label": "A股公开数据",
-    "stage": "intraday",
-    "generated_at": "2026-12-29T14:55:25+08:00",
+    "stage": "postmarket",
+    "generated_at": "2026-12-29T15:10:25+08:00",
     "source": "tencent",
-    "source_timestamp": "2026-12-29T14:55:03",
-    "retrieved_at": "2026-12-29T14:55:06+08:00",
+    "source_timestamp": "2026-12-29T15:10:00",
+    "retrieved_at": "2026-12-29T15:10:06+08:00",
     "freshness": "current",
     "last_trading_day": "2026-12-29",
     "fallback": true,
