@@ -1,7 +1,7 @@
 {
   "summary": {
     "trade_date": "2026-12-29",
-    "candidate_count": 1,
+    "candidate_count": 2,
     "market_status": [
       "中性"
     ],
@@ -9,45 +9,45 @@
       "id": "astock",
       "label": "A股公开数据",
       "stage": "intraday",
-      "generated_at": "2026-12-29T13:26:25+08:00",
+      "generated_at": "2026-12-29T13:35:24+08:00",
       "source": "tencent",
-      "source_timestamp": "2026-12-29T13:25:06",
-      "retrieved_at": "2026-12-29T13:25:09+08:00",
+      "source_timestamp": "2026-12-29T13:35:00",
+      "retrieved_at": "2026-12-29T13:35:05+08:00",
       "freshness": "current",
       "last_trading_day": "2026-12-29",
       "fallback": true,
       "missing_data": [
         "000066.concept_quotes: not requested under rate budget",
         "000066.mootdx: mootdx is not installed",
-        "000066.sector_history:BK0735: eastmoney request failed: Remote end closed connection without response",
+        "000066.sector_history:BK0735: eastmoney recently failed: Remote end closed connection without response",
         "000333.concept_quotes: not requested under rate budget",
         "000333.mootdx: mootdx is not installed",
-        "000333.sector_history:BK1239: eastmoney request failed: Remote end closed connection without response",
+        "000333.sector_history:BK1239: eastmoney recently failed: Remote end closed connection without response",
         "000831.concept_quotes: not requested under rate budget",
         "000831.mootdx: mootdx is not installed",
-        "000831.sector_history:BK1027: eastmoney request failed: Remote end closed connection without response",
+        "000831.sector_history:BK1027: eastmoney recently failed: Remote end closed connection without response",
         "002458.concept_quotes: not requested under rate budget",
         "002458.mootdx: mootdx is not installed",
-        "002458.sector_history:BK1259: eastmoney request failed: Remote end closed connection without response",
+        "002458.sector_history:BK1259: eastmoney recently failed: Remote end closed connection without response",
         "002836.mootdx: mootdx is not installed",
-        "002836.sector_history:BK1265: eastmoney request failed: Remote end closed connection without response",
+        "002836.sector_history:BK1265: eastmoney recently failed: Remote end closed connection without response",
         "300750.concept_quotes: not requested under rate budget",
         "300750.mootdx: mootdx is not installed",
-        "300750.sector_history:BK1033: eastmoney request failed: Remote end closed connection without response",
+        "300750.sector_history:BK1033: eastmoney recently failed: Remote end closed connection without response",
         "600172.concept_quotes: not requested under rate budget",
         "600172.mootdx: mootdx is not installed",
-        "600172.sector_history:BK0545: eastmoney request failed: Remote end closed connection without response",
+        "600172.sector_history:BK0545: eastmoney recently failed: Remote end closed connection without response",
         "600519.concept_quotes: not requested under rate budget",
         "600519.mootdx: mootdx is not installed",
         "600664.concept_quotes: not requested under rate budget",
         "600664.mootdx: mootdx is not installed",
-        "600664.sector_history:BK0465: eastmoney request failed: Remote end closed connection without response",
+        "600664.sector_history:BK0465: eastmoney recently failed: Remote end closed connection without response",
         "603002.concept_quotes: not requested under rate budget",
         "603002.mootdx: mootdx is not installed",
-        "603002.sector_history:BK1039: eastmoney request failed: Remote end closed connection without response",
+        "603002.sector_history:BK1039: eastmoney recently failed: Remote end closed connection without response",
         "603938.concept_quotes: not requested under rate budget",
         "603938.mootdx: mootdx is not installed",
-        "603938.sector_history:BK1019: eastmoney request failed: Remote end closed connection without response",
+        "603938.sector_history:BK1019: eastmoney recently failed: Remote end closed connection without response",
         "advance_count",
         "decline_count",
         "flat_count",
@@ -64,13 +64,13 @@
         "turnover_change"
       ],
       "request_stats": {
-        "total_requests": 53,
+        "total_requests": 23,
         "tencent_requests": 12,
-        "eastmoney_requests": 41,
+        "eastmoney_requests": 11,
         "sina_requests": 0,
         "cache_hits": 23,
-        "negative_cache_hits": 0,
-        "request_failures": 30,
+        "negative_cache_hits": 10,
+        "request_failures": 0,
         "mootdx_requests": 0,
         "mootdx_failures": 0,
         "fallback_count": 11
@@ -79,35 +79,35 @@
     "missing_data": [
       "000066.concept_quotes: not requested under rate budget",
       "000066.mootdx: mootdx is not installed",
-      "000066.sector_history:BK0735: eastmoney request failed: Remote end closed connection without response",
+      "000066.sector_history:BK0735: eastmoney recently failed: Remote end closed connection without response",
       "000333.concept_quotes: not requested under rate budget",
       "000333.mootdx: mootdx is not installed",
-      "000333.sector_history:BK1239: eastmoney request failed: Remote end closed connection without response",
+      "000333.sector_history:BK1239: eastmoney recently failed: Remote end closed connection without response",
       "000831.concept_quotes: not requested under rate budget",
       "000831.mootdx: mootdx is not installed",
-      "000831.sector_history:BK1027: eastmoney request failed: Remote end closed connection without response",
+      "000831.sector_history:BK1027: eastmoney recently failed: Remote end closed connection without response",
       "002458.concept_quotes: not requested under rate budget",
       "002458.mootdx: mootdx is not installed",
-      "002458.sector_history:BK1259: eastmoney request failed: Remote end closed connection without response",
+      "002458.sector_history:BK1259: eastmoney recently failed: Remote end closed connection without response",
       "002836.mootdx: mootdx is not installed",
-      "002836.sector_history:BK1265: eastmoney request failed: Remote end closed connection without response",
+      "002836.sector_history:BK1265: eastmoney recently failed: Remote end closed connection without response",
       "300750.concept_quotes: not requested under rate budget",
       "300750.mootdx: mootdx is not installed",
-      "300750.sector_history:BK1033: eastmoney request failed: Remote end closed connection without response",
+      "300750.sector_history:BK1033: eastmoney recently failed: Remote end closed connection without response",
       "600172.concept_quotes: not requested under rate budget",
       "600172.mootdx: mootdx is not installed",
-      "600172.sector_history:BK0545: eastmoney request failed: Remote end closed connection without response",
+      "600172.sector_history:BK0545: eastmoney recently failed: Remote end closed connection without response",
       "600519.concept_quotes: not requested under rate budget",
       "600519.mootdx: mootdx is not installed",
       "600664.concept_quotes: not requested under rate budget",
       "600664.mootdx: mootdx is not installed",
-      "600664.sector_history:BK0465: eastmoney request failed: Remote end closed connection without response",
+      "600664.sector_history:BK0465: eastmoney recently failed: Remote end closed connection without response",
       "603002.concept_quotes: not requested under rate budget",
       "603002.mootdx: mootdx is not installed",
-      "603002.sector_history:BK1039: eastmoney request failed: Remote end closed connection without response",
+      "603002.sector_history:BK1039: eastmoney recently failed: Remote end closed connection without response",
       "603938.concept_quotes: not requested under rate budget",
       "603938.mootdx: mootdx is not installed",
-      "603938.sector_history:BK1019: eastmoney request failed: Remote end closed connection without response",
+      "603938.sector_history:BK1019: eastmoney recently failed: Remote end closed connection without response",
       "advance_count",
       "decline_count",
       "flat_count",
@@ -132,39 +132,258 @@
   ],
   "top_candidates": [
     {
+      "code": "600519",
+      "name": "贵州茅台",
+      "date": "2026-12-29",
+      "close": 1533.83,
+      "previous_close": 1528.0,
+      "change_pct": 0.0038,
+      "open": 1528.0,
+      "high": 1538.0,
+      "low": 1523.0,
+      "amplitude": 0.0098,
+      "volume": 1589800,
+      "volume_ma5": 2734393.2,
+      "volume_ratio_5d": 0.5814,
+      "volume_complete": false,
+      "ma5": 1531.182,
+      "ma10": 1522.93,
+      "ma20": 1519.964,
+      "ma20_distance": 0.0091,
+      "recent_gain_20d": 0.0356,
+      "previous_high": 1558.73,
+      "recent_support": 1486.6,
+      "recent_high_20d": 1558.73,
+      "recent_low_20d": 1462.0,
+      "industry": "白酒Ⅱ",
+      "industry_return": 0.0031,
+      "industry_rank": null,
+      "limit_up_count": null,
+      "advance_ratio": null,
+      "relative_sector_strength": 0.0007,
+      "turnover_rate": 0.0013,
+      "pe": 23.34,
+      "pb": 8.02,
+      "market_cap": 1917413000000.0,
+      "concepts": [
+        {
+          "code": "BK0896",
+          "name": "白酒"
+        },
+        {
+          "code": "BK0834",
+          "name": "乡村振兴"
+        },
+        {
+          "code": "BK0811",
+          "name": "超级品牌"
+        },
+        {
+          "code": "BK0683",
+          "name": "央国企改革"
+        },
+        {
+          "code": "BK0665",
+          "name": "电商概念"
+        },
+        {
+          "code": "BK0590",
+          "name": "西部大开发"
+        },
+        {
+          "code": "BK1653",
+          "name": "味蕾经济"
+        }
+      ],
+      "source": "tencent",
+      "sources": {
+        "daily_bars": "sina_fallback",
+        "quote": "tencent",
+        "industry": "eastmoney",
+        "concepts": "eastmoney"
+      },
+      "source_timestamp": "2026-12-29T13:35:04",
+      "retrieved_at": "2026-12-29T13:35:05+08:00",
+      "freshness": "current",
+      "missing_data": [
+        "mootdx: mootdx is not installed",
+        "concept_quotes: not requested under rate budget"
+      ],
+      "sector": {
+        "code": "BK1277",
+        "name": "白酒Ⅱ",
+        "return_pct": 0.0031,
+        "source": "eastmoney",
+        "source_timestamp": null,
+        "retrieved_at": "2026-12-29T13:35:06+08:00",
+        "return_5d": -0.051301,
+        "return_20d": 0.016696,
+        "previous_return_pct": -0.006786,
+        "ma20_above": false,
+        "turnover_change": -0.7827,
+        "turnover_5d_change": -0.799428,
+        "history_source_timestamp": "2026-12-29",
+        "history_retrieved_at": "2026-12-29T10:15:10+08:00",
+        "freshness": "unknown",
+        "advance_ratio": null,
+        "limit_up_count": null,
+        "rank": null,
+        "missing_data": [
+          "advance_ratio",
+          "limit_up_count",
+          "rank"
+        ],
+        "rank_total": null,
+        "rank_percentile": null,
+        "ma20_status": "MA20下方",
+        "status": "转弱",
+        "is_strong": false
+      },
+      "labels": [
+        "MA20上方"
+      ],
+      "conditions": [
+        {
+          "id": "shrink_pullback",
+          "name": "条件 A · 缩量回踩",
+          "checks": [
+            {
+              "label": "价格位于 MA20 观察区",
+              "met": true
+            },
+            {
+              "label": "日涨跌位于回踩区间",
+              "met": true
+            },
+            {
+              "label": "量能缩至 5 日均量阈值内",
+              "met": null
+            },
+            {
+              "label": "所属板块处于强势区",
+              "met": false
+            },
+            {
+              "label": "未明显跌破近期支撑",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 3,
+          "total_count": 5,
+          "missing_count": 1
+        },
+        {
+          "id": "volume_breakout",
+          "name": "条件 B · 放量突破",
+          "checks": [
+            {
+              "label": "突破近 20 日关键高点",
+              "met": false
+            },
+            {
+              "label": "成交量达到 5 日均量阈值",
+              "met": null
+            },
+            {
+              "label": "所属板块处于强势区",
+              "met": false
+            },
+            {
+              "label": "个股强于所属板块",
+              "met": true
+            },
+            {
+              "label": "距离 MA20 未超过限制",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 1
+        },
+        {
+          "id": "strong_sector_pullback",
+          "name": "条件 C · 强势板块回踩",
+          "checks": [
+            {
+              "label": "所属板块保持强势",
+              "met": false
+            },
+            {
+              "label": "板块 5 日涨幅为正",
+              "met": false
+            },
+            {
+              "label": "股价接近 MA10 或 MA20",
+              "met": true
+            },
+            {
+              "label": "量能处于收缩状态",
+              "met": null
+            },
+            {
+              "label": "未出现趋势破坏",
+              "met": true
+            }
+          ],
+          "status": "未满足",
+          "met_count": 2,
+          "total_count": 5,
+          "missing_count": 1
+        }
+      ],
+      "strength_relation": "板块弱 + 个股强",
+      "priority": 3,
+      "selection_status": "等待确认",
+      "selection_reasons": [
+        "所属白酒Ⅱ板块今日涨跌 +0.31%。",
+        "板块 5 日涨跌 -5.13%，状态为转弱。",
+        "个股今日涨跌 +0.38%，位于 MA20 上方 +0.91%。",
+        "当日累计成交量为前 5 个交易日均量的 58%（盘中未完成）。"
+      ],
+      "waiting_for": [
+        "等待量能确认，当前为 5 日均量的 58%",
+        "等待白酒Ⅱ板块进入强势区",
+        "等待价格突破 1558.73"
+      ],
+      "satisfied_condition_count": 0
+    },
+    {
       "code": "300750",
       "name": "宁德时代",
       "date": "2026-12-29",
-      "close": 207.25,
+      "close": 206.7,
       "previous_close": 208.88,
-      "change_pct": -0.0078,
+      "change_pct": -0.0104,
       "open": 208.88,
       "high": 210.5,
       "low": 202.8,
       "amplitude": 0.0369,
-      "volume": 23558800,
+      "volume": 24164100,
       "volume_ma5": 32425620.8,
-      "volume_ratio_5d": 0.7265,
+      "volume_ratio_5d": 0.7452,
       "volume_complete": false,
-      "ma5": 207.732,
-      "ma10": 207.341,
-      "ma20": 206.5555,
-      "ma20_distance": 0.0034,
-      "recent_gain_20d": -0.058,
+      "ma5": 207.622,
+      "ma10": 207.286,
+      "ma20": 206.528,
+      "ma20_distance": 0.0008,
+      "recent_gain_20d": -0.0605,
       "previous_high": 222.96,
       "recent_support": 202.89,
       "recent_high_20d": 218.95,
       "recent_low_20d": 197.66,
       "industry": "电池",
-      "industry_return": -0.0256,
+      "industry_return": -0.025,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0178,
-      "turnover_rate": 0.0055000000000000005,
-      "pe": 10.94,
-      "pb": 2.48,
-      "market_cap": 883012999999.9999,
+      "relative_sector_strength": 0.0146,
+      "turnover_rate": 0.005699999999999999,
+      "pe": 10.91,
+      "pb": 2.47,
+      "market_cap": 880670000000.0001,
       "concepts": [
         {
           "code": "BK0989",
@@ -234,21 +453,21 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-29T13:25:15",
-      "retrieved_at": "2026-12-29T13:25:17+08:00",
+      "source_timestamp": "2026-12-29T13:35:03",
+      "retrieved_at": "2026-12-29T13:35:08+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
         "concept_quotes: not requested under rate budget",
-        "sector_history:BK1033: eastmoney request failed: Remote end closed connection without response"
+        "sector_history:BK1033: eastmoney recently failed: Remote end closed connection without response"
       ],
       "sector": {
         "code": "BK1033",
         "name": "电池",
-        "return_pct": -0.0256,
+        "return_pct": -0.025,
         "source": "eastmoney",
         "source_timestamp": null,
-        "retrieved_at": "2026-12-29T13:25:19+08:00",
+        "retrieved_at": "2026-12-29T13:35:09+08:00",
         "return_5d": null,
         "return_20d": null,
         "previous_return_pct": null,
@@ -377,12 +596,12 @@
       "priority": 3,
       "selection_status": "等待确认",
       "selection_reasons": [
-        "所属电池板块今日涨跌 -2.56%。",
-        "个股今日涨跌 -0.78%，位于 MA20 上方 +0.34%。",
-        "当日累计成交量为前 5 个交易日均量的 73%（盘中未完成）。"
+        "所属电池板块今日涨跌 -2.50%。",
+        "个股今日涨跌 -1.04%，位于 MA20 上方 +0.08%。",
+        "当日累计成交量为前 5 个交易日均量的 75%（盘中未完成）。"
       ],
       "waiting_for": [
-        "等待量能确认，当前为 5 日均量的 73%",
+        "等待量能确认，当前为 5 日均量的 75%",
         "等待电池板块进入强势区",
         "等待价格突破 222.96"
       ],
@@ -403,7 +622,7 @@
     "below_ma20_count": 8,
     "shrink_pullback_count": 0,
     "abnormal_volume_count": 0,
-    "trend_break_count": 6,
+    "trend_break_count": 7,
     "anomaly_count": 8
   },
   "holding_anomalies": [
@@ -430,6 +649,15 @@
       "code": "002836",
       "name": "新宏泽",
       "industry": "包装印刷",
+      "labels": [
+        "MA20下方",
+        "趋势破坏"
+      ]
+    },
+    {
+      "code": "000831",
+      "name": "中国稀土",
+      "industry": "小金属",
       "labels": [
         "MA20下方",
         "趋势破坏"
@@ -467,14 +695,6 @@
       "code": "000066",
       "name": "中国长城",
       "industry": "计算机设备",
-      "labels": [
-        "MA20下方"
-      ]
-    },
-    {
-      "code": "000831",
-      "name": "中国稀土",
-      "industry": "小金属",
       "labels": [
         "MA20下方"
       ]
