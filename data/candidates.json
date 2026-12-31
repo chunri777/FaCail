@@ -8,99 +8,155 @@
   "strong_sectors": [],
   "strong_stocks": [
     {
-      "code": "300750",
-      "name": "宁德时代",
-      "date": "2026-12-29",
-      "close": 206.71,
-      "previous_close": 208.88,
-      "change_pct": -0.0104,
-      "open": 208.88,
-      "high": 210.5,
-      "low": 202.8,
-      "amplitude": 0.0369,
-      "volume": 29707600,
-      "volume_ma5": 32425620.8,
-      "volume_ratio_5d": 0.9162,
-      "volume_complete": true,
-      "ma5": 207.624,
-      "ma10": 207.287,
-      "ma20": 206.5285,
-      "ma20_distance": 0.0009,
-      "recent_gain_20d": -0.0604,
-      "previous_high": 222.96,
-      "recent_support": 202.89,
-      "recent_high_20d": 218.95,
-      "recent_low_20d": 197.66,
-      "industry": "电池",
-      "industry_return": -0.0253,
+      "code": "000066",
+      "name": "中国长城",
+      "date": "2026-12-31",
+      "close": 13.87,
+      "previous_close": 12.98,
+      "change_pct": 0.0686,
+      "open": 13.2,
+      "high": 13.89,
+      "low": 13.11,
+      "amplitude": 0.0601,
+      "volume": 269291400,
+      "volume_ma5": 178641772.6,
+      "volume_ratio_5d": 1.5074,
+      "volume_complete": false,
+      "ma5": 12.998,
+      "ma10": 13.091,
+      "ma20": 13.444,
+      "ma20_distance": 0.0317,
+      "recent_gain_20d": 0.0769,
+      "previous_high": 15.59,
+      "recent_support": 11.99,
+      "recent_high_20d": 15.59,
+      "recent_low_20d": 11.99,
+      "industry": "计算机设备",
+      "industry_return": 0.0489,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0149,
-      "turnover_rate": 0.006999999999999999,
-      "pe": 10.91,
-      "pb": 2.47,
-      "market_cap": 880712000000.0001,
+      "relative_sector_strength": 0.0197,
+      "turnover_rate": 0.08349999999999999,
+      "pe": 261.83,
+      "pb": 3.98,
+      "market_cap": 44739000000.0,
       "concepts": [
-        {
-          "code": "BK0989",
-          "name": "储能概念"
-        },
         {
           "code": "BK0988",
           "name": "钠离子电池"
         },
         {
-          "code": "BK0985",
-          "name": "换电概念"
+          "code": "BK0963",
+          "name": "商业航天"
         },
         {
-          "code": "BK0968",
-          "name": "固态电池"
+          "code": "BK0922",
+          "name": "数据中心"
         },
         {
-          "code": "BK0937",
-          "name": "蚂蚁金服概念"
-        },
-        {
-          "code": "BK0900",
-          "name": "新能源车"
+          "code": "BK0891",
+          "name": "芯片概念"
         },
         {
           "code": "BK0854",
           "name": "华为概念"
         },
         {
-          "code": "BK0644",
-          "name": "特斯拉概念"
+          "code": "BK0837",
+          "name": "互联网医疗"
+        },
+        {
+          "code": "BK0830",
+          "name": "区块链"
+        },
+        {
+          "code": "BK0808",
+          "name": "军民融合"
+        },
+        {
+          "code": "BK0714",
+          "name": "5G概念"
+        },
+        {
+          "code": "BK0710",
+          "name": "量子科技"
+        },
+        {
+          "code": "BK0700",
+          "name": "充电桩"
+        },
+        {
+          "code": "BK0683",
+          "name": "央国企改革"
+        },
+        {
+          "code": "BK0667",
+          "name": "安防概念"
+        },
+        {
+          "code": "BK0655",
+          "name": "网络安全"
+        },
+        {
+          "code": "BK0634",
+          "name": "大数据"
+        },
+        {
+          "code": "BK0629",
+          "name": "卫星导航"
+        },
+        {
+          "code": "BK0601",
+          "name": "海工装备"
         },
         {
           "code": "BK0574",
           "name": "锂电池概念"
         },
         {
-          "code": "BK0493",
-          "name": "新能源"
+          "code": "BK0549",
+          "name": "深圳特区"
+        },
+        {
+          "code": "BK0490",
+          "name": "军工"
+        },
+        {
+          "code": "BK1794",
+          "name": "智算中心（AIDC）"
+        },
+        {
+          "code": "BK1781",
+          "name": "华为鲲鹏"
+        },
+        {
+          "code": "BK1650",
+          "name": "通信技术"
         },
         {
           "code": "BK1648",
           "name": "电池技术"
         },
         {
-          "code": "BK1173",
-          "name": "锂矿概念"
+          "code": "BK1164",
+          "name": "AIPC"
         },
         {
-          "code": "BK1155",
-          "name": "小米汽车"
+          "code": "BK1138",
+          "name": "液冷服务器"
         },
         {
-          "code": "BK1092",
-          "name": "麒麟电池"
+          "code": "BK1104",
+          "name": "信创"
         },
         {
-          "code": "BK1052",
-          "name": "动力电池回收"
+          "code": "BK1061",
+          "name": "数字经济"
+        },
+        {
+          "code": "BK1047",
+          "name": "数据安全"
         }
       ],
       "source": "tencent",
@@ -110,21 +166,21 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-29T15:10:00",
-      "retrieved_at": "2026-12-29T15:10:09+08:00",
+      "source_timestamp": "2026-12-31T14:55:51",
+      "retrieved_at": "2026-12-31T14:55:54+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
         "concept_quotes: not requested under rate budget",
-        "sector_history:BK1033: eastmoney recently failed: Remote end closed connection without response"
+        "sector_history:BK0735: eastmoney request failed: Remote end closed connection without response"
       ],
       "sector": {
-        "code": "BK1033",
-        "name": "电池",
-        "return_pct": -0.0253,
+        "code": "BK0735",
+        "name": "计算机设备",
+        "return_pct": 0.0489,
         "source": "eastmoney",
         "source_timestamp": null,
-        "retrieved_at": "2026-12-29T15:10:11+08:00",
+        "retrieved_at": "2026-12-31T14:55:57+08:00",
         "return_5d": null,
         "return_20d": null,
         "previous_return_pct": null,
@@ -155,7 +211,6 @@
       },
       "labels": [
         "MA20上方",
-        "正常量能",
         "强于板块"
       ],
       "conditions": [
@@ -165,15 +220,15 @@
           "checks": [
             {
               "label": "价格位于 MA20 观察区",
-              "met": true
+              "met": false
             },
             {
               "label": "日涨跌位于回踩区间",
-              "met": true
+              "met": false
             },
             {
               "label": "量能缩至 5 日均量阈值内",
-              "met": false
+              "met": null
             },
             {
               "label": "所属板块处于强势区",
@@ -185,9 +240,9 @@
             }
           ],
           "status": "未满足",
-          "met_count": 3,
+          "met_count": 1,
           "total_count": 5,
-          "missing_count": 1
+          "missing_count": 2
         },
         {
           "id": "volume_breakout",
@@ -199,7 +254,7 @@
             },
             {
               "label": "成交量达到 5 日均量阈值",
-              "met": false
+              "met": null
             },
             {
               "label": "所属板块处于强势区",
@@ -217,7 +272,7 @@
           "status": "未满足",
           "met_count": 2,
           "total_count": 5,
-          "missing_count": 1
+          "missing_count": 2
         },
         {
           "id": "strong_sector_pullback",
@@ -233,11 +288,11 @@
             },
             {
               "label": "股价接近 MA10 或 MA20",
-              "met": true
+              "met": false
             },
             {
               "label": "量能处于收缩状态",
-              "met": false
+              "met": null
             },
             {
               "label": "未出现趋势破坏",
@@ -245,23 +300,23 @@
             }
           ],
           "status": "未满足",
-          "met_count": 2,
+          "met_count": 1,
           "total_count": 5,
-          "missing_count": 2
+          "missing_count": 3
         }
       ],
       "strength_relation": "板块数据不足 + 个股强",
       "priority": 3,
       "selection_status": "等待确认",
       "selection_reasons": [
-        "所属电池板块今日涨跌 -2.53%。",
-        "个股今日涨跌 -1.04%，位于 MA20 上方 +0.09%。",
-        "当日累计成交量为前 5 个交易日均量的 92%。"
+        "所属计算机设备板块今日涨跌 +4.89%。",
+        "个股今日涨跌 +6.86%，位于 MA20 上方 +3.17%。",
+        "当日累计成交量为前 5 个交易日均量的 151%（盘中未完成）。"
       ],
       "waiting_for": [
-        "等待量能确认，当前为 5 日均量的 92%",
-        "等待电池板块进入强势区",
-        "等待价格突破 222.96"
+        "等待价格回到 MA20 附近，当前距离 +3.17%",
+        "等待量能确认，当前为 5 日均量的 151%",
+        "等待计算机设备板块进入强势区"
       ],
       "satisfied_condition_count": 0
     }
@@ -269,99 +324,155 @@
   "pullback_watch": [],
   "waiting": [
     {
-      "code": "300750",
-      "name": "宁德时代",
-      "date": "2026-12-29",
-      "close": 206.71,
-      "previous_close": 208.88,
-      "change_pct": -0.0104,
-      "open": 208.88,
-      "high": 210.5,
-      "low": 202.8,
-      "amplitude": 0.0369,
-      "volume": 29707600,
-      "volume_ma5": 32425620.8,
-      "volume_ratio_5d": 0.9162,
-      "volume_complete": true,
-      "ma5": 207.624,
-      "ma10": 207.287,
-      "ma20": 206.5285,
-      "ma20_distance": 0.0009,
-      "recent_gain_20d": -0.0604,
-      "previous_high": 222.96,
-      "recent_support": 202.89,
-      "recent_high_20d": 218.95,
-      "recent_low_20d": 197.66,
-      "industry": "电池",
-      "industry_return": -0.0253,
+      "code": "000066",
+      "name": "中国长城",
+      "date": "2026-12-31",
+      "close": 13.87,
+      "previous_close": 12.98,
+      "change_pct": 0.0686,
+      "open": 13.2,
+      "high": 13.89,
+      "low": 13.11,
+      "amplitude": 0.0601,
+      "volume": 269291400,
+      "volume_ma5": 178641772.6,
+      "volume_ratio_5d": 1.5074,
+      "volume_complete": false,
+      "ma5": 12.998,
+      "ma10": 13.091,
+      "ma20": 13.444,
+      "ma20_distance": 0.0317,
+      "recent_gain_20d": 0.0769,
+      "previous_high": 15.59,
+      "recent_support": 11.99,
+      "recent_high_20d": 15.59,
+      "recent_low_20d": 11.99,
+      "industry": "计算机设备",
+      "industry_return": 0.0489,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0149,
-      "turnover_rate": 0.006999999999999999,
-      "pe": 10.91,
-      "pb": 2.47,
-      "market_cap": 880712000000.0001,
+      "relative_sector_strength": 0.0197,
+      "turnover_rate": 0.08349999999999999,
+      "pe": 261.83,
+      "pb": 3.98,
+      "market_cap": 44739000000.0,
       "concepts": [
-        {
-          "code": "BK0989",
-          "name": "储能概念"
-        },
         {
           "code": "BK0988",
           "name": "钠离子电池"
         },
         {
-          "code": "BK0985",
-          "name": "换电概念"
+          "code": "BK0963",
+          "name": "商业航天"
         },
         {
-          "code": "BK0968",
-          "name": "固态电池"
+          "code": "BK0922",
+          "name": "数据中心"
         },
         {
-          "code": "BK0937",
-          "name": "蚂蚁金服概念"
-        },
-        {
-          "code": "BK0900",
-          "name": "新能源车"
+          "code": "BK0891",
+          "name": "芯片概念"
         },
         {
           "code": "BK0854",
           "name": "华为概念"
         },
         {
-          "code": "BK0644",
-          "name": "特斯拉概念"
+          "code": "BK0837",
+          "name": "互联网医疗"
+        },
+        {
+          "code": "BK0830",
+          "name": "区块链"
+        },
+        {
+          "code": "BK0808",
+          "name": "军民融合"
+        },
+        {
+          "code": "BK0714",
+          "name": "5G概念"
+        },
+        {
+          "code": "BK0710",
+          "name": "量子科技"
+        },
+        {
+          "code": "BK0700",
+          "name": "充电桩"
+        },
+        {
+          "code": "BK0683",
+          "name": "央国企改革"
+        },
+        {
+          "code": "BK0667",
+          "name": "安防概念"
+        },
+        {
+          "code": "BK0655",
+          "name": "网络安全"
+        },
+        {
+          "code": "BK0634",
+          "name": "大数据"
+        },
+        {
+          "code": "BK0629",
+          "name": "卫星导航"
+        },
+        {
+          "code": "BK0601",
+          "name": "海工装备"
         },
         {
           "code": "BK0574",
           "name": "锂电池概念"
         },
         {
-          "code": "BK0493",
-          "name": "新能源"
+          "code": "BK0549",
+          "name": "深圳特区"
+        },
+        {
+          "code": "BK0490",
+          "name": "军工"
+        },
+        {
+          "code": "BK1794",
+          "name": "智算中心（AIDC）"
+        },
+        {
+          "code": "BK1781",
+          "name": "华为鲲鹏"
+        },
+        {
+          "code": "BK1650",
+          "name": "通信技术"
         },
         {
           "code": "BK1648",
           "name": "电池技术"
         },
         {
-          "code": "BK1173",
-          "name": "锂矿概念"
+          "code": "BK1164",
+          "name": "AIPC"
         },
         {
-          "code": "BK1155",
-          "name": "小米汽车"
+          "code": "BK1138",
+          "name": "液冷服务器"
         },
         {
-          "code": "BK1092",
-          "name": "麒麟电池"
+          "code": "BK1104",
+          "name": "信创"
         },
         {
-          "code": "BK1052",
-          "name": "动力电池回收"
+          "code": "BK1061",
+          "name": "数字经济"
+        },
+        {
+          "code": "BK1047",
+          "name": "数据安全"
         }
       ],
       "source": "tencent",
@@ -371,21 +482,21 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-29T15:10:00",
-      "retrieved_at": "2026-12-29T15:10:09+08:00",
+      "source_timestamp": "2026-12-31T14:55:51",
+      "retrieved_at": "2026-12-31T14:55:54+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
         "concept_quotes: not requested under rate budget",
-        "sector_history:BK1033: eastmoney recently failed: Remote end closed connection without response"
+        "sector_history:BK0735: eastmoney request failed: Remote end closed connection without response"
       ],
       "sector": {
-        "code": "BK1033",
-        "name": "电池",
-        "return_pct": -0.0253,
+        "code": "BK0735",
+        "name": "计算机设备",
+        "return_pct": 0.0489,
         "source": "eastmoney",
         "source_timestamp": null,
-        "retrieved_at": "2026-12-29T15:10:11+08:00",
+        "retrieved_at": "2026-12-31T14:55:57+08:00",
         "return_5d": null,
         "return_20d": null,
         "previous_return_pct": null,
@@ -416,7 +527,6 @@
       },
       "labels": [
         "MA20上方",
-        "正常量能",
         "强于板块"
       ],
       "conditions": [
@@ -426,15 +536,15 @@
           "checks": [
             {
               "label": "价格位于 MA20 观察区",
-              "met": true
+              "met": false
             },
             {
               "label": "日涨跌位于回踩区间",
-              "met": true
+              "met": false
             },
             {
               "label": "量能缩至 5 日均量阈值内",
-              "met": false
+              "met": null
             },
             {
               "label": "所属板块处于强势区",
@@ -446,9 +556,9 @@
             }
           ],
           "status": "未满足",
-          "met_count": 3,
+          "met_count": 1,
           "total_count": 5,
-          "missing_count": 1
+          "missing_count": 2
         },
         {
           "id": "volume_breakout",
@@ -460,7 +570,7 @@
             },
             {
               "label": "成交量达到 5 日均量阈值",
-              "met": false
+              "met": null
             },
             {
               "label": "所属板块处于强势区",
@@ -478,7 +588,7 @@
           "status": "未满足",
           "met_count": 2,
           "total_count": 5,
-          "missing_count": 1
+          "missing_count": 2
         },
         {
           "id": "strong_sector_pullback",
@@ -494,11 +604,11 @@
             },
             {
               "label": "股价接近 MA10 或 MA20",
-              "met": true
+              "met": false
             },
             {
               "label": "量能处于收缩状态",
-              "met": false
+              "met": null
             },
             {
               "label": "未出现趋势破坏",
@@ -506,122 +616,178 @@
             }
           ],
           "status": "未满足",
-          "met_count": 2,
+          "met_count": 1,
           "total_count": 5,
-          "missing_count": 2
+          "missing_count": 3
         }
       ],
       "strength_relation": "板块数据不足 + 个股强",
       "priority": 3,
       "selection_status": "等待确认",
       "selection_reasons": [
-        "所属电池板块今日涨跌 -2.53%。",
-        "个股今日涨跌 -1.04%，位于 MA20 上方 +0.09%。",
-        "当日累计成交量为前 5 个交易日均量的 92%。"
+        "所属计算机设备板块今日涨跌 +4.89%。",
+        "个股今日涨跌 +6.86%，位于 MA20 上方 +3.17%。",
+        "当日累计成交量为前 5 个交易日均量的 151%（盘中未完成）。"
       ],
       "waiting_for": [
-        "等待量能确认，当前为 5 日均量的 92%",
-        "等待电池板块进入强势区",
-        "等待价格突破 222.96"
+        "等待价格回到 MA20 附近，当前距离 +3.17%",
+        "等待量能确认，当前为 5 日均量的 151%",
+        "等待计算机设备板块进入强势区"
       ],
       "satisfied_condition_count": 0
     }
   ],
   "all": [
     {
-      "code": "300750",
-      "name": "宁德时代",
-      "date": "2026-12-29",
-      "close": 206.71,
-      "previous_close": 208.88,
-      "change_pct": -0.0104,
-      "open": 208.88,
-      "high": 210.5,
-      "low": 202.8,
-      "amplitude": 0.0369,
-      "volume": 29707600,
-      "volume_ma5": 32425620.8,
-      "volume_ratio_5d": 0.9162,
-      "volume_complete": true,
-      "ma5": 207.624,
-      "ma10": 207.287,
-      "ma20": 206.5285,
-      "ma20_distance": 0.0009,
-      "recent_gain_20d": -0.0604,
-      "previous_high": 222.96,
-      "recent_support": 202.89,
-      "recent_high_20d": 218.95,
-      "recent_low_20d": 197.66,
-      "industry": "电池",
-      "industry_return": -0.0253,
+      "code": "000066",
+      "name": "中国长城",
+      "date": "2026-12-31",
+      "close": 13.87,
+      "previous_close": 12.98,
+      "change_pct": 0.0686,
+      "open": 13.2,
+      "high": 13.89,
+      "low": 13.11,
+      "amplitude": 0.0601,
+      "volume": 269291400,
+      "volume_ma5": 178641772.6,
+      "volume_ratio_5d": 1.5074,
+      "volume_complete": false,
+      "ma5": 12.998,
+      "ma10": 13.091,
+      "ma20": 13.444,
+      "ma20_distance": 0.0317,
+      "recent_gain_20d": 0.0769,
+      "previous_high": 15.59,
+      "recent_support": 11.99,
+      "recent_high_20d": 15.59,
+      "recent_low_20d": 11.99,
+      "industry": "计算机设备",
+      "industry_return": 0.0489,
       "industry_rank": null,
       "limit_up_count": null,
       "advance_ratio": null,
-      "relative_sector_strength": 0.0149,
-      "turnover_rate": 0.006999999999999999,
-      "pe": 10.91,
-      "pb": 2.47,
-      "market_cap": 880712000000.0001,
+      "relative_sector_strength": 0.0197,
+      "turnover_rate": 0.08349999999999999,
+      "pe": 261.83,
+      "pb": 3.98,
+      "market_cap": 44739000000.0,
       "concepts": [
-        {
-          "code": "BK0989",
-          "name": "储能概念"
-        },
         {
           "code": "BK0988",
           "name": "钠离子电池"
         },
         {
-          "code": "BK0985",
-          "name": "换电概念"
+          "code": "BK0963",
+          "name": "商业航天"
         },
         {
-          "code": "BK0968",
-          "name": "固态电池"
+          "code": "BK0922",
+          "name": "数据中心"
         },
         {
-          "code": "BK0937",
-          "name": "蚂蚁金服概念"
-        },
-        {
-          "code": "BK0900",
-          "name": "新能源车"
+          "code": "BK0891",
+          "name": "芯片概念"
         },
         {
           "code": "BK0854",
           "name": "华为概念"
         },
         {
-          "code": "BK0644",
-          "name": "特斯拉概念"
+          "code": "BK0837",
+          "name": "互联网医疗"
+        },
+        {
+          "code": "BK0830",
+          "name": "区块链"
+        },
+        {
+          "code": "BK0808",
+          "name": "军民融合"
+        },
+        {
+          "code": "BK0714",
+          "name": "5G概念"
+        },
+        {
+          "code": "BK0710",
+          "name": "量子科技"
+        },
+        {
+          "code": "BK0700",
+          "name": "充电桩"
+        },
+        {
+          "code": "BK0683",
+          "name": "央国企改革"
+        },
+        {
+          "code": "BK0667",
+          "name": "安防概念"
+        },
+        {
+          "code": "BK0655",
+          "name": "网络安全"
+        },
+        {
+          "code": "BK0634",
+          "name": "大数据"
+        },
+        {
+          "code": "BK0629",
+          "name": "卫星导航"
+        },
+        {
+          "code": "BK0601",
+          "name": "海工装备"
         },
         {
           "code": "BK0574",
           "name": "锂电池概念"
         },
         {
-          "code": "BK0493",
-          "name": "新能源"
+          "code": "BK0549",
+          "name": "深圳特区"
+        },
+        {
+          "code": "BK0490",
+          "name": "军工"
+        },
+        {
+          "code": "BK1794",
+          "name": "智算中心（AIDC）"
+        },
+        {
+          "code": "BK1781",
+          "name": "华为鲲鹏"
+        },
+        {
+          "code": "BK1650",
+          "name": "通信技术"
         },
         {
           "code": "BK1648",
           "name": "电池技术"
         },
         {
-          "code": "BK1173",
-          "name": "锂矿概念"
+          "code": "BK1164",
+          "name": "AIPC"
         },
         {
-          "code": "BK1155",
-          "name": "小米汽车"
+          "code": "BK1138",
+          "name": "液冷服务器"
         },
         {
-          "code": "BK1092",
-          "name": "麒麟电池"
+          "code": "BK1104",
+          "name": "信创"
         },
         {
-          "code": "BK1052",
-          "name": "动力电池回收"
+          "code": "BK1061",
+          "name": "数字经济"
+        },
+        {
+          "code": "BK1047",
+          "name": "数据安全"
         }
       ],
       "source": "tencent",
@@ -631,21 +797,21 @@
         "industry": "eastmoney",
         "concepts": "eastmoney"
       },
-      "source_timestamp": "2026-12-29T15:10:00",
-      "retrieved_at": "2026-12-29T15:10:09+08:00",
+      "source_timestamp": "2026-12-31T14:55:51",
+      "retrieved_at": "2026-12-31T14:55:54+08:00",
       "freshness": "current",
       "missing_data": [
         "mootdx: mootdx is not installed",
         "concept_quotes: not requested under rate budget",
-        "sector_history:BK1033: eastmoney recently failed: Remote end closed connection without response"
+        "sector_history:BK0735: eastmoney request failed: Remote end closed connection without response"
       ],
       "sector": {
-        "code": "BK1033",
-        "name": "电池",
-        "return_pct": -0.0253,
+        "code": "BK0735",
+        "name": "计算机设备",
+        "return_pct": 0.0489,
         "source": "eastmoney",
         "source_timestamp": null,
-        "retrieved_at": "2026-12-29T15:10:11+08:00",
+        "retrieved_at": "2026-12-31T14:55:57+08:00",
         "return_5d": null,
         "return_20d": null,
         "previous_return_pct": null,
@@ -676,7 +842,6 @@
       },
       "labels": [
         "MA20上方",
-        "正常量能",
         "强于板块"
       ],
       "conditions": [
@@ -686,15 +851,15 @@
           "checks": [
             {
               "label": "价格位于 MA20 观察区",
-              "met": true
+              "met": false
             },
             {
               "label": "日涨跌位于回踩区间",
-              "met": true
+              "met": false
             },
             {
               "label": "量能缩至 5 日均量阈值内",
-              "met": false
+              "met": null
             },
             {
               "label": "所属板块处于强势区",
@@ -706,9 +871,9 @@
             }
           ],
           "status": "未满足",
-          "met_count": 3,
+          "met_count": 1,
           "total_count": 5,
-          "missing_count": 1
+          "missing_count": 2
         },
         {
           "id": "volume_breakout",
@@ -720,7 +885,7 @@
             },
             {
               "label": "成交量达到 5 日均量阈值",
-              "met": false
+              "met": null
             },
             {
               "label": "所属板块处于强势区",
@@ -738,7 +903,7 @@
           "status": "未满足",
           "met_count": 2,
           "total_count": 5,
-          "missing_count": 1
+          "missing_count": 2
         },
         {
           "id": "strong_sector_pullback",
@@ -754,11 +919,11 @@
             },
             {
               "label": "股价接近 MA10 或 MA20",
-              "met": true
+              "met": false
             },
             {
               "label": "量能处于收缩状态",
-              "met": false
+              "met": null
             },
             {
               "label": "未出现趋势破坏",
@@ -766,23 +931,23 @@
             }
           ],
           "status": "未满足",
-          "met_count": 2,
+          "met_count": 1,
           "total_count": 5,
-          "missing_count": 2
+          "missing_count": 3
         }
       ],
       "strength_relation": "板块数据不足 + 个股强",
       "priority": 3,
       "selection_status": "等待确认",
       "selection_reasons": [
-        "所属电池板块今日涨跌 -2.53%。",
-        "个股今日涨跌 -1.04%，位于 MA20 上方 +0.09%。",
-        "当日累计成交量为前 5 个交易日均量的 92%。"
+        "所属计算机设备板块今日涨跌 +4.89%。",
+        "个股今日涨跌 +6.86%，位于 MA20 上方 +3.17%。",
+        "当日累计成交量为前 5 个交易日均量的 151%（盘中未完成）。"
       ],
       "waiting_for": [
-        "等待量能确认，当前为 5 日均量的 92%",
-        "等待电池板块进入强势区",
-        "等待价格突破 222.96"
+        "等待价格回到 MA20 附近，当前距离 +3.17%",
+        "等待量能确认，当前为 5 日均量的 151%",
+        "等待计算机设备板块进入强势区"
       ],
       "satisfied_condition_count": 0
     }
@@ -790,46 +955,45 @@
   "data_source": {
     "id": "astock",
     "label": "A股公开数据",
-    "stage": "postmarket",
-    "generated_at": "2026-12-29T15:10:25+08:00",
+    "stage": "intraday",
+    "generated_at": "2026-12-31T14:56:39+08:00",
     "source": "tencent",
-    "source_timestamp": "2026-12-29T15:10:00",
-    "retrieved_at": "2026-12-29T15:10:06+08:00",
+    "source_timestamp": "2026-12-31T14:55:03",
+    "retrieved_at": "2026-12-31T14:55:05+08:00",
     "freshness": "current",
-    "last_trading_day": "2026-12-29",
+    "last_trading_day": "2026-12-31",
     "fallback": true,
     "missing_data": [
       "000066.concept_quotes: not requested under rate budget",
       "000066.mootdx: mootdx is not installed",
-      "000066.sector_history:BK0735: eastmoney recently failed: Remote end closed connection without response",
+      "000066.sector_history:BK0735: eastmoney request failed: Remote end closed connection without response",
       "000333.concept_quotes: not requested under rate budget",
       "000333.mootdx: mootdx is not installed",
-      "000333.sector_history:BK1239: eastmoney recently failed: Remote end closed connection without response",
       "000831.concept_quotes: not requested under rate budget",
       "000831.mootdx: mootdx is not installed",
-      "000831.sector_history:BK1027: eastmoney recently failed: Remote end closed connection without response",
+      "000831.sector_history:BK1027: eastmoney request failed: Remote end closed connection without response",
       "002458.concept_quotes: not requested under rate budget",
       "002458.mootdx: mootdx is not installed",
-      "002458.sector_history:BK1259: eastmoney recently failed: Remote end closed connection without response",
+      "002458.sector_history:BK1259: eastmoney request failed: Remote end closed connection without response",
       "002836.mootdx: mootdx is not installed",
-      "002836.sector_history:BK1265: eastmoney recently failed: Remote end closed connection without response",
+      "002836.sector_history:BK1265: eastmoney request failed: Remote end closed connection without response",
       "300750.concept_quotes: not requested under rate budget",
       "300750.mootdx: mootdx is not installed",
-      "300750.sector_history:BK1033: eastmoney recently failed: Remote end closed connection without response",
+      "300750.sector_history:BK1033: eastmoney request failed: Remote end closed connection without response",
       "600172.concept_quotes: not requested under rate budget",
       "600172.mootdx: mootdx is not installed",
-      "600172.sector_history:BK0545: eastmoney recently failed: Remote end closed connection without response",
+      "600172.sector_history:BK0545: eastmoney request failed: Remote end closed connection without response",
       "600519.concept_quotes: not requested under rate budget",
       "600519.mootdx: mootdx is not installed",
       "600664.concept_quotes: not requested under rate budget",
       "600664.mootdx: mootdx is not installed",
-      "600664.sector_history:BK0465: eastmoney recently failed: Remote end closed connection without response",
+      "600664.sector_history:BK0465: eastmoney request failed: Remote end closed connection without response",
       "603002.concept_quotes: not requested under rate budget",
       "603002.mootdx: mootdx is not installed",
-      "603002.sector_history:BK1039: eastmoney recently failed: Remote end closed connection without response",
+      "603002.sector_history:BK1039: eastmoney request failed: Remote end closed connection without response",
       "603938.concept_quotes: not requested under rate budget",
       "603938.mootdx: mootdx is not installed",
-      "603938.sector_history:BK1019: eastmoney recently failed: Remote end closed connection without response",
+      "603938.sector_history:BK1019: eastmoney request failed: Remote end closed connection without response",
       "market.advance_count",
       "market.decline_count",
       "market.flat_count",
@@ -839,13 +1003,13 @@
       "market.turnover_change"
     ],
     "request_stats": {
-      "total_requests": 23,
+      "total_requests": 75,
       "tencent_requests": 12,
-      "eastmoney_requests": 11,
-      "sina_requests": 0,
-      "cache_hits": 23,
-      "negative_cache_hits": 10,
-      "request_failures": 0,
+      "eastmoney_requests": 52,
+      "sina_requests": 11,
+      "cache_hits": 0,
+      "negative_cache_hits": 0,
+      "request_failures": 28,
       "mootdx_requests": 0,
       "mootdx_failures": 0,
       "fallback_count": 11
